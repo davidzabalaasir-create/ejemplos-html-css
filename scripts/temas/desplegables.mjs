@@ -2,7 +2,18 @@
 export default function desplegables({ add }) {
     const category = 'Menús desplegables';
     const base = 'body{background:#f1f5f9;color:#1e293b;min-height:340px}.nota{color:#64748b;font-size:14px;margin:0 0 14px}';
-    const D = (name, tip, body, css) => add({ category, name: 'Desplegable · ' + name, tip, body, css: base + css });
+    // La nota de ayuda nombra «Cursos» por defecto. Si el menú desplegable
+    // tiene otra etiqueta (Cuenta, Tienda…), la nota usa la etiqueta real.
+    const etiquetaDesplegable = (body) => {
+        const m = body.match(/class="desplegable[^"]*">\s*<a href="#">\s*(?:◂\s*)?([^<▾▸▴]+?)\s*(?:<span[^>]*>)?[▾▸▴<]/);
+        return m ? m[1].trim() : null;
+    };
+    const corregirNota = (body) => {
+        if (!body.includes('«Cursos»') || />\s*(?:◂\s*)?Cursos\b/.test(body)) return body;
+        const etiqueta = etiquetaDesplegable(body);
+        return etiqueta ? body.replaceAll('«Cursos»', `«${etiqueta}»`) : body;
+    };
+    const D = (name, tip, body, css) => add({ category, name: 'Desplegable · ' + name, tip, body: corregirNota(body), css: base + css });
 
     const opciones = (items = ['HTML', 'CSS', 'Diseño web']) => items.map((t) => `<li><a href="#">${t}</a></li>`).join('\n');
     const ind = (s, n) => s.replace(/\n/g, '\n' + ' '.repeat(n));
