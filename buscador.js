@@ -39,9 +39,40 @@ function matches(item, words, category, soloHover, soloNuevos) {
     return words.every((w) => texto.includes(w));
 }
 
-function filter() {
+// Relevancia: pesa más que la palabra esté en el nombre que en la explicación o en el código.
+const nombreNorm = new Map(CATALOG.map((x) => [x, normalize(x.name)]));
+const tipNorm = new Map(CATALOG.map((x) => [x, normalize(x.tip) + ' ' + normalize(x.folder)]));
+function puntuar(item, words) {
+    const nombre = nombreNorm.get(item);
+    const tip = tipNorm.get(item);
+    let p = 0;
+    for (const w of words) {
+        if (new RegExp('(^|[^a-z0-9])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).test(nombre)) p += 4;
+        else if (nombre.includes(w)) p += 3;
+        else if (tip.includes(w)) p += 2;
+    }
+    if (words.length > 1 && nombre.includes(words.join(' '))) p += 3;
+    return p;
+}
+
+// Con búsqueda, los temas y los ejemplos se ordenan por relevancia; sin búsqueda, por la ruta.
+function ordenarPorRelevancia(lista, words) {
+    const punt = new Map(lista.map((x) => [x, puntuar(x, words)]));
+    const mejorTema = new Map();
+    for (const x of lista) mejorTema.set(x.category, Math.max(mejorTema.get(x.category) ?? -1, punt.get(x)));
+    return lista.sort(
+        (a, b) =>
+            mejorTema.get(b.category) - mejorTema.get(a.category) ||
+            numeroTema[a.category] - numeroTema[b.category] ||
+            punt.get(b) - punt.get(a) ||
+            a.orden - b.orden
+    );
+}
+
+function filter({ nuevaBusqueda = false } = {}) {
     const words = queryWords($('search').value);
     rows = CATALOG.filter((x) => matches(x, words, $('category').value, $('onlyhover').checked, $('onlynew').checked));
+    if (words.length) ordenarPorRelevancia(rows, words);
     $('count').textContent = rows.length === CATALOG.length ? CATALOG.length + ' ejemplos' : rows.length + ' de ' + CATALOG.length + ' ejemplos';
     pintarLista();
     const vacio = !rows.length;
@@ -51,7 +82,9 @@ function filter() {
         selected = null;
         return;
     }
-    chooseExample(rows.find((x) => x.folder === selected?.folder) || rows[0], { desplazar: true });
+    // Al escribir se elige el resultado más relevante; con los demás filtros se mantiene el elegido si sigue.
+    const elegido = nuevaBusqueda && words.length ? rows[0] : rows.find((x) => x.folder === selected?.folder) || rows[0];
+    chooseExample(elegido, { desplazar: true });
 }
 
 function pintarLista() {
@@ -191,7 +224,7 @@ function limpiar() {
     filter();
 }
 
-$('search').oninput = filter;
+$('search').oninput = () => filter({ nuevaBusqueda: true });
 $('category').onchange = filter;
 $('onlyhover').onchange = filter;
 $('onlynew').onchange = filter;
