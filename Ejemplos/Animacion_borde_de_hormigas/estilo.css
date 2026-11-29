@@ -1,0 +1,45 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.seleccion {
+    width: 300px;
+    padding: 40px;
+    text-align: center;
+    font-weight: bold;
+    border: 3px solid transparent;
+    background: linear-gradient(white,white) padding-box,repeating-linear-gradient(45deg,#0f172a 0 8px,white 8px 16px) border-box;
+    background-size: auto,22.6px 22.6px;
+    animation: hormigas 1s linear infinite;
+}
+
+@keyframes hormigas {
+    to {
+        background-position: 0 0,22.6px 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}

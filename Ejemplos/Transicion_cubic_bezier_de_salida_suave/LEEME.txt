@@ -1,0 +1,6 @@
+Transición · cubic-bezier de salida suave
+Tema: Transiciones
+
+transition-timing-function: cubic-bezier(.25,1,.5,1). Curva a medida: sale muy rápido y se posa despacio.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

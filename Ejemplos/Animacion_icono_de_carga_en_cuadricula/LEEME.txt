@@ -1,0 +1,6 @@
+Animación · icono de carga en cuadrícula
+Tema: Animaciones
+
+Nueve cuadrados con la misma animación de escala y retardos en diagonal.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

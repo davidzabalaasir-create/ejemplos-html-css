@@ -1,0 +1,6 @@
+Animación · parpadeo
+Tema: Animaciones
+
+opacity pasa de 1 a 0.2 una y otra vez. Úsalo poco: un parpadeo constante cansa la vista.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

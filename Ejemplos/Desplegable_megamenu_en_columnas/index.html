@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · megamenú en columnas</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Un panel ancho con grid-template-columns: repeat(3, 1fr) muestra muchas opciones agrupadas. -->
+        <p class="nota">Pasa el ratón por «Cursos» o llega con la tecla Tab.</p>
+        <nav class="barra">
+            <ul class="menu">
+                <li><a href="#">Inicio</a></li>
+                <li class="desplegable mega">
+                    <a href="#">Cursos ▾</a>
+                    <div class="submenu panel">
+                        <section>
+                            <h3>Estructura</h3>
+                            <a href="#">HTML básico</a>
+                            <a href="#">Formularios</a>
+                            <a href="#">Tablas</a>
+                        </section>
+                        <section>
+                            <h3>Estilo</h3>
+                            <a href="#">Colores</a>
+                            <a href="#">Tipografía</a>
+                            <a href="#">Animaciones</a>
+                        </section>
+                        <section>
+                            <h3>Maquetación</h3>
+                            <a href="#">Flexbox</a>
+                            <a href="#">Grid</a>
+                            <a href="#">Responsive</a>
+                        </section>
+                    </div>
+                </li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </body>
+</html>

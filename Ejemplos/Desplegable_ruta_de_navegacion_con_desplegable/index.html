@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · ruta de navegación con desplegable</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- En una ruta de migas, un tramo esconde las secciones hermanas en un desplegable. -->
+        <p class="nota">Pasa el ratón por «Cursos».</p>
+        <nav class="migas" aria-label="Ruta">
+            <ol class="menu">
+                <li><a href="#">Inicio</a></li>
+                <li class="desplegable">
+                    <a href="#">Cursos ▾</a>
+                    <ul class="submenu">
+                        <li><a href="#">Talleres</a></li>
+                        <li><a href="#">Másteres</a></li>
+                        <li><a href="#">Cursos cortos</a></li>
+                    </ul>
+                </li>
+                <li aria-current="page">CSS avanzado</li>
+            </ol>
+        </nav>
+    </body>
+</html>

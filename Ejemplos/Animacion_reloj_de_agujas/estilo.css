@@ -1,0 +1,82 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.reloj {
+    position: relative;
+    width: 160px;
+    height: 160px;
+    border: 6px solid #0f172a;
+    border-radius: 50%;
+    background: white;
+}
+
+.reloj span {
+    position: absolute;
+    left: 50%;
+    bottom: 50%;
+    transform-origin: bottom center;
+    background: #0f172a;
+    border-radius: 3px;
+}
+
+.horas {
+    width: 6px;
+    height: 45px;
+    margin-left: -3px;
+    animation: girar 72s linear infinite;
+}
+
+.minutos {
+    width: 4px;
+    height: 65px;
+    margin-left: -2px;
+    animation: girar 6s linear infinite;
+}
+
+.reloj .minutos {
+    background: #dc2626;
+}
+
+.reloj::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 12px;
+    height: 12px;
+    margin: -6px;
+    border-radius: 50%;
+    background: #0f172a;
+}
+
+@keyframes girar {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}

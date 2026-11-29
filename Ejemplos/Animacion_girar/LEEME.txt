@@ -1,0 +1,6 @@
+Animación · girar
+Tema: Animaciones
+
+@keyframes con rotate de 0 a 360 grados y animation-iteration-count: infinite hacen que el cuadro no pare de girar.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

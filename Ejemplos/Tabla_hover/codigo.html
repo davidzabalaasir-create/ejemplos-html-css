@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Tabla hover</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Tabla hover</h1><p>El hover está en la fila para resaltar todas sus celdas.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Tabla hover&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- El hover está en la fila para resaltar todas sus celdas. --&gt;
+        &lt;!-- El hover está en la fila para resaltar todas sus celdas. --&gt;
+        &lt;table&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;Nombre&lt;/th&gt;
+                    &lt;th&gt;Dato&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;Ana&lt;/td&gt;
+                    &lt;td&gt;8&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;Luis&lt;/td&gt;
+                    &lt;td&gt;9&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+table {
+    border-collapse: collapse;
+    margin: 20px auto;
+}
+
+th,td {
+    border: 1px solid #333;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #dbeaf5;
+}
+
+tbody tr:hover {
+    background: gold;
+}
+</code></pre></main></body></html>

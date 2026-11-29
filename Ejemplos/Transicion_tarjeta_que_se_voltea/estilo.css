@@ -1,0 +1,63 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.tarjeta {
+    width: 260px;
+    height: 160px;
+    perspective: 800px;
+}
+
+.giro {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform .8s ease;
+    transform-style: preserve-3d;
+}
+
+.tarjeta:hover .giro {
+    transform: rotateY(180deg);
+}
+
+.cara {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+    text-align: center;
+    border-radius: 14px;
+    backface-visibility: hidden;
+    font-weight: bold;
+}
+
+.frente {
+    background: #2563eb;
+    color: white;
+}
+
+.detras {
+    background: #fde68a;
+    color: #78350f;
+    transform: rotateY(180deg);
+}

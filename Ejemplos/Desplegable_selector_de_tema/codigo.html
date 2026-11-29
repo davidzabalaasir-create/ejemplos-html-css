@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Desplegable · selector de tema</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Desplegable · selector de tema</h1><p>Un details con tres opciones de tema; cada radio muestra un círculo con los colores del tema.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Desplegable · selector de tema&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Un details con tres opciones de tema; cada radio muestra un círculo con los colores del tema. --&gt;
+        &lt;details class=&quot;flotante&quot;&gt;
+            &lt;summary class=&quot;boton&quot;&gt;🎨 Tema ▾&lt;/summary&gt;
+            &lt;fieldset class=&quot;lista temas&quot;&gt;
+                &lt;legend&gt;Tema&lt;/legend&gt;
+                &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;tema&quot; checked&gt;&lt;span class=&quot;claro&quot;&gt;&lt;/span&gt; Claro&lt;/label&gt;
+                &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;tema&quot;&gt;&lt;span class=&quot;oscuro&quot;&gt;&lt;/span&gt; Oscuro&lt;/label&gt;
+                &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;tema&quot;&gt;&lt;span class=&quot;sepia&quot;&gt;&lt;/span&gt; Sepia&lt;/label&gt;
+            &lt;/fieldset&gt;
+        &lt;/details&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 340px;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.flotante {
+    position: relative;
+    display: inline-block;
+}
+
+.flotante &gt; summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.flotante &gt; summary::-webkit-details-marker {
+    display: none;
+}
+
+.lista {
+    position: absolute;
+    z-index: 5;
+    list-style: none;
+    margin: 6px 0 0;
+    padding: 6px 0;
+    min-width: 200px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 12px 30px rgba(15,23,42,.18);
+}
+
+.lista a {
+    display: block;
+    padding: 10px 16px;
+    color: #1e293b;
+    text-decoration: none;
+}
+
+.lista a:hover {
+    background: #f1f5f9;
+}
+
+.boton {
+    padding: 10px 16px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+.temas {
+    display: grid;
+    gap: 4px;
+    border: 0;
+    padding: 8px;
+}
+
+.temas legend {
+    font-size: 12px;
+    color: #64748b;
+    padding: 4px 8px;
+}
+
+.temas label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.temas input {
+    accent-color: #2563eb;
+}
+
+.temas span {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 1px solid #94a3b8;
+}
+
+.claro {
+    background: linear-gradient(135deg,#fff 50%,#2563eb 50%);
+}
+
+.oscuro {
+    background: linear-gradient(135deg,#0f172a 50%,#fbbf24 50%);
+}
+
+.sepia {
+    background: linear-gradient(135deg,#f5e6c8 50%,#78350f 50%);
+}
+</code></pre></main></body></html>

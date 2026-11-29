@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · encuesta</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Encuesta con valoración del 1 al 5 en radios en fila, una pregunta de sí o no y un comentario. -->
+        <form class="formulario" action="#">
+            <fieldset>
+                <legend>¿Qué te ha parecido el curso?</legend>
+                <div class="escala">
+                    <label><input type="radio" name="nota" value="1"> 1</label>
+                    <label><input type="radio" name="nota" value="2"> 2</label>
+                    <label><input type="radio" name="nota" value="3"> 3</label>
+                    <label><input type="radio" name="nota" value="4"> 4</label>
+                    <label><input type="radio" name="nota" value="5"> 5</label>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>¿Lo recomendarías?</legend>
+                <label><input type="radio" name="recomienda" value="si"> Sí</label>
+                <label><input type="radio" name="recomienda" value="no"> No</label>
+            </fieldset>
+            <div class="campo">
+                <label for="ec">Comentario</label>
+                <textarea class="control" id="ec" name="comentario" rows="3"></textarea>
+            </div>
+            <button class="enviar" type="submit">Enviar</button>
+        </form>
+    </body>
+</html>

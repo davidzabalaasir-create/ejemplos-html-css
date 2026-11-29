@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · atributo minlength</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- minlength="8" exige al menos 8 caracteres antes de enviar. -->
+        <form class="formulario" action="#">
+            <div class="campo">
+                <label for="mn">Contraseña</label>
+                <input class="control" id="mn" name="clave" type="password" minlength="8" required>
+                <p class="ayuda">Mínimo 8 caracteres.</p>
+            </div>
+            <button class="enviar" type="submit">Enviar</button>
+        </form>
+    </body>
+</html>

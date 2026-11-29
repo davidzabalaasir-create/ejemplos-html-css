@@ -1,0 +1,6 @@
+Grid · diseño de revista
+Tema: Flexbox avanzado y CSS Grid
+
+Áreas de distinto tamaño para un titular grande, una foto y dos noticias pequeñas.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

@@ -1,0 +1,90 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 340px;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.submenu {
+    list-style: none;
+    margin: 0;
+    padding: 6px 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 190px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 10px 24px rgba(15,23,42,.18);
+    z-index: 10;
+}
+
+.submenu a {
+    color: #1e293b;
+    padding: 10px 16px;
+}
+
+.submenu a:hover, .submenu a:focus {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.submenu {
+    display: none;
+}
+
+.desplegable:hover > .submenu, .desplegable:focus-within > .submenu {
+    display: block;
+}
+
+.hueco {
+    height: 160px;
+}
+
+.pie {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 18px;
+    background: #0f172a;
+    color: #cbd5e1;
+    border-radius: 10px;
+}
+
+.pie .desplegable {
+    position: relative;
+}
+
+.pie .desplegable > a {
+    color: white;
+    text-decoration: none;
+}
+
+.pie .submenu {
+    top: auto;
+    bottom: calc(100% + 8px);
+    left: auto;
+    right: 0;
+}
+
+.pie .submenu a {
+    display: block;
+    text-decoration: none;
+}

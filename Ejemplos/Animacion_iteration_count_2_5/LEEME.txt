@@ -1,0 +1,6 @@
+Animación · iteration-count 2.5
+Tema: Animaciones
+
+animation-iteration-count: 2.5. Admite decimales: se detiene a mitad de la tercera vuelta. Pasa el ratón por el carril para empezar.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

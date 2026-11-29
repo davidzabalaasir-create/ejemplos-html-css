@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · select con optgroup</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- <optgroup label="…"> agrupa las opciones de un select bajo un título que no se puede elegir. -->
+        <form class="formulario" action="#">
+            <div class="campo">
+                <label for="plato">Plato</label>
+                <select class="control" id="plato" name="plato">
+                    <optgroup label="Entrantes">
+                        <option>Ensalada</option>
+                        <option>Sopa</option>
+                    </optgroup>
+                    <optgroup label="Principales">
+                        <option>Pasta</option>
+                        <option>Verduras al horno</option>
+                    </optgroup>
+                </select>
+            </div>
+            <button class="enviar" type="submit">Enviar</button>
+        </form>
+    </body>
+</html>

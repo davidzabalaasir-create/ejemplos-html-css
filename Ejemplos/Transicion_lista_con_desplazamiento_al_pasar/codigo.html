@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Transición · lista con desplazamiento al pasar</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Transición · lista con desplazamiento al pasar</h1><p>Cada opción crece su padding-left y colorea su borde izquierdo al pasar el ratón.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Transición · lista con desplazamiento al pasar&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Cada opción crece su padding-left y colorea su borde izquierdo al pasar el ratón. --&gt;
+        &lt;ul class=&quot;opciones&quot;&gt;
+            &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Mis pedidos&lt;/a&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Direcciones&lt;/a&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Métodos de envío&lt;/a&gt;&lt;/li&gt;
+            &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Ayuda&lt;/a&gt;&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.opciones {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 260px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #cbd5e1;
+}
+
+.opciones a {
+    display: block;
+    padding: 12px 16px;
+    color: #1e293b;
+    text-decoration: none;
+    border-left: 4px solid transparent;
+    transition: padding-left .25s,border-color .25s,background-color .25s;
+}
+
+.opciones a:hover {
+    padding-left: 26px;
+    border-left-color: #2563eb;
+    background: #eff6ff;
+}
+</code></pre></main></body></html>

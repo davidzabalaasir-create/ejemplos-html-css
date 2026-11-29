@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · campo con prefijo y sufijo</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Prefijo y sufijo son span dentro de un flex con borde; el input no lleva borde y crece con flex: 1. -->
+        <form class="formulario" action="#">
+            <label for="pf">Precio</label>
+            <div class="grupo">
+                <span>€</span>
+                <input id="pf" type="number" min="0" value="25">
+                <span>,00</span>
+            </div>
+            <label for="pf2">Tu web</label>
+            <div class="grupo">
+                <span>https://</span>
+                <input id="pf2" placeholder="miweb.es">
+            </div>
+        </form>
+    </body>
+</html>

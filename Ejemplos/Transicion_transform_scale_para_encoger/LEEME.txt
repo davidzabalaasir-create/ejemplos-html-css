@@ -1,0 +1,6 @@
+Transición · transform scale para encoger
+Tema: Transiciones
+
+transform: scale(.8) con transition: transform .4s. Encoge la caja al 80 %.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

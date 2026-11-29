@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · atributo inputmode</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- inputmode elige el teclado del móvil sin cambiar el tipo de campo: numeric, decimal, tel, email… -->
+        <form class="formulario" action="#">
+            <div class="campo">
+                <label for="im1">Código de verificación</label>
+                <input class="control" id="im1" name="codigo" inputmode="numeric" autocomplete="one-time-code">
+            </div>
+            <div class="campo">
+                <label for="im2">Precio</label>
+                <input class="control" id="im2" name="precio" inputmode="decimal">
+            </div>
+            <button class="enviar" type="submit">Enviar</button>
+        </form>
+    </body>
+</html>

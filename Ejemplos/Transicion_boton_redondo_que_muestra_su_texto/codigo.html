@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Transición · botón redondo que muestra su texto</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Transición · botón redondo que muestra su texto</h1><p>El botón mide lo mismo que su icono y, al pasar el ratón, crece su max-width y aparece el texto.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Transición · botón redondo que muestra su texto&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- El botón mide lo mismo que su icono y, al pasar el ratón, crece su max-width y aparece el texto. --&gt;
+        &lt;a class=&quot;redondo&quot; href=&quot;#&quot;&gt;
+            &lt;span class=&quot;icono&quot;&gt;+&lt;/span&gt;
+            &lt;span class=&quot;texto&quot;&gt;Añadir a la lista&lt;/span&gt;
+        &lt;/a&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.redondo {
+    display: inline-flex;
+    align-items: center;
+    max-width: 52px;
+    height: 52px;
+    overflow: hidden;
+    white-space: nowrap;
+    background: #16a34a;
+    color: white;
+    border-radius: 26px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: max-width .4s ease;
+}
+
+.icono {
+    flex: 0 0 52px;
+    text-align: center;
+    font-size: 26px;
+}
+
+.texto {
+    padding-right: 20px;
+}
+
+.redondo:hover {
+    max-width: 260px;
+}
+</code></pre></main></body></html>

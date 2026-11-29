@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · botones de radio</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- <input type="radio"> con el mismo name forma un grupo: solo se puede elegir una opción. -->
+        <form class="formulario" action="#">
+            <p><strong>Turno</strong></p>
+            <label class="opcion"><input type="radio" name="turno" value="manana" checked> Mañana</label>
+            <label class="opcion"><input type="radio" name="turno" value="tarde"> Tarde</label>
+            <label class="opcion"><input type="radio" name="turno" value="noche"> Noche</label>
+            <button class="enviar" type="submit">Enviar</button>
+        </form>
+    </body>
+</html>

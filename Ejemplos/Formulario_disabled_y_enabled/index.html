@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · :disabled y :enabled</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- :disabled da estilo a los campos desactivados y :enabled a los activos. -->
+        <form class="formulario" action="#">
+            <div class="campo">
+                <label for="de1">Activo</label>
+                <input class="control" id="de1" value="Puedes escribir">
+            </div>
+            <div class="campo">
+                <label for="de2">Desactivado</label>
+                <input class="control" id="de2" value="No puedes escribir" disabled>
+            </div>
+        </form>
+    </body>
+</html>

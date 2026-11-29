@@ -1,0 +1,63 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.marco {
+    position: relative;
+    width: 280px;
+    padding: 4px;
+    border-radius: 16px;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.marco::before {
+    content: "";
+    position: absolute;
+    left: -50%;
+    top: -150%;
+    width: 200%;
+    height: 400%;
+    z-index: -1;
+    background: conic-gradient(#2563eb,#db2777,#f59e0b,#16a34a,#2563eb);
+    animation: girar 4s linear infinite;
+}
+
+.contenido {
+    padding: 40px 20px;
+    background: white;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: bold;
+}
+
+@keyframes girar {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}

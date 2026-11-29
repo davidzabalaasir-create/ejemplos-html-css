@@ -1,0 +1,46 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.titulo {
+    position: relative;
+    display: inline-block;
+    font-size: 48px;
+    margin: 0;
+}
+
+.base {
+    color: #cbd5e1;
+}
+
+.color {
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #2563eb;
+    clip-path: inset(0 100% 0 0);
+    transition: clip-path .6s ease;
+}
+
+.titulo:hover .color {
+    clip-path: inset(0 0 0 0);
+}

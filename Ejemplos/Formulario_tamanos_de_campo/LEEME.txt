@@ -1,0 +1,6 @@
+Formulario · tamaños de campo
+Tema: Formularios
+
+Tres tamaños con la misma clase base y modificadores que cambian padding y font-size.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

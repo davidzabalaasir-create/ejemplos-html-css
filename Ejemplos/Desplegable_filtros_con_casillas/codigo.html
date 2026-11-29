@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Desplegable · filtros con casillas</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Desplegable · filtros con casillas</h1><p>El desplegable contiene casillas; :focus-within lo deja abierto mientras se marcan.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Desplegable · filtros con casillas&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- El desplegable contiene casillas; :focus-within lo deja abierto mientras se marcan. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Pasa el ratón por «Nivel» y marca opciones.&lt;/p&gt;
+        &lt;div class=&quot;desplegable filtro&quot;&gt;
+            &lt;button type=&quot;button&quot;&gt;Nivel ▾&lt;/button&gt;
+            &lt;fieldset class=&quot;submenu&quot;&gt;
+                &lt;legend class=&quot;oculto&quot;&gt;Nivel&lt;/legend&gt;
+                &lt;label&gt;&lt;input type=&quot;checkbox&quot; checked&gt; Inicial&lt;/label&gt;
+                &lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; Intermedio&lt;/label&gt;
+                &lt;label&gt;&lt;input type=&quot;checkbox&quot;&gt; Avanzado&lt;/label&gt;
+            &lt;/fieldset&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 340px;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.submenu {
+    list-style: none;
+    margin: 0;
+    padding: 6px 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 190px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 10px 24px rgba(15,23,42,.18);
+    z-index: 10;
+}
+
+.submenu a {
+    color: #1e293b;
+    padding: 10px 16px;
+}
+
+.submenu a:hover, .submenu a:focus {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.submenu {
+    display: none;
+}
+
+.desplegable:hover &gt; .submenu, .desplegable:focus-within &gt; .submenu {
+    display: block;
+}
+
+.filtro {
+    position: relative;
+    display: inline-block;
+}
+
+.filtro button {
+    padding: 10px 16px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: white;
+    font: inherit;
+}
+
+.filtro .submenu {
+    border: 0;
+    padding: 10px 14px;
+}
+
+.desplegable:hover &gt; .submenu, .desplegable:focus-within &gt; .submenu {
+    display: grid;
+    gap: 8px;
+}
+
+.oculto {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+</code></pre></main></body></html>

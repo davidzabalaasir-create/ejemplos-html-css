@@ -1,0 +1,25 @@
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* fixed se mantiene en la ventana. Reserva espacio si tapa el contenido. */
+body {
+    min-height: 1500px;
+    padding: 70px 20px;
+}
+
+.aviso {
+    position: fixed;
+    background: navy;
+    color: white;
+    padding: 20px;
+    bottom: 20px;
+    right: 20px;
+}

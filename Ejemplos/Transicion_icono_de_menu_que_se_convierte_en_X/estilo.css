@@ -1,0 +1,60 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.oculto {
+    position: absolute;
+    opacity: 0;
+}
+
+.hamburguesa {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 44px;
+    height: 34px;
+    padding: 4px;
+    cursor: pointer;
+}
+
+.hamburguesa span {
+    height: 4px;
+    background: #0f172a;
+    border-radius: 2px;
+    transition: transform .3s ease,opacity .3s ease;
+}
+
+#menu:checked + .hamburguesa span:nth-child(1) {
+    transform: translateY(11px) rotate(45deg);
+}
+
+#menu:checked + .hamburguesa span:nth-child(2) {
+    opacity: 0;
+}
+
+#menu:checked + .hamburguesa span:nth-child(3) {
+    transform: translateY(-11px) rotate(-45deg);
+}
+
+#menu:focus-visible + .hamburguesa {
+    outline: 3px solid #2563eb;
+}

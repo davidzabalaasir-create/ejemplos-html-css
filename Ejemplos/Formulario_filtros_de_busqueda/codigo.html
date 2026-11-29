@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Formulario · filtros de búsqueda</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Formulario · filtros de búsqueda</h1><p>Panel lateral de filtros con casillas, rango de precio y orden, agrupado con fieldset.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Formulario · filtros de búsqueda&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Panel lateral de filtros con casillas, rango de precio y orden, agrupado con fieldset. --&gt;
+        &lt;form class=&quot;filtros&quot; action=&quot;#&quot;&gt;
+            &lt;h2&gt;Filtrar&lt;/h2&gt;
+            &lt;fieldset&gt;
+                &lt;legend&gt;Categoría&lt;/legend&gt;
+                &lt;label&gt;&lt;input type=&quot;checkbox&quot; name=&quot;cat&quot; value=&quot;libros&quot;&gt; Libros&lt;/label&gt;
+                &lt;label&gt;&lt;input type=&quot;checkbox&quot; name=&quot;cat&quot; value=&quot;cursos&quot;&gt; Cursos&lt;/label&gt;
+                &lt;label&gt;&lt;input type=&quot;checkbox&quot; name=&quot;cat&quot; value=&quot;talleres&quot;&gt; Talleres&lt;/label&gt;
+            &lt;/fieldset&gt;
+            &lt;fieldset&gt;
+                &lt;legend&gt;Precio máximo&lt;/legend&gt;
+                &lt;input type=&quot;range&quot; name=&quot;precio&quot; min=&quot;0&quot; max=&quot;200&quot; value=&quot;80&quot; aria-label=&quot;Precio máximo&quot;&gt;
+            &lt;/fieldset&gt;
+            &lt;label for=&quot;orden&quot;&gt;Ordenar por&lt;/label&gt;
+            &lt;select id=&quot;orden&quot; name=&quot;orden&quot;&gt;&lt;option&gt;Más recientes&lt;/option&gt;&lt;option&gt;Precio&lt;/option&gt;&lt;/select&gt;
+            &lt;button class=&quot;enviar&quot; type=&quot;submit&quot;&gt;Aplicar&lt;/button&gt;
+        &lt;/form&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.formulario {
+    max-width: 440px;
+    padding: 24px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.12);
+}
+
+.campo {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, textarea, button {
+    font: inherit;
+}
+
+.control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    background: white;
+    color: #1e293b;
+}
+
+.ayuda {
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+    font-weight: normal;
+}
+
+.enviar {
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+}
+
+input[type=file] {
+    max-width: 100%;
+}
+
+.filtros {
+    width: 260px;
+    padding: 18px;
+    background: white;
+    border-radius: 14px;
+    display: grid;
+    gap: 10px;
+}
+
+.filtros h2 {
+    margin: 0;
+}
+
+fieldset {
+    display: grid;
+    gap: 4px;
+    border: 0;
+    border-top: 1px solid #e2e8f0;
+    padding: 10px 0 0;
+    margin: 0;
+}
+
+legend {
+    font-weight: bold;
+}
+
+fieldset label {
+    font-weight: normal;
+}
+
+select {
+    padding: 8px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+}
+</code></pre></main></body></html>

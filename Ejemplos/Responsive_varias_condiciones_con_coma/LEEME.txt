@@ -1,0 +1,6 @@
+Responsive · varias condiciones con coma
+Tema: Responsive
+
+La coma funciona como «o»: basta con que se cumpla una de las condiciones.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

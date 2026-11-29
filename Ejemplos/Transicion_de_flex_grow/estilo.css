@@ -1,0 +1,53 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.paneles {
+    display: flex;
+    gap: 8px;
+    max-width: 520px;
+    height: 140px;
+}
+
+.paneles div {
+    flex-grow: 1;
+    flex-basis: 0;
+    display: grid;
+    place-items: center;
+    background: #0ea5e9;
+    color: white;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: flex-grow .5s ease;
+}
+
+.paneles div:nth-child(2) {
+    background: #6366f1;
+}
+
+.paneles div:nth-child(3) {
+    background: #db2777;
+}
+
+.paneles div:hover {
+    flex-grow: 3;
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · registro</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Formulario de alta con nombre, correo, contraseña y aceptación de normas, todos obligatorios. -->
+        <form class="formulario" action="#">
+            <h1>Crear cuenta</h1>
+            <div class="campo">
+                <label for="rn">Nombre</label>
+                <input class="control" id="rn" name="nombre" autocomplete="name" required>
+            </div>
+            <div class="campo">
+                <label for="re">Correo</label>
+                <input class="control" id="re" name="correo" type="email" autocomplete="email" required>
+            </div>
+            <div class="campo">
+                <label for="rp">Contraseña</label>
+                <input class="control" id="rp" name="clave" type="password" minlength="8" autocomplete="new-password" required>
+                <p class="ayuda">Al menos 8 caracteres.</p>
+            </div>
+            <label class="normas"><input type="checkbox" name="normas" required> Acepto las normas de uso</label>
+            <button class="enviar" type="submit">Crear cuenta</button>
+        </form>
+    </body>
+</html>

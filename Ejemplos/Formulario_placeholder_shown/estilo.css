@@ -1,0 +1,82 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.formulario {
+    max-width: 440px;
+    padding: 24px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.12);
+}
+
+.campo {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, textarea, button {
+    font: inherit;
+}
+
+.control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    background: white;
+    color: #1e293b;
+}
+
+.ayuda {
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+    font-weight: normal;
+}
+
+.enviar {
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+}
+
+input[type=file] {
+    max-width: 100%;
+}
+
+.control:placeholder-shown {
+    border-color: #f59e0b;
+}
+
+.control:not(:placeholder-shown) {
+    border-color: #16a34a;
+}

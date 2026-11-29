@@ -1,0 +1,38 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+p {
+    max-width: 330px;
+    padding: 10px;
+    background: white;
+    border-radius: 8px;
+}
+
+.normal {
+    border-left: 4px solid #94a3b8;
+}
+
+.bonito {
+    text-wrap: pretty;
+    border-left: 4px solid #16a34a;
+}

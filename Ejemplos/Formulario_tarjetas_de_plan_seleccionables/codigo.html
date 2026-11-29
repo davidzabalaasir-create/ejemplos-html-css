@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Formulario · tarjetas de plan seleccionables</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Formulario · tarjetas de plan seleccionables</h1><p>Cada plan es un label con un radio dentro; :has(:checked) destaca el plan elegido.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Formulario · tarjetas de plan seleccionables&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Cada plan es un label con un radio dentro; :has(:checked) destaca el plan elegido. --&gt;
+        &lt;form class=&quot;planes&quot; action=&quot;#&quot;&gt;
+            &lt;label class=&quot;plan&quot;&gt;&lt;input type=&quot;radio&quot; name=&quot;plan&quot;&gt;&lt;strong&gt;Básico&lt;/strong&gt;&lt;span&gt;Gratis&lt;/span&gt;&lt;/label&gt;
+            &lt;label class=&quot;plan&quot;&gt;&lt;input type=&quot;radio&quot; name=&quot;plan&quot; checked&gt;&lt;strong&gt;Estudiante&lt;/strong&gt;&lt;span&gt;3 € al mes&lt;/span&gt;&lt;/label&gt;
+            &lt;label class=&quot;plan&quot;&gt;&lt;input type=&quot;radio&quot; name=&quot;plan&quot;&gt;&lt;strong&gt;Equipo&lt;/strong&gt;&lt;span&gt;9 € al mes&lt;/span&gt;&lt;/label&gt;
+        &lt;/form&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.formulario {
+    max-width: 440px;
+    padding: 24px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.12);
+}
+
+.campo {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, textarea, button {
+    font: inherit;
+}
+
+.control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    background: white;
+    color: #1e293b;
+}
+
+.ayuda {
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+    font-weight: normal;
+}
+
+.enviar {
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+}
+
+input[type=file] {
+    max-width: 100%;
+}
+
+.planes {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.plan {
+    position: relative;
+    width: 150px;
+    padding: 18px;
+    display: grid;
+    gap: 6px;
+    background: white;
+    border: 2px solid #e2e8f0;
+    border-radius: 14px;
+    cursor: pointer;
+}
+
+.plan input {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    accent-color: #2563eb;
+}
+
+.plan span {
+    font-weight: normal;
+    color: #64748b;
+}
+
+.plan:has(:checked) {
+    border-color: #2563eb;
+    box-shadow: 0 8px 20px rgba(37,99,235,.15);
+}
+</code></pre></main></body></html>

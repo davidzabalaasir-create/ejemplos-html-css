@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · container query con varias reglas</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · container query con varias reglas</h1><p>Dentro de un mismo @container se cambian varias cosas: columnas, tamaño del precio y botón.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · container query con varias reglas&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Dentro de un mismo @container se cambian varias cosas: columnas, tamaño del precio y botón. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Arrastra la esquina inferior derecha del recuadro para cambiar su ancho.&lt;/p&gt;
+        &lt;div class=&quot;redimensionable&quot;&gt;
+            &lt;div class=&quot;envoltorio&quot;&gt;
+                &lt;div class=&quot;producto&quot;&gt;
+                    &lt;h3&gt;Cuaderno A5&lt;/h3&gt;
+                    &lt;p class=&quot;precio&quot;&gt;4,50 €&lt;/p&gt;
+                    &lt;a class=&quot;boton&quot; href=&quot;#&quot;&gt;Añadir&lt;/a&gt;
+                &lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.redimensionable {
+    resize: horizontal;
+    overflow: auto;
+    width: 520px;
+    min-width: 200px;
+    max-width: 100%;
+    padding: 10px;
+    border: 2px dashed #94a3b8;
+    border-radius: 12px;
+}
+
+.envoltorio {
+    container-type: inline-size;
+}
+
+.producto {
+    display: grid;
+    gap: 8px;
+    padding: 14px;
+    background: white;
+    border-radius: 12px;
+}
+
+.producto h3, .precio {
+    margin: 0;
+}
+
+.precio {
+    font-weight: bold;
+    color: #16a34a;
+}
+
+.boton {
+    padding: 8px;
+    text-align: center;
+    background: #2563eb;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+@container (min-width: 380px) {
+    .producto {
+        grid-template-columns: 1fr auto auto;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .precio {
+        font-size: 22px;
+    }
+
+    .boton {
+        padding: 10px 18px;
+    }
+}
+</code></pre></main></body></html>

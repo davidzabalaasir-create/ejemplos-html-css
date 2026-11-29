@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Grid · cabecera auto 1fr auto</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Grid · cabecera auto 1fr auto</h1><p>grid-template-columns: auto 1fr auto: logo y botón a su medida y el buscador ocupa el centro.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Grid · cabecera auto 1fr auto&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- grid-template-columns: auto 1fr auto: logo y botón a su medida y el buscador ocupa el centro. --&gt;
+        &lt;header class=&quot;cabecera&quot;&gt;
+            &lt;strong&gt;Logo&lt;/strong&gt;
+            &lt;input type=&quot;search&quot; placeholder=&quot;Buscar&quot; aria-label=&quot;Buscar&quot;&gt;
+            &lt;a href=&quot;#&quot;&gt;Entrar&lt;/a&gt;
+        &lt;/header&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.rejilla {
+    display: grid;
+    gap: 10px;
+    padding: 10px;
+    background: #e2e8f0;
+    border-radius: 12px;
+}
+
+.item {
+    overflow-wrap: anywhere;
+    padding: 16px;
+    background: #2563eb;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.item:nth-child(2) {
+    background: #7c3aed;
+}
+
+.item:nth-child(3) {
+    background: #db2777;
+}
+
+.item:nth-child(4) {
+    background: #ea580c;
+}
+
+.item:nth-child(5) {
+    background: #16a34a;
+}
+
+.item:nth-child(6) {
+    background: #0891b2;
+}
+
+.cabecera {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 16px;
+    align-items: center;
+    padding: 12px 16px;
+    background: #1e293b;
+    color: white;
+    border-radius: 12px;
+}
+
+.cabecera input {
+    padding: 8px 12px;
+    font: inherit;
+    border: 0;
+    border-radius: 6px;
+}
+
+.cabecera a {
+    color: #fde68a;
+}
+</code></pre></main></body></html>

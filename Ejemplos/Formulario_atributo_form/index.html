@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · atributo form</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- El atributo form="id" une un botón o un campo a un formulario aunque esté fuera de él en el HTML. -->
+        <form class="formulario" id="pedido" action="#">
+            <div class="campo">
+                <label for="fa">Producto</label>
+                <input class="control" id="fa" name="producto">
+            </div>
+        </form>
+        <p class="nota">El botón está fuera del form, pero lo envía:</p>
+        <button class="enviar" type="submit" form="pedido">Enviar pedido</button>
+    </body>
+</html>

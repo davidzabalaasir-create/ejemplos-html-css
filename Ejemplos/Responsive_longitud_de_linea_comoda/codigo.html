@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · longitud de línea cómoda</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · longitud de línea cómoda</h1><p>Un artículo centrado con max-width: 65ch y margin: auto se lee bien en cualquier pantalla.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · longitud de línea cómoda&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Un artículo centrado con max-width: 65ch y margin: auto se lee bien en cualquier pantalla. --&gt;
+        &lt;article class=&quot;articulo&quot;&gt;
+            &lt;h1&gt;Cómo leer mejor&lt;/h1&gt;
+            &lt;p&gt;Las líneas de entre 45 y 75 caracteres son las más cómodas. En pantallas pequeñas el texto ocupa todo el ancho; en las grandes se queda en el centro con un ancho máximo para no cansar la vista.&lt;/p&gt;
+        &lt;/article&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.articulo {
+    max-width: 65ch;
+    margin: 0 auto;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+}
+
+.articulo h1 {
+    margin-top: 0;
+}
+</code></pre></main></body></html>

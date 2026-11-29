@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Animación · esqueleto de carga</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Animación · esqueleto de carga</h1><p>Bloques grises con un brillo que los recorre: indican dónde aparecerá el contenido.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Animación · esqueleto de carga&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Bloques grises con un brillo que los recorre: indican dónde aparecerá el contenido. --&gt;
+        &lt;div class=&quot;ficha&quot; aria-hidden=&quot;true&quot;&gt;
+            &lt;div class=&quot;avatar brillo&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;lineas&quot;&gt;
+                &lt;div class=&quot;linea brillo&quot;&gt;&lt;/div&gt;
+                &lt;div class=&quot;linea corta brillo&quot;&gt;&lt;/div&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.ficha {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    max-width: 400px;
+    padding: 16px;
+    background: white;
+    border-radius: 12px;
+}
+
+.avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.lineas {
+    flex: 1;
+}
+
+.linea {
+    height: 14px;
+    border-radius: 7px;
+    margin: 8px 0;
+}
+
+.corta {
+    width: 60%;
+}
+
+.brillo {
+    background: linear-gradient(90deg,#e2e8f0 25%,#f8fafc 50%,#e2e8f0 75%);
+    background-size: 200% 100%;
+    animation: brillo 1.4s linear infinite;
+}
+
+@keyframes brillo {
+    from {
+        background-position: 150% 0;
+    }
+
+    to {
+        background-position: -50% 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}
+</code></pre></main></body></html>

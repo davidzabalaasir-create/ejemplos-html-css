@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · atributo pattern</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- pattern compara el texto con una expresión regular: aquí, un código postal de 5 cifras. -->
+        <form class="formulario" action="#">
+            <div class="campo">
+                <label for="cp">Código postal</label>
+                <input class="control" id="cp" name="cp" pattern="[0-9]{5}" title="Cinco cifras" inputmode="numeric" required>
+                <p class="ayuda">Cinco cifras, por ejemplo 28001.</p>
+            </div>
+            <button class="enviar" type="submit">Enviar</button>
+        </form>
+    </body>
+</html>

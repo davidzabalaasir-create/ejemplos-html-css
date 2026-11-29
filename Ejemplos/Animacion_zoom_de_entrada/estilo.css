@@ -1,0 +1,53 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.ventana {
+    max-width: 320px;
+    padding: 24px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 20px 40px rgba(15,23,42,.18);
+    animation: zoom .5s cubic-bezier(.34,1.56,.64,1) both;
+}
+
+.ventana h2 {
+    margin: 0 0 6px;
+}
+
+@keyframes zoom {
+    from {
+        opacity: 0;
+        transform: scale(.6);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}

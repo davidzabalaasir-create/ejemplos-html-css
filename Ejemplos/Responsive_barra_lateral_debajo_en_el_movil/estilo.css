@@ -1,0 +1,52 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.pagina {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+main, aside {
+    padding: 24px;
+    border-radius: 12px;
+}
+
+main {
+    background: #dbeafe;
+    flex: 1;
+}
+
+aside {
+    background: #fde68a;
+}
+
+@media (min-width:700px) {
+    .pagina {
+        flex-direction: row;
+    }
+
+    aside {
+        width: 240px;
+    }
+}

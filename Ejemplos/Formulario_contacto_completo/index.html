@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · contacto completo</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Formulario de contacto clásico: nombre, correo, asunto y mensaje. -->
+        <form class="formulario" action="#">
+            <div class="campo">
+                <label for="cn">Nombre</label>
+                <input class="control" id="cn" name="nombre" required>
+            </div>
+            <div class="campo">
+                <label for="ce">Correo</label>
+                <input class="control" id="ce" name="correo" type="email" required>
+            </div>
+            <div class="campo">
+                <label for="ca">Asunto</label>
+                <select class="control" id="ca" name="asunto">
+                    <option>Información</option>
+                    <option>Matrícula</option>
+                    <option>Otro</option>
+                </select>
+            </div>
+            <div class="campo">
+                <label for="cm">Mensaje</label>
+                <textarea class="control" id="cm" name="mensaje" rows="4" required></textarea>
+            </div>
+            <button class="enviar" type="submit">Enviar</button>
+        </form>
+    </body>
+</html>

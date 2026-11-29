@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Animación · reloj de agujas</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Animación · reloj de agujas</h1><p>Dos agujas giran con transform-origin en su base: la larga da una vuelta en 6 s y la corta en 72 s.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Animación · reloj de agujas&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Dos agujas giran con transform-origin en su base: la larga da una vuelta en 6 s y la corta en 72 s. --&gt;
+        &lt;div class=&quot;reloj&quot; role=&quot;img&quot; aria-label=&quot;Reloj&quot;&gt;
+            &lt;span class=&quot;horas&quot;&gt;&lt;/span&gt;
+            &lt;span class=&quot;minutos&quot;&gt;&lt;/span&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.reloj {
+    position: relative;
+    width: 160px;
+    height: 160px;
+    border: 6px solid #0f172a;
+    border-radius: 50%;
+    background: white;
+}
+
+.reloj span {
+    position: absolute;
+    left: 50%;
+    bottom: 50%;
+    transform-origin: bottom center;
+    background: #0f172a;
+    border-radius: 3px;
+}
+
+.horas {
+    width: 6px;
+    height: 45px;
+    margin-left: -3px;
+    animation: girar 72s linear infinite;
+}
+
+.minutos {
+    width: 4px;
+    height: 65px;
+    margin-left: -2px;
+    animation: girar 6s linear infinite;
+}
+
+.reloj .minutos {
+    background: #dc2626;
+}
+
+.reloj::after {
+    content: &quot;&quot;;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 12px;
+    height: 12px;
+    margin: -6px;
+    border-radius: 50%;
+    background: #0f172a;
+}
+
+@keyframes girar {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}
+</code></pre></main></body></html>

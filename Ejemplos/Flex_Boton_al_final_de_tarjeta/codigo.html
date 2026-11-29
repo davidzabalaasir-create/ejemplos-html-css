@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Flex Boton al final de tarjeta</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Flex Boton al final de tarjeta</h1><p>Composición de página con Flexbox. Modifica anchos, separación y alineación de los elementos hijos.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Flex Boton al final de tarjeta&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Composición de página con Flexbox. Modifica anchos, separación y alineación de los elementos hijos. --&gt;
+        &lt;article&gt;
+            &lt;h2&gt;Producto&lt;/h2&gt;
+            &lt;p&gt;Descripción del producto.&lt;/p&gt;
+            &lt;a href=&quot;#&quot;&gt;Más información&lt;/a&gt;
+        &lt;/article&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Composición de página con Flexbox. Modifica anchos, separación y alineación de los elementos hijos. */
+article {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 300px;
+    width: 260px;
+    background: #eee;
+    padding: 20px;
+}
+</code></pre></main></body></html>

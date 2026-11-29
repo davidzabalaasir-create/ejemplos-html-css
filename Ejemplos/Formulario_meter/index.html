@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · meter</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- <meter> mide un valor dentro de un rango. Con low, high y optimum el navegador lo colorea según si es bueno o malo. -->
+        <form class="formulario" action="#">
+            <p><label for="m1">Espacio usado (bien)</label><br><meter id="m1" min="0" max="100" low="60" high="85" optimum="20" value="35">35</meter></p>
+            <p><label for="m2">Espacio usado (regular)</label><br><meter id="m2" min="0" max="100" low="60" high="85" optimum="20" value="70">70</meter></p>
+            <p><label for="m3">Espacio usado (mal)</label><br><meter id="m3" min="0" max="100" low="60" high="85" optimum="20" value="95">95</meter></p>
+        </form>
+    </body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · con atajos de teclado</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Cada opción muestra a la derecha un atajo en <kbd>; justify-content: space-between los separa. -->
+        <p class="nota">Pasa el ratón por «Cursos» o llega con la tecla Tab.</p>
+        <nav class="barra">
+            <ul class="menu">
+                <li><a href="#">Inicio</a></li>
+                <li class="desplegable">
+                    <a href="#">Editar ▾</a>
+                    <ul class="submenu">
+                        <li><a href="#">Copiar <kbd>Ctrl+C</kbd></a></li>
+                        <li><a href="#">Pegar <kbd>Ctrl+V</kbd></a></li>
+                        <li><a href="#">Deshacer <kbd>Ctrl+Z</kbd></a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </body>
+</html>

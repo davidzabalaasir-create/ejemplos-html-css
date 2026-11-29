@@ -1,0 +1,33 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.video {
+    width: 100%;
+    max-width: 640px;
+    aspect-ratio: 16 / 9;
+    display: grid;
+    place-items: center;
+    background: #0f172a;
+    color: white;
+    border-radius: 12px;
+}

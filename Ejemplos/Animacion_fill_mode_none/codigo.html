@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Animación · fill-mode none</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Animación · fill-mode none</h1><p>animation-fill-mode: none. Antes y después de la animación la bola está en su sitio normal, a la izquierda.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Animación · fill-mode none&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- animation-fill-mode: none. Antes y después de la animación la bola está en su sitio normal, a la izquierda. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Pasa el ratón y déjalo encima: la animación espera 1 s, va del centro al final y termina.&lt;/p&gt;
+        &lt;div class=&quot;carril&quot;&gt;&lt;span class=&quot;bola&quot;&gt;&lt;/span&gt;&lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.carril {
+    position: relative;
+    max-width: 420px;
+    height: 60px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 30px;
+}
+
+.bola {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #2563eb;
+}
+
+.carril:hover .bola {
+    animation: mover 1.5s ease 1s 1 none;
+}
+
+@keyframes mover {
+    from {
+        left: 40%;
+        background: #db2777;
+    }
+
+    to {
+        left: calc(100% - 50px);
+        background: #16a34a;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}
+</code></pre></main></body></html>

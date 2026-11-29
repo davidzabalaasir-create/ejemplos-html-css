@@ -1,0 +1,6 @@
+Responsive · unidad vw
+Tema: Responsive
+
+1vw es el 1 % del ancho de la ventana. Aquí la caja mide 60vw.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

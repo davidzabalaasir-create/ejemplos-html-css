@@ -1,0 +1,6 @@
+Flex avanzado · margin-top auto en columna
+Tema: Flexbox avanzado y CSS Grid
+
+En un menú en columna, margin-top: auto manda el último enlace al fondo.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

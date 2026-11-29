@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Menu horizontal</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Menu horizontal</h1><p>Flex se aplica al nav, padre de los enlaces.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Menu horizontal&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Flex se aplica al nav, padre de los enlaces. --&gt;
+        &lt;!-- Flex se aplica al nav, padre de los enlaces. --&gt;
+        &lt;nav&gt;
+            &lt;a href=&quot;#inicio&quot;&gt;Inicio&lt;/a&gt;
+            &lt;a href=&quot;#productos&quot;&gt;Productos&lt;/a&gt;
+            &lt;a href=&quot;#contacto&quot;&gt;Contacto&lt;/a&gt;
+        &lt;/nav&gt;
+        &lt;h1 id=&quot;inicio&quot;&gt;Inicio&lt;/h1&gt;
+        &lt;h2 id=&quot;productos&quot;&gt;Productos&lt;/h2&gt;
+        &lt;h2 id=&quot;contacto&quot;&gt;Contacto&lt;/h2&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+nav {
+    display: flex;
+    justify-content: space-around;
+    background: #222;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: gold;
+}
+</code></pre></main></body></html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · pantalla táctil</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · pantalla táctil</h1><p>(pointer: coarse) detecta un puntero poco preciso, como un dedo; ahí los botones se hacen más grandes.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · pantalla táctil&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- (pointer: coarse) detecta un puntero poco preciso, como un dedo; ahí los botones se hacen más grandes. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;En un móvil o tableta los botones son más grandes.&lt;/p&gt;
+        &lt;div class=&quot;botones&quot;&gt;
+            &lt;button type=&quot;button&quot;&gt;Anterior&lt;/button&gt;
+            &lt;button type=&quot;button&quot;&gt;Siguiente&lt;/button&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.botones {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 6px 12px;
+    font: inherit;
+    border: 0;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+}
+
+@media (pointer: coarse) {
+    button {
+        padding: 14px 24px;
+        font-size: 18px;
+    }
+}
+</code></pre></main></body></html>

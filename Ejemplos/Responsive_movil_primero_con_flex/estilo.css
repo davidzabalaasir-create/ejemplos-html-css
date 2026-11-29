@@ -1,0 +1,62 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.tarjeta {
+    padding: 16px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+}
+
+.tarjeta h2 {
+    margin: 0 0 4px;
+    font-size: 18px;
+}
+
+.tarjeta p {
+    margin: 0;
+    color: #64748b;
+}
+
+.fila {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+@media (min-width:600px) {
+    .fila {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .tarjeta {
+        flex: 1 1 calc(50% - 12px);
+    }
+}
+
+@media (min-width:900px) {
+    .tarjeta {
+        flex-basis: 0;
+    }
+}

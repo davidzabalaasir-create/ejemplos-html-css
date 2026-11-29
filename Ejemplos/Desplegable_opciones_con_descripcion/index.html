@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · opciones con descripción</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Cada opción tiene un título en negrita y una línea de descripción más pequeña. -->
+        <p class="nota">Pasa el ratón por «Cursos» o llega con la tecla Tab.</p>
+        <nav class="barra">
+            <ul class="menu">
+                <li><a href="#">Inicio</a></li>
+                <li class="desplegable">
+                    <a href="#">Cursos ▾</a>
+                    <ul class="submenu">
+                        <li><a href="#"><strong>HTML</strong><small>La estructura de la página</small></a></li>
+                        <li><a href="#"><strong>CSS</strong><small>Colores, cajas y diseño</small></a></li>
+                        <li><a href="#"><strong>Grid</strong><small>Maquetación en dos ejes</small></a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </body>
+</html>

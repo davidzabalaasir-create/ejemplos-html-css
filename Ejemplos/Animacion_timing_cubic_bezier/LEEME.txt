@@ -1,0 +1,6 @@
+Animación · timing cubic-bezier
+Tema: Animaciones
+
+animation-timing-function: cubic-bezier(.68,-0.6,.32,1.6). Curva a medida que se pasa de largo y vuelve.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

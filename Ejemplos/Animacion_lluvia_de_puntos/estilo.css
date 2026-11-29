@@ -1,0 +1,86 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.ventana {
+    position: relative;
+    width: 100%;
+    max-width: 360px;
+    height: 200px;
+    overflow: hidden;
+    background: #1e293b;
+    border-radius: 14px;
+}
+
+.ventana span {
+    position: absolute;
+    top: -20px;
+    width: 3px;
+    height: 16px;
+    background: #7dd3fc;
+    border-radius: 2px;
+    animation: caer 1.2s linear infinite;
+}
+
+.ventana span:nth-child(1) {
+    left: 10%;
+}
+
+.ventana span:nth-child(2) {
+    left: 28%;
+    animation-delay: -.4s;
+    animation-duration: 1s;
+}
+
+.ventana span:nth-child(3) {
+    left: 45%;
+    animation-delay: -.8s;
+}
+
+.ventana span:nth-child(4) {
+    left: 62%;
+    animation-delay: -.2s;
+    animation-duration: 1.4s;
+}
+
+.ventana span:nth-child(5) {
+    left: 78%;
+    animation-delay: -.6s;
+}
+
+.ventana span:nth-child(6) {
+    left: 92%;
+    animation-delay: -1s;
+    animation-duration: .9s;
+}
+
+@keyframes caer {
+    to {
+        transform: translateY(240px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}

@@ -1,0 +1,53 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.boton {
+    display: inline-block;
+    padding: 16px 30px;
+    background: #f59e0b;
+    color: #422006;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 10px;
+    animation: llamar 4s ease infinite;
+}
+
+@keyframes llamar {
+    0%, 15%, 100% {
+        transform: translateY(0);
+    }
+
+    5% {
+        transform: translateY(-10px);
+    }
+
+    10% {
+        transform: translateY(-4px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}

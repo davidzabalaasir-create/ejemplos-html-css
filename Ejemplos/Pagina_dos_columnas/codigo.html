@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Pagina dos columnas</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Pagina dos columnas</h1><p>Estructura reutilizable de cabecera, menú, dos columnas y pie.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Pagina dos columnas&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Estructura reutilizable de cabecera, menú, dos columnas y pie. --&gt;
+        &lt;!-- Estructura reutilizable de cabecera, menú, dos columnas y pie. --&gt;
+        &lt;header id=&quot;inicio&quot;&gt;
+            &lt;h1&gt;Pagina dos columnas&lt;/h1&gt;
+        &lt;/header&gt;
+        &lt;nav&gt;
+            &lt;a href=&quot;#inicio&quot;&gt;Inicio&lt;/a&gt;
+            &lt;a href=&quot;#contenido&quot;&gt;Contenido&lt;/a&gt;
+            &lt;a href=&quot;#pie&quot;&gt;Contacto&lt;/a&gt;
+        &lt;/nav&gt;
+        &lt;main id=&quot;contenido&quot;&gt;
+            &lt;div class=&quot;columnas&quot;&gt;
+                &lt;section&gt;
+                    &lt;h2&gt;Contenido principal&lt;/h2&gt;
+                    &lt;p&gt;Texto de la página.&lt;/p&gt;
+                    &lt;p&gt;Segundo párrafo de ejemplo.&lt;/p&gt;
+                &lt;/section&gt;
+                &lt;aside&gt;
+                    &lt;h2&gt;Información adicional&lt;/h2&gt;
+                    &lt;p&gt;Barra lateral.&lt;/p&gt;
+                &lt;/aside&gt;
+            &lt;/div&gt;
+        &lt;/main&gt;
+        &lt;footer id=&quot;pie&quot;&gt;Página de práctica · Contacto&lt;/footer&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+header,footer {
+    background: #17365d;
+    color: white;
+    padding: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    padding: 15px;
+    background: #dbeaf5;
+}
+
+nav a {
+    color: #17365d;
+}
+
+main {
+    padding: 25px;
+}
+
+article {
+    padding: 20px;
+    background: #f1f5f8;
+    margin-bottom: 20px;
+}
+
+img {
+    max-width: 100%;
+}
+
+.columnas {
+    display: flex;
+    gap: 25px;
+}
+
+section {
+    width: 70%;
+}
+
+aside {
+    width: 30%;
+    background: lightblue;
+    padding: 20px;
+}
+</code></pre></main></body></html>

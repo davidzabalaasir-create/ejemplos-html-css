@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Posicion Lateral fijo</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Posicion Lateral fijo</h1><p>Comprueba el desplazamiento y los límites del contenedor. Ajusta top, left, right, bottom y z-index según el ejercicio.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Posicion Lateral fijo&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Comprueba el desplazamiento y los límites del contenedor. Ajusta top, left, right, bottom y z-index según el ejercicio. --&gt;
+        &lt;aside&gt;Menú lateral&lt;/aside&gt;
+        &lt;main&gt;
+            &lt;h1&gt;Contenido&lt;/h1&gt;
+            &lt;p&gt;Desplázate.&lt;/p&gt;
+        &lt;/main&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Comprueba el desplazamiento y los límites del contenedor. Ajusta top, left, right, bottom y z-index según el ejercicio. */
+aside {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 120px;
+    height: 100%;
+    background: navy;
+    color: white;
+    padding: 15px;
+}
+
+main {
+    margin-left: 140px;
+    min-height: 1500px;
+}
+</code></pre></main></body></html>

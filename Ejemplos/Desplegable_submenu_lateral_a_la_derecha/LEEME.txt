@@ -1,0 +1,6 @@
+Desplegable · submenú lateral a la derecha
+Tema: Menús desplegables
+
+Dentro de un menú vertical, left: 100% y top: 0 colocan el submenú a la derecha de su opción.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

@@ -1,0 +1,6 @@
+Grid · grid-auto-columns
+Tema: Flexbox avanzado y CSS Grid
+
+Con grid-auto-flow: column, grid-auto-columns da ancho a cada columna nueva; ideal para una fila que se desliza.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

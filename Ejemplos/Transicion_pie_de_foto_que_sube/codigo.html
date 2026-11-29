@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Transición · pie de foto que sube</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Transición · pie de foto que sube</h1><p>El pie de foto empieza fuera de la imagen con translateY(100%) y sube a su sitio.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Transición · pie de foto que sube&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- El pie de foto empieza fuera de la imagen con translateY(100%) y sube a su sitio. --&gt;
+        &lt;figure class=&quot;foto&quot;&gt;
+            &lt;img src=&quot;imagen.svg&quot; alt=&quot;Paisaje de montañas&quot;&gt;
+            &lt;figcaption&gt;Ruta por la sierra · 12 km&lt;/figcaption&gt;
+        &lt;/figure&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.foto {
+    position: relative;
+    width: 320px;
+    margin: 0;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.foto img {
+    display: block;
+    width: 100%;
+}
+
+.foto figcaption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 14px;
+    background: rgba(255,255,255,.92);
+    color: #0f172a;
+    font-weight: bold;
+    transform: translateY(100%);
+    transition: transform .35s ease;
+}
+
+.foto:hover figcaption {
+    transform: translateY(0);
+}
+</code></pre></main></body></html>

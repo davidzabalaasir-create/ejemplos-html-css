@@ -1,0 +1,78 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.contenedor {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    background: #e2e8f0;
+    border-radius: 12px;
+}
+
+.item {
+    overflow-wrap: anywhere;
+    padding: 16px;
+    background: #2563eb;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.item:nth-child(2) {
+    background: #7c3aed;
+}
+
+.item:nth-child(3) {
+    background: #db2777;
+}
+
+.item:nth-child(4) {
+    background: #ea580c;
+}
+
+.item:nth-child(5) {
+    background: #16a34a;
+}
+
+.item:nth-child(6) {
+    background: #0891b2;
+}
+
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    max-width: 420px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.chips li {
+    padding: 6px 14px;
+    background: #e0e7ff;
+    color: #3730a3;
+    border-radius: 20px;
+    font-size: 14px;
+}

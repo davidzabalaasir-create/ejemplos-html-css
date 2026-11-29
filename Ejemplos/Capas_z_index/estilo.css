@@ -1,0 +1,37 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+.padre {
+    position: relative;
+    height: 300px;
+}
+
+.uno,.dos {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    padding: 20px;
+}
+
+.uno {
+    left: 20px;
+    top: 20px;
+    background: coral;
+    z-index: 1;
+}
+
+.dos {
+    left: 100px;
+    top: 100px;
+    background: lightblue;
+    z-index: 2;
+}

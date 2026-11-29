@@ -1,0 +1,20 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+img {
+    width: 300px;
+    border: 6px solid gray;
+}
+
+img:hover {
+    border-color: orange;
+}

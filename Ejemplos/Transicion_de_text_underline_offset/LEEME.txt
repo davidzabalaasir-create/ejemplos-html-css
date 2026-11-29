@@ -1,0 +1,6 @@
+Transición de text-underline-offset
+Tema: Transiciones
+
+transition: text-underline-offset .5s ease. El subrayado se separa del texto.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

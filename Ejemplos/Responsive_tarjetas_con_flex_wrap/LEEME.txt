@@ -1,0 +1,6 @@
+Responsive · tarjetas con flex-wrap
+Tema: Responsive
+
+flex-wrap: wrap y flex: 1 1 200px hacen que las tarjetas bajen de línea cuando no caben.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

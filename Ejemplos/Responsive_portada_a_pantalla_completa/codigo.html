@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · portada a pantalla completa</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · portada a pantalla completa</h1><p>min-height: 100dvh hace que la portada ocupe exactamente la pantalla visible, también en el móvil.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · portada a pantalla completa&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- min-height: 100dvh hace que la portada ocupe exactamente la pantalla visible, también en el móvil. --&gt;
+        &lt;header class=&quot;portada&quot;&gt;
+            &lt;h1&gt;Bienvenida al curso&lt;/h1&gt;
+            &lt;p&gt;Todo lo que necesitas para empezar.&lt;/p&gt;
+            &lt;a href=&quot;#contenido&quot;&gt;Empezar ↓&lt;/a&gt;
+        &lt;/header&gt;
+        &lt;main id=&quot;contenido&quot;&gt;&lt;p&gt;Contenido.&lt;/p&gt;&lt;/main&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+body {
+    margin: 0;
+}
+
+.portada {
+    min-height: 100dvh;
+    display: grid;
+    place-content: center;
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(135deg,#1e3a8a,#7c3aed);
+    color: white;
+}
+
+.portada h1 {
+    font-size: clamp(2rem,6vw,4rem);
+    margin: 0;
+}
+
+.portada a {
+    color: #fde68a;
+}
+
+main {
+    padding: 20px;
+}
+</code></pre></main></body></html>

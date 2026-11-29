@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · atributo spellcheck</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- spellcheck="false" quita el subrayado rojo de ortografía, útil para códigos o nombres de usuario. -->
+        <form class="formulario" action="#">
+            <div class="campo">
+                <label for="sp1">Con corrector</label>
+                <textarea class="control" id="sp1" rows="2">Esto tiene un herror</textarea>
+            </div>
+            <div class="campo">
+                <label for="sp2">Sin corrector</label>
+                <textarea class="control" id="sp2" rows="2" spellcheck="false">Esto tiene un herror</textarea>
+            </div>
+        </form>
+    </body>
+</html>

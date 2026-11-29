@@ -1,0 +1,60 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.carrera {
+    max-width: 440px;
+    padding: 16px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+}
+
+.fila {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 10px 0;
+}
+
+.etiqueta {
+    width: 110px;
+    font: 13px monospace;
+    color: #475569;
+}
+
+.bola {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #94a3b8;
+    transition: transform 1.5s linear;
+}
+
+.prueba {
+    background: #2563eb;
+    transition-timing-function: step-end;
+}
+
+.carrera:hover .bola {
+    transform: translateX(250px);
+}

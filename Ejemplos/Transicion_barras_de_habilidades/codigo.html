@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Transición · barras de habilidades</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Transición · barras de habilidades</h1><p>Cada barra crece hasta su porcentaje cuando el ratón está sobre el bloque.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Transición · barras de habilidades&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Cada barra crece hasta su porcentaje cuando el ratón está sobre el bloque. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Pasa el ratón por el bloque.&lt;/p&gt;
+        &lt;div class=&quot;habilidades&quot;&gt;
+            &lt;p&gt;HTML&lt;/p&gt;
+            &lt;div class=&quot;barra&quot;&gt;&lt;span class=&quot;html&quot;&gt;&lt;/span&gt;&lt;/div&gt;
+            &lt;p&gt;CSS&lt;/p&gt;
+            &lt;div class=&quot;barra&quot;&gt;&lt;span class=&quot;css&quot;&gt;&lt;/span&gt;&lt;/div&gt;
+            &lt;p&gt;Diseño&lt;/p&gt;
+            &lt;div class=&quot;barra&quot;&gt;&lt;span class=&quot;diseno&quot;&gt;&lt;/span&gt;&lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.habilidades {
+    max-width: 380px;
+    padding: 16px;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #cbd5e1;
+}
+
+.habilidades p {
+    margin: 8px 0 4px;
+    font-weight: bold;
+}
+
+.barra {
+    height: 12px;
+    background: #e2e8f0;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.barra span {
+    display: block;
+    height: 100%;
+    width: 0;
+    background: #2563eb;
+    transition: width 1s ease;
+}
+
+.habilidades:hover .html {
+    width: 90%;
+}
+
+.habilidades:hover .css {
+    width: 75%;
+}
+
+.habilidades:hover .diseno {
+    width: 55%;
+    background: #db2777;
+}
+</code></pre></main></body></html>

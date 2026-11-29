@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Transición · lista escalonada</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Transición · lista escalonada</h1><p>Cada elemento usa un transition-delay mayor con :nth-child, así los cambios aparecen uno detrás de otro.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Transición · lista escalonada&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Cada elemento usa un transition-delay mayor con :nth-child, así los cambios aparecen uno detrás de otro. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Pasa el ratón por la lista.&lt;/p&gt;
+        &lt;ul class=&quot;lista&quot;&gt;
+            &lt;li&gt;Primero&lt;/li&gt;
+            &lt;li&gt;Segundo&lt;/li&gt;
+            &lt;li&gt;Tercero&lt;/li&gt;
+            &lt;li&gt;Cuarto&lt;/li&gt;
+            &lt;li&gt;Quinto&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.lista {
+    list-style: none;
+    padding: 16px;
+    margin: 0;
+    max-width: 360px;
+    background: white;
+    border-radius: 12px;
+    border: 1px solid #cbd5e1;
+}
+
+.lista li {
+    padding: 8px 12px;
+    margin: 6px 0;
+    background: #e0e7ff;
+    border-radius: 6px;
+    transition: transform .4s ease,background-color .4s ease;
+}
+
+.lista:hover li {
+    transform: translateX(40px);
+    background: #a5b4fc;
+}
+
+.lista li:nth-child(2) {
+    transition-delay: .1s;
+}
+
+.lista li:nth-child(3) {
+    transition-delay: .2s;
+}
+
+.lista li:nth-child(4) {
+    transition-delay: .3s;
+}
+
+.lista li:nth-child(5) {
+    transition-delay: .4s;
+}
+</code></pre></main></body></html>

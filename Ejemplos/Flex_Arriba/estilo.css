@@ -1,0 +1,28 @@
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* display:flex va en el padre. justify-content distribuye en el eje principal; align-items alinea en el transversal. */
+.contenedor {
+    display: flex;
+    gap: 15px;
+    background: #eee;
+    padding: 20px;
+}
+
+.contenedor > div {
+    padding: 20px;
+    background: lightblue;
+}
+
+.contenedor {
+    height: 250px;
+    align-items: flex-start;
+}

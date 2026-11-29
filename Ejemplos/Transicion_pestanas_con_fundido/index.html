@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Transición · pestañas con fundido</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Botones de radio ocultos eligen la pestaña; el panel elegido pasa de opacity 0 a 1. -->
+        <div class="pestanas">
+            <input type="radio" name="tab" id="t1" checked>
+            <label for="t1">HTML</label>
+            <input type="radio" name="tab" id="t2">
+            <label for="t2">CSS</label>
+            <div class="paneles">
+                <p class="p1">HTML define la estructura de la página.</p>
+                <p class="p2">CSS define su aspecto.</p>
+            </div>
+        </div>
+    </body>
+</html>

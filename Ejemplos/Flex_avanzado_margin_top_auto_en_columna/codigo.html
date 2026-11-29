@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Flex avanzado · margin-top auto en columna</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Flex avanzado · margin-top auto en columna</h1><p>En un menú en columna, margin-top: auto manda el último enlace al fondo.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Flex avanzado · margin-top auto en columna&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- En un menú en columna, margin-top: auto manda el último enlace al fondo. --&gt;
+        &lt;nav class=&quot;lateral&quot;&gt;
+            &lt;a href=&quot;#&quot;&gt;Panel&lt;/a&gt;
+            &lt;a href=&quot;#&quot;&gt;Tareas&lt;/a&gt;
+            &lt;a href=&quot;#&quot;&gt;Mensajes&lt;/a&gt;
+            &lt;a class=&quot;salir&quot; href=&quot;#&quot;&gt;Cerrar sesión&lt;/a&gt;
+        &lt;/nav&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.contenedor {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    background: #e2e8f0;
+    border-radius: 12px;
+}
+
+.item {
+    overflow-wrap: anywhere;
+    padding: 16px;
+    background: #2563eb;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.item:nth-child(2) {
+    background: #7c3aed;
+}
+
+.item:nth-child(3) {
+    background: #db2777;
+}
+
+.item:nth-child(4) {
+    background: #ea580c;
+}
+
+.item:nth-child(5) {
+    background: #16a34a;
+}
+
+.item:nth-child(6) {
+    background: #0891b2;
+}
+
+.lateral {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    width: 200px;
+    height: 300px;
+    padding: 10px;
+    background: #1e293b;
+    border-radius: 12px;
+}
+
+.lateral a {
+    padding: 10px 12px;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.lateral a:hover {
+    background: #334155;
+}
+
+.lateral .salir {
+    margin-top: auto;
+    color: #fca5a5;
+}
+</code></pre></main></body></html>

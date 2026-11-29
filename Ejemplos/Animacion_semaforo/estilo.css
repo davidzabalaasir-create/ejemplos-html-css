@@ -1,0 +1,74 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.semaforo {
+    display: inline-grid;
+    gap: 10px;
+    padding: 14px;
+    background: #1e293b;
+    border-radius: 16px;
+}
+
+.semaforo span {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    opacity: .2;
+    animation: luz 6s steps(1) infinite;
+}
+
+.rojo {
+    background: #ef4444;
+}
+
+.ambar {
+    background: #f59e0b;
+}
+
+.verde {
+    background: #22c55e;
+}
+
+.semaforo .ambar {
+    animation-delay: -2s;
+}
+
+.semaforo .verde {
+    animation-delay: -4s;
+}
+
+@keyframes luz {
+    0% {
+        opacity: 1;
+    }
+
+    33.33%, 100% {
+        opacity: .2;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}

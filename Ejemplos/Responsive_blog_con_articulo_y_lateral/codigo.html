@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · blog con artículo y lateral</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · blog con artículo y lateral</h1><p>Artículo con imagen fluida y barra lateral que baja al final en pantallas pequeñas.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · blog con artículo y lateral&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Artículo con imagen fluida y barra lateral que baja al final en pantallas pequeñas. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.&lt;/p&gt;
+        &lt;div class=&quot;blog&quot;&gt;
+            &lt;article&gt;
+                &lt;img src=&quot;imagen.svg&quot; alt=&quot;Paisaje&quot;&gt;
+                &lt;h1&gt;Diez trucos de CSS&lt;/h1&gt;
+                &lt;p&gt;Un repaso a las propiedades que más tiempo ahorran al maquetar.&lt;/p&gt;
+            &lt;/article&gt;
+            &lt;aside&gt;
+                &lt;h2&gt;Etiquetas&lt;/h2&gt;
+                &lt;p&gt;css · grid · flexbox&lt;/p&gt;
+            &lt;/aside&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.blog {
+    display: grid;
+    gap: 16px;
+}
+
+.blog &gt; * {
+    padding: 16px;
+    background: white;
+    border-radius: 12px;
+}
+
+.blog img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.blog h1 {
+    font-size: clamp(1.5rem,4vw,2.2rem);
+}
+
+@media (min-width:800px) {
+    .blog {
+        grid-template-columns: 2fr 1fr;
+        align-items: start;
+    }
+}
+</code></pre></main></body></html>

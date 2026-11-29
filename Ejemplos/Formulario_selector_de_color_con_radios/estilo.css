@@ -1,0 +1,120 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.formulario {
+    max-width: 440px;
+    padding: 24px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.12);
+}
+
+.campo {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, textarea, button {
+    font: inherit;
+}
+
+.control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    background: white;
+    color: #1e293b;
+}
+
+.ayuda {
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+    font-weight: normal;
+}
+
+.enviar {
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+}
+
+input[type=file] {
+    max-width: 100%;
+}
+
+.colores {
+    display: flex;
+    gap: 12px;
+    border: 0;
+    padding: 0;
+}
+
+.colores legend {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.colores input {
+    appearance: none;
+    width: 34px;
+    height: 34px;
+    margin: 0;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.colores input:nth-of-type(1) {
+    background: #2563eb;
+}
+
+.colores input:nth-of-type(2) {
+    background: #16a34a;
+}
+
+.colores input:nth-of-type(3) {
+    background: #db2777;
+}
+
+.colores input:nth-of-type(4) {
+    background: #0f172a;
+}
+
+.colores input:checked {
+    box-shadow: 0 0 0 3px white,0 0 0 6px #1e293b;
+}
+
+.colores input:focus-visible {
+    outline: 3px dashed #f59e0b;
+    outline-offset: 6px;
+}

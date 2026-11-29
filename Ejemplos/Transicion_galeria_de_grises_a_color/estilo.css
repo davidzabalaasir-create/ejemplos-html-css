@@ -1,0 +1,40 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.galeria img {
+    width: 150px;
+    border-radius: 10px;
+    filter: grayscale(1);
+    transition: filter .4s ease,transform .4s ease;
+}
+
+.galeria img:hover {
+    filter: grayscale(0);
+    transform: scale(1.05);
+}

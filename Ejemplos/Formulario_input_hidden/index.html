@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · input hidden</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- <input type="hidden"> no se ve en la página, pero su valor se envía con el formulario. Mira el código. -->
+        <form class="formulario" action="#">
+            <input type="hidden" name="origen" value="pagina-cursos">
+            <div class="campo">
+                <label for="c">Correo</label>
+                <input class="control" id="c" name="correo" type="email">
+                <p class="ayuda">Este formulario envía también un campo oculto llamado origen.</p>
+            </div>
+            <button class="enviar" type="submit">Enviar</button>
+        </form>
+    </body>
+</html>

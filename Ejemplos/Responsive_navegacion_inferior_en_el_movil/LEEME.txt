@@ -1,0 +1,6 @@
+Responsive · navegación inferior en el móvil
+Tema: Responsive
+
+En el móvil el menú se fija abajo como una barra de iconos; desde 700px vuelve a la parte de arriba.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

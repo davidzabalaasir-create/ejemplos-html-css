@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Flex avanzado · cabecera logo menú y botón</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Flex avanzado · cabecera logo menú y botón</h1><p>Tres zonas: logo, menú centrado con flex: 1 y justify-content: center, y botón a la derecha.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Flex avanzado · cabecera logo menú y botón&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Tres zonas: logo, menú centrado con flex: 1 y justify-content: center, y botón a la derecha. --&gt;
+        &lt;header class=&quot;cabecera&quot;&gt;
+            &lt;strong&gt;Logo&lt;/strong&gt;
+            &lt;nav&gt;
+                &lt;a href=&quot;#&quot;&gt;Inicio&lt;/a&gt;
+                &lt;a href=&quot;#&quot;&gt;Cursos&lt;/a&gt;
+                &lt;a href=&quot;#&quot;&gt;Blog&lt;/a&gt;
+            &lt;/nav&gt;
+            &lt;a class=&quot;boton&quot; href=&quot;#&quot;&gt;Acceder&lt;/a&gt;
+        &lt;/header&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.contenedor {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    background: #e2e8f0;
+    border-radius: 12px;
+}
+
+.item {
+    overflow-wrap: anywhere;
+    padding: 16px;
+    background: #2563eb;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.item:nth-child(2) {
+    background: #7c3aed;
+}
+
+.item:nth-child(3) {
+    background: #db2777;
+}
+
+.item:nth-child(4) {
+    background: #ea580c;
+}
+
+.item:nth-child(5) {
+    background: #16a34a;
+}
+
+.item:nth-child(6) {
+    background: #0891b2;
+}
+
+.cabecera {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 16px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+}
+
+.cabecera nav {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+}
+
+.cabecera nav a {
+    color: #1e293b;
+    text-decoration: none;
+}
+
+.boton {
+    padding: 8px 14px;
+    background: #0f172a;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+}
+</code></pre></main></body></html>

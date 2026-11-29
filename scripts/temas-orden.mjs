@@ -1,0 +1,25 @@
+// Orden de los temas como ruta de aprendizaje: de lo básico a lo avanzado.
+// Lo usan generar-ejemplos.mjs (para ordenar el catálogo) y validar-ejemplos.mjs.
+export const ORDEN_TEMAS = [
+    'HTML básico',
+    'Selectores',
+    'Texto y tipografía',
+    'Cajas y medidas',
+    'Display',
+    'Desbordamiento',
+    'Imágenes y fondos',
+    'Posición y capas',
+    'Menús y enlaces',
+    'Tablas y horarios',
+    'Formularios',
+    'Formularios extra',
+    'Flexbox',
+    'Flexbox avanzado y CSS Grid',
+    'Responsive',
+    'Hover · efectos',
+    'Hover · casos prácticos',
+    'Menús desplegables',
+    'Transiciones',
+    'Animaciones',
+    'Páginas completas',
+];

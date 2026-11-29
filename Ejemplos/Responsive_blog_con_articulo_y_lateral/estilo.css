@@ -1,0 +1,51 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.blog {
+    display: grid;
+    gap: 16px;
+}
+
+.blog > * {
+    padding: 16px;
+    background: white;
+    border-radius: 12px;
+}
+
+.blog img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.blog h1 {
+    font-size: clamp(1.5rem,4vw,2.2rem);
+}
+
+@media (min-width:800px) {
+    .blog {
+        grid-template-columns: 2fr 1fr;
+        align-items: start;
+    }
+}

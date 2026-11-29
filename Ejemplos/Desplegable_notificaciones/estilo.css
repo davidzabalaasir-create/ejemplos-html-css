@@ -1,0 +1,97 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 340px;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.flotante {
+    position: relative;
+    display: inline-block;
+}
+
+.flotante > summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.flotante > summary::-webkit-details-marker {
+    display: none;
+}
+
+.lista {
+    position: absolute;
+    z-index: 5;
+    list-style: none;
+    margin: 6px 0 0;
+    padding: 6px 0;
+    min-width: 200px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 12px 30px rgba(15,23,42,.18);
+}
+
+.lista a {
+    display: block;
+    padding: 10px 16px;
+    color: #1e293b;
+    text-decoration: none;
+}
+
+.lista a:hover {
+    background: #f1f5f9;
+}
+
+.campana {
+    position: relative;
+    font-size: 26px;
+    padding: 4px 8px;
+}
+
+.campana span {
+    position: absolute;
+    top: 0;
+    right: 0;
+    min-width: 18px;
+    height: 18px;
+    display: grid;
+    place-items: center;
+    border-radius: 9px;
+    background: #dc2626;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.avisos {
+    width: 260px;
+}
+
+.avisos a {
+    display: grid;
+}
+
+.avisos small {
+    color: #64748b;
+}
+
+.nuevo {
+    background: #eff6ff;
+}

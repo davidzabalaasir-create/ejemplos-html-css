@@ -1,0 +1,6 @@
+Desplegable · efecto clip-path
+Tema: Menús desplegables
+
+clip-path: inset(0 0 100% 0) recorta todo el menú; al abrir el recorte pasa a 0 y se descubre de arriba abajo.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

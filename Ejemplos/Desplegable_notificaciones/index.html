@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · notificaciones</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Una campana con contador abre una lista de avisos con hora; los no leídos tienen fondo de color. -->
+        <details class="flotante">
+            <summary class="campana" aria-label="Notificaciones">🔔<span>2</span></summary>
+            <ul class="lista avisos">
+                <li class="nuevo"><a href="#">Nueva tarea de CSS<small>hace 5 min</small></a></li>
+                <li class="nuevo"><a href="#">Mensaje del profesor<small>hace 1 h</small></a></li>
+                <li><a href="#">Nota publicada<small>ayer</small></a></li>
+            </ul>
+        </details>
+    </body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Animación · palabras que se turnan</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Animación · palabras que se turnan</h1><p>Una columna de palabras se desplaza con translateY y se para en cada una: el texto parece cambiar.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Animación · palabras que se turnan&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Una columna de palabras se desplaza con translateY y se para en cada una: el texto parece cambiar. --&gt;
+        &lt;p class=&quot;frase&quot;&gt;Aprende
+            &lt;span class=&quot;ventana&quot;&gt;
+                &lt;span class=&quot;palabras&quot;&gt;
+                    &lt;span&gt;HTML&lt;/span&gt;
+                    &lt;span&gt;CSS&lt;/span&gt;
+                    &lt;span&gt;Grid&lt;/span&gt;
+                    &lt;span&gt;HTML&lt;/span&gt;
+                &lt;/span&gt;
+            &lt;/span&gt;
+        &lt;/p&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.frase {
+    font-size: 32px;
+    font-weight: bold;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.ventana {
+    display: inline-block;
+    height: 1.5em;
+    overflow: hidden;
+    color: #2563eb;
+}
+
+.palabras {
+    display: flex;
+    flex-direction: column;
+    animation: turnos 6s ease-in-out infinite;
+}
+
+.palabras span {
+    height: 1.5em;
+}
+
+@keyframes turnos {
+    0%, 25% {
+        transform: translateY(0);
+    }
+
+    33%, 58% {
+        transform: translateY(-1.5em);
+    }
+
+    66%, 91% {
+        transform: translateY(-3em);
+    }
+
+    100% {
+        transform: translateY(-4.5em);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}
+</code></pre></main></body></html>

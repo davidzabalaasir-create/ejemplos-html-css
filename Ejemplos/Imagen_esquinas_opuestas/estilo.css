@@ -1,0 +1,16 @@
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* La imagen es un archivo local imagen.svg. Cópialo junto al HTML o sustituye su ruta por la de tu propia imagen. */
+img {
+    width: 250px;
+    border-radius: 50px 0 50px 0;
+}

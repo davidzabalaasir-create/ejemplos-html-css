@@ -1,0 +1,75 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.escena {
+    display: grid;
+    place-items: center;
+    min-height: 200px;
+    max-width: 420px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 14px;
+}
+
+.sistema {
+    position: relative;
+    width: 160px;
+    height: 160px;
+}
+
+.planeta {
+    position: absolute;
+    inset: 50px;
+    border-radius: 50%;
+    background: #2563eb;
+}
+
+.orbita {
+    position: absolute;
+    inset: 0;
+    border: 1px dashed #94a3b8;
+    border-radius: 50%;
+    animation: orbitar 4s linear infinite;
+}
+
+.luna {
+    position: absolute;
+    top: -10px;
+    left: 70px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #94a3b8;
+}
+
+@keyframes orbitar {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}

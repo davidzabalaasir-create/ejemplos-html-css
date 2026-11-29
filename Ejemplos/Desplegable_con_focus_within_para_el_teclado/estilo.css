@@ -1,0 +1,82 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 340px;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.barra {
+    background: #1e293b;
+    border-radius: 10px;
+}
+
+.menu {
+    list-style: none;
+    margin: 0;
+    padding: 0 8px;
+    display: flex;
+}
+
+.menu > li {
+    position: relative;
+}
+
+.menu a {
+    display: block;
+    padding: 14px 18px;
+    color: white;
+    text-decoration: none;
+}
+
+.menu > li > a:hover, .menu > li:focus-within > a {
+    background: #334155;
+}
+
+.submenu {
+    list-style: none;
+    margin: 0;
+    padding: 6px 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 190px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 10px 24px rgba(15,23,42,.18);
+    z-index: 10;
+}
+
+.submenu a {
+    color: #1e293b;
+    padding: 10px 16px;
+}
+
+.submenu a:hover, .submenu a:focus {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.submenu {
+    display: none;
+}
+
+.desplegable:focus-within .submenu {
+    display: block;
+}

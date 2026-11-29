@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · details flotante sobre el contenido</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- position: absolute en el contenido del details hace que el menú flote encima del texto en lugar de empujarlo. -->
+        <details class="flotante">
+            <summary>Ordenar por ▾</summary>
+            <ul>
+                <li><a href="#">Más recientes</a></li>
+                <li><a href="#">Más antiguos</a></li>
+                <li><a href="#">Nombre</a></li>
+            </ul>
+        </details>
+        <p>Este párrafo no se mueve al abrir el menú porque la lista está posicionada de forma absoluta.</p>
+    </body>
+</html>

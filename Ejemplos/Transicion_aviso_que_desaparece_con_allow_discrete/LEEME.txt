@@ -1,0 +1,6 @@
+Transición · aviso que desaparece con allow-discrete
+Tema: Transiciones
+
+transition-behavior: allow-discrete deja que display: none espere a que termine el fundido antes de ocultar el aviso.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

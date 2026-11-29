@@ -1,0 +1,6 @@
+Flex avanzado · mitad imagen mitad texto
+Tema: Flexbox avanzado y CSS Grid
+
+Dos hijos con flex: 1 1 0 ocupan cada uno la mitad; flex-wrap los apila si no caben.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

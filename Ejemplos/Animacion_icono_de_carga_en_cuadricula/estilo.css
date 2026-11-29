@@ -1,0 +1,76 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.escena {
+    display: grid;
+    place-items: center;
+    min-height: 200px;
+    max-width: 420px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 14px;
+}
+
+.nueve {
+    display: grid;
+    grid-template-columns: repeat(3,18px);
+    gap: 4px;
+}
+
+.nueve span {
+    height: 18px;
+    background: #7c3aed;
+    animation: pulso 1.2s ease-in-out infinite;
+}
+
+.nueve span:nth-child(2), .nueve span:nth-child(4) {
+    animation-delay: .1s;
+}
+
+.nueve span:nth-child(3), .nueve span:nth-child(5), .nueve span:nth-child(7) {
+    animation-delay: .2s;
+}
+
+.nueve span:nth-child(6), .nueve span:nth-child(8) {
+    animation-delay: .3s;
+}
+
+.nueve span:nth-child(9) {
+    animation-delay: .4s;
+}
+
+@keyframes pulso {
+    0%, 70%, 100% {
+        transform: scale(1);
+    }
+
+    35% {
+        transform: scale(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}

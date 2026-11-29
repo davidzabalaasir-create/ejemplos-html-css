@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Animación · borde de colores que gira</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Animación · borde de colores que gira</h1><p>Un ::before con conic-gradient gira detrás de la tarjeta; la tarjeta tapa el centro y solo se ve el borde.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Animación · borde de colores que gira&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Un ::before con conic-gradient gira detrás de la tarjeta; la tarjeta tapa el centro y solo se ve el borde. --&gt;
+        &lt;div class=&quot;marco&quot;&gt;
+            &lt;div class=&quot;contenido&quot;&gt;Borde animado&lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.marco {
+    position: relative;
+    width: 280px;
+    padding: 4px;
+    border-radius: 16px;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.marco::before {
+    content: &quot;&quot;;
+    position: absolute;
+    left: -50%;
+    top: -150%;
+    width: 200%;
+    height: 400%;
+    z-index: -1;
+    background: conic-gradient(#2563eb,#db2777,#f59e0b,#16a34a,#2563eb);
+    animation: girar 4s linear infinite;
+}
+
+.contenido {
+    padding: 40px 20px;
+    background: white;
+    border-radius: 12px;
+    text-align: center;
+    font-weight: bold;
+}
+
+@keyframes girar {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}
+</code></pre></main></body></html>

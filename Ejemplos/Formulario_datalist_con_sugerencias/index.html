@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · datalist con sugerencias</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- <datalist> da sugerencias mientras se escribe, pero deja escribir cualquier otro valor. Se une al input con list. -->
+        <form class="formulario" action="#">
+            <div class="campo">
+                <label for="ciudad">Ciudad</label>
+                <input class="control" id="ciudad" name="ciudad" list="ciudades">
+                <datalist id="ciudades">
+                    <option value="Bilbao">
+                    <option value="Granada">
+                    <option value="Zaragoza">
+                </datalist>
+                <p class="ayuda">Escribe o elige una sugerencia.</p>
+            </div>
+            <button class="enviar" type="submit">Enviar</button>
+        </form>
+    </body>
+</html>

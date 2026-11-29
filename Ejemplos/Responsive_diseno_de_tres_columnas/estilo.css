@@ -1,0 +1,63 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.layout {
+    display: grid;
+    gap: 10px;
+    grid-template-areas: "h" "n" "m" "a" "f";
+}
+
+.layout > * {
+    padding: 18px;
+    border-radius: 10px;
+    background: white;
+    border: 1px solid #cbd5e1;
+}
+
+header {
+    grid-area: h;
+}
+
+nav {
+    grid-area: n;
+}
+
+main {
+    grid-area: m;
+    min-height: 140px;
+}
+
+aside {
+    grid-area: a;
+}
+
+footer {
+    grid-area: f;
+}
+
+@media (min-width:900px) {
+    .layout {
+        grid-template-columns: 180px 1fr 200px;
+        grid-template-areas: "h h h" "n m a" "f f f";
+    }
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Grid · subgrid en columnas</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Grid · subgrid en columnas</h1><p>grid-template-columns: subgrid hace que las filas de una lista compartan las columnas del padre.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Grid · subgrid en columnas&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- grid-template-columns: subgrid hace que las filas de una lista compartan las columnas del padre. --&gt;
+        &lt;div class=&quot;rejilla lista&quot;&gt;
+            &lt;div class=&quot;fila&quot;&gt;&lt;span&gt;Ana&lt;/span&gt;&lt;span&gt;Diseño&lt;/span&gt;&lt;span&gt;9&lt;/span&gt;&lt;/div&gt;
+            &lt;div class=&quot;fila&quot;&gt;&lt;span&gt;Roberto&lt;/span&gt;&lt;span&gt;Programación web&lt;/span&gt;&lt;span&gt;7&lt;/span&gt;&lt;/div&gt;
+            &lt;div class=&quot;fila&quot;&gt;&lt;span&gt;Inés&lt;/span&gt;&lt;span&gt;Fotografía&lt;/span&gt;&lt;span&gt;8&lt;/span&gt;&lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.rejilla {
+    display: grid;
+    gap: 10px;
+    padding: 10px;
+    background: #e2e8f0;
+    border-radius: 12px;
+}
+
+.item {
+    overflow-wrap: anywhere;
+    padding: 16px;
+    background: #2563eb;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.item:nth-child(2) {
+    background: #7c3aed;
+}
+
+.item:nth-child(3) {
+    background: #db2777;
+}
+
+.item:nth-child(4) {
+    background: #ea580c;
+}
+
+.item:nth-child(5) {
+    background: #16a34a;
+}
+
+.item:nth-child(6) {
+    background: #0891b2;
+}
+
+.lista {
+    grid-template-columns: auto 1fr auto;
+    background: white;
+}
+
+.fila {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: subgrid;
+    padding: 10px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.fila span:last-child {
+    font-weight: bold;
+    color: #2563eb;
+}
+</code></pre></main></body></html>

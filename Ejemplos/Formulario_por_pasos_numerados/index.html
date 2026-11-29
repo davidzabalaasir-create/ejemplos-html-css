@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · por pasos numerados</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Cada fieldset es un paso con un número dibujado por un contador de CSS (counter-increment). -->
+        <form class="formulario" action="#">
+            <fieldset>
+                <legend>Tus datos</legend>
+                <input class="control" name="nombre" placeholder="Nombre" aria-label="Nombre">
+            </fieldset>
+            <fieldset>
+                <legend>Dirección</legend>
+                <input class="control" name="direccion" placeholder="Calle y número" aria-label="Dirección">
+            </fieldset>
+            <fieldset>
+                <legend>Confirmación</legend>
+                <label><input type="checkbox" name="ok" required> Los datos son correctos</label>
+            </fieldset>
+            <button class="enviar" type="submit">Terminar</button>
+        </form>
+    </body>
+</html>

@@ -1,0 +1,19 @@
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Margin es espacio exterior y padding es interior. Para cuatro valores: arriba, derecha, abajo, izquierda. */
+.caja {
+    background: lightblue;
+    padding: 15px;
+    border: 1px solid #333;
+    width: 60%;
+    margin: 20px auto;
+}

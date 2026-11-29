@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Transición · icono de menú que se convierte en X</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Transición · icono de menú que se convierte en X</h1><p>Tres barras; al marcar la casilla oculta, la primera y la tercera giran 45° y la del centro desaparece.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Transición · icono de menú que se convierte en X&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Tres barras; al marcar la casilla oculta, la primera y la tercera giran 45° y la del centro desaparece. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Haz clic en el icono.&lt;/p&gt;
+        &lt;input type=&quot;checkbox&quot; id=&quot;menu&quot; class=&quot;oculto&quot;&gt;
+        &lt;label for=&quot;menu&quot; class=&quot;hamburguesa&quot; aria-label=&quot;Abrir menú&quot;&gt;
+            &lt;span&gt;&lt;/span&gt;
+            &lt;span&gt;&lt;/span&gt;
+            &lt;span&gt;&lt;/span&gt;
+        &lt;/label&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.oculto {
+    position: absolute;
+    opacity: 0;
+}
+
+.hamburguesa {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 44px;
+    height: 34px;
+    padding: 4px;
+    cursor: pointer;
+}
+
+.hamburguesa span {
+    height: 4px;
+    background: #0f172a;
+    border-radius: 2px;
+    transition: transform .3s ease,opacity .3s ease;
+}
+
+#menu:checked + .hamburguesa span:nth-child(1) {
+    transform: translateY(11px) rotate(45deg);
+}
+
+#menu:checked + .hamburguesa span:nth-child(2) {
+    opacity: 0;
+}
+
+#menu:checked + .hamburguesa span:nth-child(3) {
+    transform: translateY(-11px) rotate(-45deg);
+}
+
+#menu:focus-visible + .hamburguesa {
+    outline: 3px solid #2563eb;
+}
+</code></pre></main></body></html>

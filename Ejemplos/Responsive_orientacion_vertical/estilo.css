@@ -1,0 +1,46 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.estado {
+    padding: 18px;
+    border-radius: 12px;
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: bold;
+    text-align: center;
+}
+
+.estado::after {
+    content: "Horizontal";
+}
+
+@media (orientation: portrait) {
+    .estado {
+        background: #ede9fe;
+        color: #5b21b6;
+    }
+
+    .estado::after {
+        content: "Vertical";
+    }
+}

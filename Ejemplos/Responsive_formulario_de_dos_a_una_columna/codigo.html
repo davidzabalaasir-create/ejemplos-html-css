@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · formulario de dos a una columna</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · formulario de dos a una columna</h1><p>Los campos van en dos columnas en pantallas anchas y en una sola en el móvil.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · formulario de dos a una columna&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Los campos van en dos columnas en pantallas anchas y en una sola en el móvil. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.&lt;/p&gt;
+        &lt;form class=&quot;form&quot; action=&quot;#&quot;&gt;
+            &lt;label&gt;Nombre &lt;input name=&quot;nombre&quot;&gt;&lt;/label&gt;
+            &lt;label&gt;Apellidos &lt;input name=&quot;apellidos&quot;&gt;&lt;/label&gt;
+            &lt;label&gt;Correo &lt;input name=&quot;correo&quot; type=&quot;email&quot;&gt;&lt;/label&gt;
+            &lt;label&gt;Teléfono &lt;input name=&quot;telefono&quot; type=&quot;tel&quot;&gt;&lt;/label&gt;
+            &lt;button type=&quot;submit&quot;&gt;Enviar&lt;/button&gt;
+        &lt;/form&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.form {
+    display: grid;
+    gap: 12px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+}
+
+.form label {
+    display: grid;
+    gap: 4px;
+    font-weight: bold;
+}
+
+.form input {
+    padding: 10px;
+    font: inherit;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+}
+
+.form button {
+    padding: 12px;
+    font: inherit;
+    border: 0;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+}
+
+@media (min-width:640px) {
+    .form {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .form button {
+        grid-column: 1 / -1;
+        justify-self: start;
+        padding: 12px 30px;
+    }
+}
+</code></pre></main></body></html>

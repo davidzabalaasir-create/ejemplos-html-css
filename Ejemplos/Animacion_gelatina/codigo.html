@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Animación · gelatina</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Animación · gelatina</h1><p>scale con valores distintos en X y en Y aplasta y estira el botón como una gelatina. Se activa al pasar el ratón.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Animación · gelatina&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- scale con valores distintos en X y en Y aplasta y estira el botón como una gelatina. Se activa al pasar el ratón. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Pasa el ratón por el botón.&lt;/p&gt;
+        &lt;button class=&quot;boton&quot; type=&quot;button&quot;&gt;Gelatina&lt;/button&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.boton {
+    padding: 16px 32px;
+    font-size: 18px;
+    font-weight: bold;
+    border: 0;
+    border-radius: 12px;
+    background: #db2777;
+    color: white;
+}
+
+.boton:hover {
+    animation: gelatina .8s ease;
+}
+
+@keyframes gelatina {
+    0%, 100% {
+        transform: scale(1,1);
+    }
+
+    30% {
+        transform: scale(1.25,.75);
+    }
+
+    40% {
+        transform: scale(.75,1.25);
+    }
+
+    60% {
+        transform: scale(1.15,.85);
+    }
+
+    75% {
+        transform: scale(.95,1.05);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}
+</code></pre></main></body></html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · radios como botones</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Radios ocultos y unidos en una barra: la opción elegida se pinta como botón activo. -->
+        <form class="formulario" action="#">
+            <p><strong>Talla</strong></p>
+            <div class="segmentos">
+                <label><input type="radio" name="talla"><span>S</span></label>
+                <label><input type="radio" name="talla" checked><span>M</span></label>
+                <label><input type="radio" name="talla"><span>L</span></label>
+                <label><input type="radio" name="talla"><span>XL</span></label>
+            </div>
+        </form>
+    </body>
+</html>

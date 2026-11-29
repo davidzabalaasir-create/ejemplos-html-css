@@ -1,0 +1,45 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.boton {
+    display: inline-block;
+    padding: 14px 26px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    border: 0;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.boton {
+    color: #2563eb;
+    border: 2px solid #2563eb;
+    background: linear-gradient(#2563eb,#2563eb) no-repeat left / 0% 100%;
+    transition: background-size .4s ease,color .4s ease;
+}
+
+.boton:hover {
+    background-size: 100% 100%;
+    color: white;
+}

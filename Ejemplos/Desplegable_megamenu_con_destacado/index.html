@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · megamenú con destacado</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Grid con dos columnas de enlaces y una tercera columna destacada con fondo de color. -->
+        <p class="nota">Pasa el ratón por «Cursos» o llega con la tecla Tab.</p>
+        <nav class="barra">
+            <ul class="menu">
+                <li><a href="#">Inicio</a></li>
+                <li class="desplegable">
+                    <a href="#">Tienda ▾</a>
+                    <div class="submenu panel">
+                        <ul>
+                            <li><a href="#">Libros</a></li>
+                            <li><a href="#">Cuadernos</a></li>
+                            <li><a href="#">Material</a></li>
+                        </ul>
+                        <ul>
+                            <li><a href="#">Ofertas</a></li>
+                            <li><a href="#">Novedades</a></li>
+                            <li><a href="#">Regalos</a></li>
+                        </ul>
+                        <a class="destacado" href="#"><strong>Pack de inicio</strong><span>Todo lo necesario para empezar el curso.</span></a>
+                    </div>
+                </li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </body>
+</html>

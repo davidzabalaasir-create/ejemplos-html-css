@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Transición de flex-grow</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Transición de flex-grow</h1><p>transition: flex-grow .5s. La columna sobre la que está el ratón crece y las demás se encogen.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Transición de flex-grow&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- transition: flex-grow .5s. La columna sobre la que está el ratón crece y las demás se encogen. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Pasa el ratón por cada panel.&lt;/p&gt;
+        &lt;div class=&quot;paneles&quot;&gt;
+            &lt;div&gt;Uno&lt;/div&gt;
+            &lt;div&gt;Dos&lt;/div&gt;
+            &lt;div&gt;Tres&lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.paneles {
+    display: flex;
+    gap: 8px;
+    max-width: 520px;
+    height: 140px;
+}
+
+.paneles div {
+    flex-grow: 1;
+    flex-basis: 0;
+    display: grid;
+    place-items: center;
+    background: #0ea5e9;
+    color: white;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: flex-grow .5s ease;
+}
+
+.paneles div:nth-child(2) {
+    background: #6366f1;
+}
+
+.paneles div:nth-child(3) {
+    background: #db2777;
+}
+
+.paneles div:hover {
+    flex-grow: 3;
+}
+</code></pre></main></body></html>

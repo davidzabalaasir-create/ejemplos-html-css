@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · lista que cambia a rejilla</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · lista que cambia a rejilla</h1><p>En un contenedor estrecho los elementos van en lista; en uno ancho, en una rejilla de tres columnas.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · lista que cambia a rejilla&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- En un contenedor estrecho los elementos van en lista; en uno ancho, en una rejilla de tres columnas. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Arrastra la esquina inferior derecha del recuadro para cambiar su ancho.&lt;/p&gt;
+        &lt;div class=&quot;redimensionable&quot;&gt;
+            &lt;div class=&quot;envoltorio&quot;&gt;
+                &lt;ul class=&quot;lista&quot;&gt;
+                    &lt;li&gt;HTML&lt;/li&gt;
+                    &lt;li&gt;CSS&lt;/li&gt;
+                    &lt;li&gt;Grid&lt;/li&gt;
+                    &lt;li&gt;Flexbox&lt;/li&gt;
+                    &lt;li&gt;Animaciones&lt;/li&gt;
+                    &lt;li&gt;Formularios&lt;/li&gt;
+                &lt;/ul&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.redimensionable {
+    resize: horizontal;
+    overflow: auto;
+    width: 520px;
+    min-width: 200px;
+    max-width: 100%;
+    padding: 10px;
+    border: 2px dashed #94a3b8;
+    border-radius: 12px;
+}
+
+.envoltorio {
+    container-type: inline-size;
+}
+
+.lista {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 6px;
+}
+
+.lista li {
+    padding: 10px;
+    background: #e0e7ff;
+    border-radius: 6px;
+}
+
+@container (min-width: 420px) {
+    .lista {
+        grid-template-columns: repeat(3,1fr);
+    }
+}
+</code></pre></main></body></html>

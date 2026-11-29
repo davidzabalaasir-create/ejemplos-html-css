@@ -1,0 +1,6 @@
+Desplegable · árbol de carpetas
+Tema: Menús desplegables
+
+details dentro de details crean un árbol que se despliega por niveles, como un explorador de archivos.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

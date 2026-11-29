@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Transición · interruptor</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Transición · interruptor</h1><p>Una casilla con appearance: none y un ::before que se desplaza con translateX funciona como interruptor.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Transición · interruptor&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Una casilla con appearance: none y un ::before que se desplaza con translateX funciona como interruptor. --&gt;
+        &lt;label class=&quot;interruptor&quot;&gt;
+            &lt;input type=&quot;checkbox&quot;&gt;
+            Modo oscuro
+        &lt;/label&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.interruptor {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.interruptor input {
+    appearance: none;
+    width: 56px;
+    height: 30px;
+    margin: 0;
+    background: #cbd5e1;
+    border-radius: 15px;
+    position: relative;
+    cursor: pointer;
+    transition: background-color .3s;
+}
+
+.interruptor input::before {
+    content: &quot;&quot;;
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 24px;
+    height: 24px;
+    background: white;
+    border-radius: 50%;
+    box-shadow: 0 1px 3px rgba(0,0,0,.3);
+    transition: transform .3s;
+}
+
+.interruptor input:checked {
+    background: #16a34a;
+}
+
+.interruptor input:checked::before {
+    transform: translateX(26px);
+}
+
+.interruptor input:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 2px;
+}
+</code></pre></main></body></html>

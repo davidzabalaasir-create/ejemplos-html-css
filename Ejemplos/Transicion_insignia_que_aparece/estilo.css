@@ -1,0 +1,52 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.carrito {
+    position: relative;
+    padding: 14px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border: 0;
+    border-radius: 10px;
+    background: #0f172a;
+    color: white;
+}
+
+.insignia {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    width: 26px;
+    height: 26px;
+    display: grid;
+    place-items: center;
+    background: #dc2626;
+    border-radius: 50%;
+    font-size: 13px;
+    transform: scale(0);
+    transition: transform .35s cubic-bezier(.68,-0.55,.27,1.55);
+}
+
+.carrito:hover .insignia {
+    transform: scale(1);
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · opción actual marcada</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- aria-current="page" indica la página actual; el CSS la marca con una barra de color a la izquierda. -->
+        <p class="nota">Pasa el ratón por «Cursos» o llega con la tecla Tab.</p>
+        <nav class="barra">
+            <ul class="menu">
+                <li><a href="#">Inicio</a></li>
+                <li class="desplegable">
+                    <a href="#">Cursos ▾</a>
+                    <ul class="submenu">
+                        <li><a href="#">HTML</a></li>
+                        <li><a href="#" aria-current="page">CSS</a></li>
+                        <li><a href="#">Diseño web</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </body>
+</html>

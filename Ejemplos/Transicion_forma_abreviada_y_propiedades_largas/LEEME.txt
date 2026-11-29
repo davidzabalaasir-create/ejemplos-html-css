@@ -1,0 +1,6 @@
+Transición · forma abreviada y propiedades largas
+Tema: Transiciones
+
+transition: background-color .5s ease-in .1s equivale a escribir transition-property, transition-duration, transition-timing-function y transition-delay.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Transición · panel lateral que se abre</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- El panel está fuera de la pantalla con translateX(-100%) y entra al marcar la casilla del botón. -->
+        <input type="checkbox" id="abrir" class="oculto">
+        <label for="abrir" class="boton">☰ Abrir panel</label>
+        <aside class="panel">
+            <label for="abrir" class="cerrar">✕ Cerrar</label>
+            <a href="#">Perfil</a>
+            <a href="#">Ajustes</a>
+            <a href="#">Salir</a>
+        </aside>
+    </body>
+</html>

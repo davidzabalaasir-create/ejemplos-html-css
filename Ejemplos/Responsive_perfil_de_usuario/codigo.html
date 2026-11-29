@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · perfil de usuario</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · perfil de usuario</h1><p>Avatar y datos uno encima de otro en el móvil; al lado y alineados a la izquierda en pantallas anchas.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · perfil de usuario&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Avatar y datos uno encima de otro en el móvil; al lado y alineados a la izquierda en pantallas anchas. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.&lt;/p&gt;
+        &lt;section class=&quot;perfil&quot;&gt;
+            &lt;div class=&quot;avatar&quot; aria-hidden=&quot;true&quot;&gt;PR&lt;/div&gt;
+            &lt;div&gt;
+                &lt;h1&gt;Pablo Ruiz&lt;/h1&gt;
+                &lt;p&gt;Estudiante de diseño web · 12 proyectos&lt;/p&gt;
+            &lt;/div&gt;
+            &lt;a class=&quot;seguir&quot; href=&quot;#&quot;&gt;Seguir&lt;/a&gt;
+        &lt;/section&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+    padding: 20px;
+    background: white;
+    border-radius: 14px;
+}
+
+.perfil h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.perfil p {
+    margin: 0;
+    color: #64748b;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #c7d2fe;
+    color: #3730a3;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.seguir {
+    padding: 10px 20px;
+    background: #2563eb;
+    color: white;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+@media (min-width:640px) {
+    .perfil {
+        flex-direction: row;
+        text-align: left;
+    }
+
+    .seguir {
+        margin-left: auto;
+    }
+}
+</code></pre></main></body></html>

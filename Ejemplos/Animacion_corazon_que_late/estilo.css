@@ -1,0 +1,59 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.escena {
+    display: grid;
+    place-items: center;
+    min-height: 200px;
+    max-width: 420px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 14px;
+}
+
+.corazon {
+    font-size: 80px;
+    line-height: 1;
+    color: #dc2626;
+    animation: latir 1.3s ease-in-out infinite;
+}
+
+@keyframes latir {
+    0%, 40%, 100% {
+        transform: scale(1);
+    }
+
+    10%, 30% {
+        transform: scale(1.2);
+    }
+
+    20% {
+        transform: scale(1.05);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}

@@ -1,0 +1,73 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 480px;
+    background: white;
+}
+
+th, td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+th {
+    background: #1e293b;
+    color: white;
+}
+
+@media (max-width:600px) {
+    table {
+        min-width: 0;
+    }
+
+    thead {
+        display: none;
+    }
+
+    table, tbody, tr, td {
+        display: block;
+        width: 100%;
+    }
+
+    tr {
+        margin-bottom: 12px;
+        border: 1px solid #cbd5e1;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    td {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    td::before {
+        content: attr(data-titulo);
+        font-weight: bold;
+        color: #475569;
+    }
+}

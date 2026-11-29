@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Animación · semáforo</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Animación · semáforo</h1><p>Las tres luces usan la misma animación de 6 s con distintos retardos negativos, así nunca coinciden encendidas.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Animación · semáforo&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Las tres luces usan la misma animación de 6 s con distintos retardos negativos, así nunca coinciden encendidas. --&gt;
+        &lt;div class=&quot;semaforo&quot; role=&quot;img&quot; aria-label=&quot;Semáforo&quot;&gt;
+            &lt;span class=&quot;rojo&quot;&gt;&lt;/span&gt;
+            &lt;span class=&quot;ambar&quot;&gt;&lt;/span&gt;
+            &lt;span class=&quot;verde&quot;&gt;&lt;/span&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.semaforo {
+    display: inline-grid;
+    gap: 10px;
+    padding: 14px;
+    background: #1e293b;
+    border-radius: 16px;
+}
+
+.semaforo span {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    opacity: .2;
+    animation: luz 6s steps(1) infinite;
+}
+
+.rojo {
+    background: #ef4444;
+}
+
+.ambar {
+    background: #f59e0b;
+}
+
+.verde {
+    background: #22c55e;
+}
+
+.semaforo .ambar {
+    animation-delay: -2s;
+}
+
+.semaforo .verde {
+    animation-delay: -4s;
+}
+
+@keyframes luz {
+    0% {
+        opacity: 1;
+    }
+
+    33.33%, 100% {
+        opacity: .2;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}
+</code></pre></main></body></html>

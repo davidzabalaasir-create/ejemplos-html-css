@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Transición · menú que aparece con @starting-style</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Transición · menú que aparece con @starting-style</h1><p>@starting-style define desde dónde empieza la transición cuando un elemento pasa de display: none a visible. Junto con transition-behavior: allow-discrete se puede animar display.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Transición · menú que aparece con @starting-style&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- @starting-style define desde dónde empieza la transición cuando un elemento pasa de display: none a visible. Junto con transition-behavior: allow-discrete se puede animar display. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Pasa el ratón por el botón.&lt;/p&gt;
+        &lt;div class=&quot;zona&quot;&gt;
+            &lt;button type=&quot;button&quot;&gt;Opciones ▾&lt;/button&gt;
+            &lt;ul class=&quot;lista&quot;&gt;
+                &lt;li&gt;Editar&lt;/li&gt;
+                &lt;li&gt;Duplicar&lt;/li&gt;
+                &lt;li&gt;Borrar&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.zona {
+    display: inline-block;
+}
+
+.zona button {
+    padding: 10px 18px;
+    font-size: 15px;
+    border: 0;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+}
+
+.lista {
+    display: none;
+    list-style: none;
+    margin: 6px 0 0;
+    padding: 6px;
+    width: 160px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0,0,0,.15);
+    opacity: 0;
+    transform: translateY(-8px);
+    transition: opacity .3s,transform .3s,display .3s allow-discrete;
+}
+
+.lista li {
+    padding: 8px 10px;
+    border-radius: 6px;
+}
+
+.lista li:hover {
+    background: #eff6ff;
+}
+
+.zona:hover .lista {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@starting-style {
+    .zona:hover .lista {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+}
+</code></pre></main></body></html>

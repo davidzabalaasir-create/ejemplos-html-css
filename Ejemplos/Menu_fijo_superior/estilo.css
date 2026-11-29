@@ -1,0 +1,33 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: navy;
+    padding: 20px;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+}
+
+body {
+    padding-top: 75px;
+}
+
+section {
+    height: 1000px;
+}

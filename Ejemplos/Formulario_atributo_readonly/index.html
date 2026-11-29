@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · atributo readonly</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- readonly deja leer y copiar el valor, pero no cambiarlo. A diferencia de disabled, sí se envía. -->
+        <form class="formulario" action="#">
+            <div class="campo">
+                <label for="ro">Número de alumno</label>
+                <input class="control" id="ro" name="alumno" value="2024-0153" readonly>
+            </div>
+            <button class="enviar" type="submit">Enviar</button>
+        </form>
+    </body>
+</html>

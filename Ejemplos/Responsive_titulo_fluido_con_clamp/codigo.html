@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · título fluido con clamp</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · título fluido con clamp</h1><p>font-size: clamp(2rem, 1rem + 4vw, 4rem) mezcla rem y vw para crecer suavemente con la ventana.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · título fluido con clamp&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- font-size: clamp(2rem, 1rem + 4vw, 4rem) mezcla rem y vw para crecer suavemente con la ventana. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.&lt;/p&gt;
+        &lt;h1 class=&quot;titulo&quot;&gt;Diseño que se adapta&lt;/h1&gt;
+        &lt;p class=&quot;sub&quot;&gt;Subtítulo con clamp(1rem, 0.9rem + 0.5vw, 1.25rem).&lt;/p&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.titulo {
+    font-size: clamp(2rem,1rem + 4vw,4rem);
+    line-height: 1.1;
+    margin: 0 0 10px;
+}
+
+.sub {
+    font-size: clamp(1rem,.9rem + .5vw,1.25rem);
+    color: #475569;
+}
+</code></pre></main></body></html>

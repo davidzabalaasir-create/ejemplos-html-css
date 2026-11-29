@@ -1,0 +1,24 @@
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Prueba el ratón sobre los elementos. El selector indica qué elemento cambia y si depende de su contenedor. */
+article {
+    width: 300px;
+    padding: 20px;
+}
+
+img {
+    width: 100%;
+}
+
+article:hover img {
+    transform: rotate(5deg);
+}

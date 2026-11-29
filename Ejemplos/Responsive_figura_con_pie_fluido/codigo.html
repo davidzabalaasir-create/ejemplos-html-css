@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · figura con pie fluido</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · figura con pie fluido</h1><p>figure y figcaption con max-width: 100%; en pantallas anchas la imagen va a un lado y el pie al otro.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · figura con pie fluido&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- figure y figcaption con max-width: 100%; en pantallas anchas la imagen va a un lado y el pie al otro. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.&lt;/p&gt;
+        &lt;figure class=&quot;figura&quot;&gt;
+            &lt;img class=&quot;img&quot; src=&quot;imagen.svg&quot; alt=&quot;Paisaje de montañas&quot;&gt;
+            &lt;figcaption&gt;Vista de la sierra desde el refugio. La foto se coloca al lado del texto en pantallas anchas.&lt;/figcaption&gt;
+        &lt;/figure&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.figura {
+    margin: 0;
+    display: grid;
+    gap: 12px;
+    padding: 12px;
+    background: white;
+    border-radius: 14px;
+}
+
+.img {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+}
+
+@media (min-width:700px) {
+    .figura {
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+}
+</code></pre></main></body></html>

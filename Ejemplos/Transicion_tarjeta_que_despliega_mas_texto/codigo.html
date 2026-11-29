@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Transición · tarjeta que despliega más texto</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Transición · tarjeta que despliega más texto</h1><p>El texto extra está oculto con max-height: 0 y aparece cuando el ratón entra en la tarjeta.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Transición · tarjeta que despliega más texto&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- El texto extra está oculto con max-height: 0 y aparece cuando el ratón entra en la tarjeta. --&gt;
+        &lt;article class=&quot;tarjeta&quot;&gt;
+            &lt;h2&gt;Taller de diseño&lt;/h2&gt;
+            &lt;p&gt;Sábado por la mañana.&lt;/p&gt;
+            &lt;p class=&quot;extra&quot;&gt;Trae tu portátil. Veremos colores, tipografías y cómo organizar una página paso a paso.&lt;/p&gt;
+        &lt;/article&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.tarjeta {
+    width: 280px;
+    padding: 20px;
+    background: white;
+    border-radius: 14px;
+    border: 1px solid #cbd5e1;
+}
+
+.tarjeta h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.extra {
+    max-height: 0;
+    overflow: hidden;
+    margin: 0;
+    color: #475569;
+    opacity: 0;
+    transition: max-height .4s ease,opacity .4s ease;
+}
+
+.tarjeta:hover .extra {
+    max-height: 120px;
+    opacity: 1;
+}
+</code></pre></main></body></html>

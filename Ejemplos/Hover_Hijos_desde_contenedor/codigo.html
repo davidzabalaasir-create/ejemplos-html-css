@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Hover Hijos desde contenedor</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Hover Hijos desde contenedor</h1><p>Prueba el ratón sobre los elementos. El selector indica qué elemento cambia y si depende de su contenedor.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Hover Hijos desde contenedor&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Prueba el ratón sobre los elementos. El selector indica qué elemento cambia y si depende de su contenedor. --&gt;
+        &lt;section&gt;
+            &lt;p&gt;Primer hijo&lt;/p&gt;
+            &lt;p&gt;Segundo hijo&lt;/p&gt;
+        &lt;/section&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Prueba el ratón sobre los elementos. El selector indica qué elemento cambia y si depende de su contenedor. */
+section {
+    padding: 25px;
+    border: 1px solid;
+}
+
+section:hover p {
+    background: lightblue;
+}
+</code></pre></main></body></html>

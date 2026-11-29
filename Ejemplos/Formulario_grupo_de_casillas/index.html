@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · grupo de casillas</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Varias casillas con el mismo name envían todos los valores marcados. -->
+        <form class="formulario" action="#">
+            <fieldset>
+                <legend>Temas que te interesan</legend>
+                <label><input type="checkbox" name="temas" value="html"> HTML</label>
+                <label><input type="checkbox" name="temas" value="css"> CSS</label>
+                <label><input type="checkbox" name="temas" value="diseno"> Diseño</label>
+                <label><input type="checkbox" name="temas" value="accesibilidad"> Accesibilidad</label>
+            </fieldset>
+            <button class="enviar" type="submit">Enviar</button>
+        </form>
+    </body>
+</html>

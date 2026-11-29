@@ -1,0 +1,21 @@
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Prueba el ratón sobre los elementos. El selector indica qué elemento cambia y si depende de su contenedor. */
+td,th {
+    border: 1px solid;
+    padding: 20px;
+}
+
+th:hover {
+    background: navy;
+    color: white;
+}

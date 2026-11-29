@@ -1,0 +1,51 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.precios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 14px;
+}
+
+.plan {
+    padding: 20px;
+    background: white;
+    border: 2px solid #e2e8f0;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.plan h2 {
+    margin: 0;
+}
+
+.cifra {
+    font-size: 32px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.destacado {
+    border-color: #2563eb;
+    box-shadow: 0 10px 24px rgba(37,99,235,.15);
+}

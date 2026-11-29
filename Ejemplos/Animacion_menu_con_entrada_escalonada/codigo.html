@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Animación · menú con entrada escalonada</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Animación · menú con entrada escalonada</h1><p>Los enlaces del menú aparecen uno a uno al cargar la página gracias a animation-delay. Recarga para repetir.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Animación · menú con entrada escalonada&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Los enlaces del menú aparecen uno a uno al cargar la página gracias a animation-delay. Recarga para repetir. --&gt;
+        &lt;nav class=&quot;menu&quot;&gt;
+            &lt;a href=&quot;#&quot;&gt;Inicio&lt;/a&gt;
+            &lt;a href=&quot;#&quot;&gt;Cursos&lt;/a&gt;
+            &lt;a href=&quot;#&quot;&gt;Blog&lt;/a&gt;
+            &lt;a href=&quot;#&quot;&gt;Contacto&lt;/a&gt;
+        &lt;/nav&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px;
+    background: #0f172a;
+    border-radius: 12px;
+    width: max-content;
+    max-width: 100%;
+}
+
+.menu a {
+    padding: 10px 16px;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    background: #1e293b;
+    animation: caer .5s ease-out both;
+}
+
+.menu a:nth-child(2) {
+    animation-delay: .1s;
+}
+
+.menu a:nth-child(3) {
+    animation-delay: .2s;
+}
+
+.menu a:nth-child(4) {
+    animation-delay: .3s;
+}
+
+@keyframes caer {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}
+</code></pre></main></body></html>

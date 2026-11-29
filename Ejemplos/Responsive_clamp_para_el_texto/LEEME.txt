@@ -1,0 +1,6 @@
+Responsive · clamp para el texto
+Tema: Responsive
+
+font-size: clamp(1.5rem, 5vw, 3rem): crece con la ventana, pero nunca baja de 1.5rem ni pasa de 3rem.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

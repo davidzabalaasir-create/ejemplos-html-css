@@ -1,0 +1,6 @@
+Grid · grid-auto-flow column
+Tema: Flexbox avanzado y CSS Grid
+
+grid-auto-flow: column coloca los elementos columna a columna, de arriba abajo.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

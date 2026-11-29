@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · select multiple</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Con el atributo multiple y size se ven varias opciones a la vez y se eligen varias con Ctrl o Mayús. -->
+        <form class="formulario" action="#">
+            <div class="campo">
+                <label for="idiomas">Idiomas</label>
+                <select class="control" id="idiomas" name="idiomas" multiple size="4">
+                    <option>Español</option>
+                    <option>Inglés</option>
+                    <option>Francés</option>
+                    <option>Alemán</option>
+                </select>
+                <p class="ayuda">Mantén Ctrl pulsado para elegir varios.</p>
+            </div>
+            <button class="enviar" type="submit">Enviar</button>
+        </form>
+    </body>
+</html>

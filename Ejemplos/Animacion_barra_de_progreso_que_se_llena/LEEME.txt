@@ -1,0 +1,6 @@
+Animación · barra de progreso que se llena
+Tema: Animaciones
+
+width de 0 al valor final con animation-fill-mode: forwards; se queda llena al terminar. Recarga para repetir.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

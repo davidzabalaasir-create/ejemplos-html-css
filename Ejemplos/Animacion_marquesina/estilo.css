@@ -1,0 +1,51 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.franja {
+    max-width: 460px;
+    overflow: hidden;
+    background: #0f172a;
+    color: #fde68a;
+    border-radius: 8px;
+}
+
+.franja p {
+    margin: 0;
+    padding: 12px 0;
+    white-space: nowrap;
+    display: inline-block;
+    padding-left: 100%;
+    animation: marquesina 12s linear infinite;
+}
+
+@keyframes marquesina {
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}

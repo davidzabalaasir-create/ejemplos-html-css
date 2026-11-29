@@ -1,0 +1,47 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.barra {
+    max-width: 420px;
+    height: 44px;
+    background: #e2e8f0;
+    border-radius: 22px;
+    overflow: hidden;
+}
+
+.relleno {
+    width: 20%;
+    height: 100%;
+    padding: 0 16px;
+    display: flex;
+    align-items: center;
+    background: #16a34a;
+    color: white;
+    font-weight: bold;
+    transition-property: width;
+    transition-duration: 4s;
+}
+
+.barra:hover .relleno {
+    width: 100%;
+}

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · :valid e :invalid</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- :valid e :invalid colorean el campo según si su contenido cumple las reglas (aquí, un correo válido). -->
+        <form class="formulario" action="#">
+            <div class="campo">
+                <label for="vi">Correo</label>
+                <input class="control" id="vi" name="correo" type="email" value="correo-mal" required>
+                <p class="ayuda">Escribe un correo con @ para verlo en verde.</p>
+            </div>
+        </form>
+    </body>
+</html>

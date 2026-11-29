@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · alineado a la derecha</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- right: 0 en lugar de left: 0 alinea el submenú con el borde derecho de su opción; útil en el último elemento. -->
+        <p class="nota">Pasa el ratón por «Cursos» o llega con la tecla Tab.</p>
+        <nav class="barra">
+            <ul class="menu">
+                <li><a href="#">Inicio</a></li>
+                <li class="empuja"><a href="#">Ayuda</a></li>
+                <li class="desplegable">
+                    <a href="#">Cuenta ▾</a>
+                    <ul class="submenu">
+                        <li><a href="#">Mi perfil</a></li>
+                        <li><a href="#">Pedidos</a></li>
+                        <li><a href="#">Cerrar sesión</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </body>
+</html>

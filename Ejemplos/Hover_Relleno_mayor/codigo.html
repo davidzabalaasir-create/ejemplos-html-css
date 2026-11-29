@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Hover Relleno mayor</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Hover Relleno mayor</h1><p>El efecto se activa con :hover. Algunos cambios de tamaño o espacio desplazan los elementos vecinos.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Hover Relleno mayor&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- El efecto se activa con :hover. Algunos cambios de tamaño o espacio desplazan los elementos vecinos. --&gt;
+        &lt;div class=&quot;objetivo&quot;&gt;Pasa el ratón sobre este elemento.&lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* El efecto se activa con :hover. Algunos cambios de tamaño o espacio desplazan los elementos vecinos. */
+.objetivo {
+    display: block;
+    width: 300px;
+    padding: 20px;
+    margin: 30px;
+    border: 3px solid navy;
+    background: white;
+    color: navy;
+}
+
+.objetivo:hover {
+    padding: 35px;
+}
+</code></pre></main></body></html>

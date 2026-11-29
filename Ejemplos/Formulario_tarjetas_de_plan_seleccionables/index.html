@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · tarjetas de plan seleccionables</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Cada plan es un label con un radio dentro; :has(:checked) destaca el plan elegido. -->
+        <form class="planes" action="#">
+            <label class="plan"><input type="radio" name="plan"><strong>Básico</strong><span>Gratis</span></label>
+            <label class="plan"><input type="radio" name="plan" checked><strong>Estudiante</strong><span>3 € al mes</span></label>
+            <label class="plan"><input type="radio" name="plan"><strong>Equipo</strong><span>9 € al mes</span></label>
+        </form>
+    </body>
+</html>

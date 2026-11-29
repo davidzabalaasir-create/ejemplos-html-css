@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · panel de control</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · panel de control</h1><p>Cuatro indicadores en rejilla 1-2-4 columnas y un bloque grande que ocupa dos columnas desde 900px.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · panel de control&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Cuatro indicadores en rejilla 1-2-4 columnas y un bloque grande que ocupa dos columnas desde 900px. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.&lt;/p&gt;
+        &lt;div class=&quot;panel&quot;&gt;
+            &lt;div class=&quot;dato&quot;&gt;&lt;small&gt;Alumnos&lt;/small&gt;&lt;strong&gt;128&lt;/strong&gt;&lt;/div&gt;
+            &lt;div class=&quot;dato&quot;&gt;&lt;small&gt;Cursos&lt;/small&gt;&lt;strong&gt;9&lt;/strong&gt;&lt;/div&gt;
+            &lt;div class=&quot;dato&quot;&gt;&lt;small&gt;Tareas&lt;/small&gt;&lt;strong&gt;34&lt;/strong&gt;&lt;/div&gt;
+            &lt;div class=&quot;dato&quot;&gt;&lt;small&gt;Notas&lt;/small&gt;&lt;strong&gt;7,8&lt;/strong&gt;&lt;/div&gt;
+            &lt;div class=&quot;grafico&quot;&gt;Gráfico de asistencia&lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.panel {
+    display: grid;
+    gap: 12px;
+}
+
+.panel &gt; div {
+    padding: 16px;
+    background: white;
+    border-radius: 12px;
+}
+
+.dato {
+    display: grid;
+}
+
+.dato small {
+    color: #64748b;
+}
+
+.dato strong {
+    font-size: 28px;
+}
+
+.panel .grafico {
+    min-height: 140px;
+    display: grid;
+    place-items: center;
+    background: repeating-linear-gradient(90deg,#dbeafe 0 30px,white 30px 40px);
+}
+
+@media (min-width:600px) {
+    .panel {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .grafico {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (min-width:900px) {
+    .panel {
+        grid-template-columns: repeat(4,1fr);
+    }
+
+    .grafico {
+        grid-column: span 2;
+    }
+}
+</code></pre></main></body></html>

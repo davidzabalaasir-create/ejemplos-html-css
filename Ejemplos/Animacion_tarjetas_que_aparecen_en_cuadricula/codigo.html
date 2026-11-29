@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Animación · tarjetas que aparecen en cuadrícula</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Animación · tarjetas que aparecen en cuadrícula</h1><p>Una cuadrícula de tarjetas que aparecen con zoom y retardos crecientes. Recarga para repetir.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Animación · tarjetas que aparecen en cuadrícula&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Una cuadrícula de tarjetas que aparecen con zoom y retardos crecientes. Recarga para repetir. --&gt;
+        &lt;div class=&quot;rejilla&quot;&gt;
+            &lt;div&gt;1&lt;/div&gt;
+            &lt;div&gt;2&lt;/div&gt;
+            &lt;div&gt;3&lt;/div&gt;
+            &lt;div&gt;4&lt;/div&gt;
+            &lt;div&gt;5&lt;/div&gt;
+            &lt;div&gt;6&lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.rejilla {
+    display: grid;
+    grid-template-columns: repeat(3,100px);
+    gap: 12px;
+}
+
+.rejilla div {
+    height: 80px;
+    display: grid;
+    place-items: center;
+    background: #6366f1;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    animation: zoom .4s ease-out both;
+}
+
+.rejilla div:nth-child(2) {
+    animation-delay: .1s;
+}
+
+.rejilla div:nth-child(3) {
+    animation-delay: .2s;
+}
+
+.rejilla div:nth-child(4) {
+    animation-delay: .3s;
+}
+
+.rejilla div:nth-child(5) {
+    animation-delay: .4s;
+}
+
+.rejilla div:nth-child(6) {
+    animation-delay: .5s;
+}
+
+@keyframes zoom {
+    from {
+        opacity: 0;
+        transform: scale(.5);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}
+</code></pre></main></body></html>

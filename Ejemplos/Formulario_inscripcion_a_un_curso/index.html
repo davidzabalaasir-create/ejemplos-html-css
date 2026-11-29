@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · inscripción a un curso</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Formulario con datos personales, elección de curso con radios y turno con select, en dos fieldsets. -->
+        <form class="formulario" action="#">
+            <fieldset>
+                <legend>Tus datos</legend>
+                <div class="campo">
+                    <label for="in">Nombre completo</label>
+                    <input class="control" id="in" name="nombre" required>
+                </div>
+                <div class="campo">
+                    <label for="ie">Correo</label>
+                    <input class="control" id="ie" name="correo" type="email" required>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Curso</legend>
+                <label><input type="radio" name="curso" value="html" required> HTML desde cero</label>
+                <label><input type="radio" name="curso" value="css"> CSS y maquetación</label>
+                <div class="campo">
+                    <label for="it">Turno</label>
+                    <select class="control" id="it" name="turno"><option>Mañana</option><option>Tarde</option></select>
+                </div>
+            </fieldset>
+            <button class="enviar" type="submit">Inscribirme</button>
+        </form>
+    </body>
+</html>

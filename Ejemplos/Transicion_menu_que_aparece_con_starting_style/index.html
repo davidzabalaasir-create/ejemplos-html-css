@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Transición · menú que aparece con @starting-style</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- @starting-style define desde dónde empieza la transición cuando un elemento pasa de display: none a visible. Junto con transition-behavior: allow-discrete se puede animar display. -->
+        <p class="nota">Pasa el ratón por el botón.</p>
+        <div class="zona">
+            <button type="button">Opciones ▾</button>
+            <ul class="lista">
+                <li>Editar</li>
+                <li>Duplicar</li>
+                <li>Borrar</li>
+            </ul>
+        </div>
+    </body>
+</html>

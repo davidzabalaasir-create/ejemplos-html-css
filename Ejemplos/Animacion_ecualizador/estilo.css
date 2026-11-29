@@ -1,0 +1,80 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.escena {
+    display: grid;
+    place-items: center;
+    min-height: 200px;
+    max-width: 420px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 14px;
+}
+
+.ecualizador {
+    display: flex;
+    align-items: flex-end;
+    gap: 6px;
+    height: 80px;
+}
+
+.ecualizador span {
+    width: 14px;
+    height: 100%;
+    background: #16a34a;
+    border-radius: 3px;
+    transform-origin: bottom;
+    animation: barra 1s ease-in-out infinite alternate;
+}
+
+.ecualizador span:nth-child(2) {
+    animation-delay: -.4s;
+}
+
+.ecualizador span:nth-child(3) {
+    animation-delay: -.8s;
+}
+
+.ecualizador span:nth-child(4) {
+    animation-delay: -.2s;
+}
+
+.ecualizador span:nth-child(5) {
+    animation-delay: -.6s;
+}
+
+@keyframes barra {
+    from {
+        transform: scaleY(.2);
+    }
+
+    to {
+        transform: scaleY(1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}

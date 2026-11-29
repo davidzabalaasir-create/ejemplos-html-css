@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · modo oscuro del sistema</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · modo oscuro del sistema</h1><p>@media (prefers-color-scheme: dark) aplica colores oscuros si el sistema está en modo oscuro.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · modo oscuro del sistema&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- @media (prefers-color-scheme: dark) aplica colores oscuros si el sistema está en modo oscuro. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Cambia tu sistema a modo oscuro para verlo.&lt;/p&gt;
+        &lt;article class=&quot;tarjeta&quot;&gt;
+            &lt;h2&gt;Modo claro u oscuro&lt;/h2&gt;
+            &lt;p&gt;Los colores siguen la preferencia del sistema.&lt;/p&gt;
+        &lt;/article&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.tarjeta {
+    padding: 16px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+}
+
+.tarjeta h2 {
+    margin: 0 0 4px;
+    font-size: 18px;
+}
+
+.tarjeta p {
+    margin: 0;
+    color: #64748b;
+}
+
+.tarjeta {
+    max-width: 400px;
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background: #0f172a;
+        color: #e2e8f0;
+    }
+
+    .tarjeta {
+        background: #1e293b;
+        border-color: #334155;
+    }
+
+    .tarjeta p {
+        color: #94a3b8;
+    }
+}
+</code></pre></main></body></html>

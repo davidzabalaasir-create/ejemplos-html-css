@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Grid · formulario de etiquetas y campos</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Grid · formulario de etiquetas y campos</h1><p>grid-template-columns: max-content 1fr alinea todas las etiquetas a la izquierda y los campos a la derecha.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Grid · formulario de etiquetas y campos&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- grid-template-columns: max-content 1fr alinea todas las etiquetas a la izquierda y los campos a la derecha. --&gt;
+        &lt;form class=&quot;datos&quot; action=&quot;#&quot;&gt;
+            &lt;label for=&quot;d1&quot;&gt;Nombre&lt;/label&gt;&lt;input id=&quot;d1&quot;&gt;
+            &lt;label for=&quot;d2&quot;&gt;Correo electrónico&lt;/label&gt;&lt;input id=&quot;d2&quot; type=&quot;email&quot;&gt;
+            &lt;label for=&quot;d3&quot;&gt;Ciudad&lt;/label&gt;&lt;input id=&quot;d3&quot;&gt;
+        &lt;/form&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.rejilla {
+    display: grid;
+    gap: 10px;
+    padding: 10px;
+    background: #e2e8f0;
+    border-radius: 12px;
+}
+
+.item {
+    overflow-wrap: anywhere;
+    padding: 16px;
+    background: #2563eb;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.item:nth-child(2) {
+    background: #7c3aed;
+}
+
+.item:nth-child(3) {
+    background: #db2777;
+}
+
+.item:nth-child(4) {
+    background: #ea580c;
+}
+
+.item:nth-child(5) {
+    background: #16a34a;
+}
+
+.item:nth-child(6) {
+    background: #0891b2;
+}
+
+.datos {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 10px 14px;
+    align-items: center;
+    max-width: 460px;
+    padding: 18px;
+    background: white;
+    border-radius: 12px;
+}
+
+.datos label {
+    font-weight: bold;
+}
+
+.datos input {
+    min-width: 0;
+    padding: 8px;
+    font: inherit;
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+}
+</code></pre></main></body></html>

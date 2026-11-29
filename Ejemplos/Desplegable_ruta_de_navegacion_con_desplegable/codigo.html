@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Desplegable · ruta de navegación con desplegable</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Desplegable · ruta de navegación con desplegable</h1><p>En una ruta de migas, un tramo esconde las secciones hermanas en un desplegable.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Desplegable · ruta de navegación con desplegable&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- En una ruta de migas, un tramo esconde las secciones hermanas en un desplegable. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Pasa el ratón por «Cursos».&lt;/p&gt;
+        &lt;nav class=&quot;migas&quot; aria-label=&quot;Ruta&quot;&gt;
+            &lt;ol class=&quot;menu&quot;&gt;
+                &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Inicio&lt;/a&gt;&lt;/li&gt;
+                &lt;li class=&quot;desplegable&quot;&gt;
+                    &lt;a href=&quot;#&quot;&gt;Cursos ▾&lt;/a&gt;
+                    &lt;ul class=&quot;submenu&quot;&gt;
+                        &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Talleres&lt;/a&gt;&lt;/li&gt;
+                        &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Másteres&lt;/a&gt;&lt;/li&gt;
+                        &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Cursos cortos&lt;/a&gt;&lt;/li&gt;
+                    &lt;/ul&gt;
+                &lt;/li&gt;
+                &lt;li aria-current=&quot;page&quot;&gt;CSS avanzado&lt;/li&gt;
+            &lt;/ol&gt;
+        &lt;/nav&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 340px;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.submenu {
+    list-style: none;
+    margin: 0;
+    padding: 6px 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 190px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 10px 24px rgba(15,23,42,.18);
+    z-index: 10;
+}
+
+.submenu a {
+    color: #1e293b;
+    padding: 10px 16px;
+}
+
+.submenu a:hover, .submenu a:focus {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.submenu {
+    display: none;
+}
+
+.desplegable:hover &gt; .submenu, .desplegable:focus-within &gt; .submenu {
+    display: block;
+}
+
+.migas .menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.migas .menu &gt; li {
+    position: relative;
+}
+
+.migas .menu &gt; li + li::before {
+    content: &quot;/&quot;;
+    margin: 0 10px;
+    color: #94a3b8;
+}
+
+.migas .menu &gt; li &gt; a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.migas .submenu {
+    top: calc(100% + 4px);
+}
+
+.submenu a {
+    display: block;
+    text-decoration: none;
+}
+</code></pre></main></body></html>

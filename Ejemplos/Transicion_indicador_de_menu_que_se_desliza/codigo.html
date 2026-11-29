@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Transición · indicador de menú que se desliza</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Transición · indicador de menú que se desliza</h1><p>Con :has() la barra inferior sabe qué enlace tiene el ratón encima y se mueve hasta él con una transición.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Transición · indicador de menú que se desliza&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Con :has() la barra inferior sabe qué enlace tiene el ratón encima y se mueve hasta él con una transición. --&gt;
+        &lt;nav class=&quot;menu&quot;&gt;
+            &lt;a href=&quot;#&quot;&gt;Inicio&lt;/a&gt;
+            &lt;a href=&quot;#&quot;&gt;Cursos&lt;/a&gt;
+            &lt;a href=&quot;#&quot;&gt;Blog&lt;/a&gt;
+            &lt;a href=&quot;#&quot;&gt;Contacto&lt;/a&gt;
+            &lt;span class=&quot;indicador&quot;&gt;&lt;/span&gt;
+        &lt;/nav&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.menu {
+    position: relative;
+    display: flex;
+    width: 100%;
+    max-width: 480px;
+    background: white;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+}
+
+.menu a {
+    flex: 1;
+    padding: 14px 0;
+    text-align: center;
+    color: #1e293b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.indicador {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 25%;
+    height: 4px;
+    background: #2563eb;
+    border-radius: 2px;
+    transition: transform .3s ease;
+}
+
+.menu:has(a:nth-child(2):hover) .indicador {
+    transform: translateX(100%);
+}
+
+.menu:has(a:nth-child(3):hover) .indicador {
+    transform: translateX(200%);
+}
+
+.menu:has(a:nth-child(4):hover) .indicador {
+    transform: translateX(300%);
+}
+</code></pre></main></body></html>

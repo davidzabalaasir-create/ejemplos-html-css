@@ -1,0 +1,57 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.estrellas {
+    display: inline-flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    gap: 4px;
+    border: 0;
+    padding: 0;
+}
+
+.estrellas legend {
+    width: 100%;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.estrellas input {
+    position: absolute;
+    opacity: 0;
+}
+
+.estrellas label {
+    font-size: 38px;
+    color: #cbd5e1;
+    cursor: pointer;
+    transition: color .2s,transform .2s;
+}
+
+.estrellas label:hover, .estrellas label:hover ~ label, .estrellas input:checked ~ label {
+    color: #f59e0b;
+}
+
+.estrellas label:hover {
+    transform: scale(1.15);
+}

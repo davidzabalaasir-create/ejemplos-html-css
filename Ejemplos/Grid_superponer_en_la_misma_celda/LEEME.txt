@@ -1,0 +1,6 @@
+Grid · superponer en la misma celda
+Tema: Flexbox avanzado y CSS Grid
+
+Dos elementos en grid-row: 1 y grid-column: 1 ocupan la misma celda y se tapan.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · atributo required</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- required hace que el campo sea obligatorio: el navegador no envía el formulario si está vacío. -->
+        <form class="formulario" action="#">
+            <div class="campo">
+                <label for="r1">Nombre <span class="obligatorio">*</span></label>
+                <input class="control" id="r1" name="nombre" required>
+                <p class="ayuda">Pulsa Enviar sin escribir nada.</p>
+            </div>
+            <button class="enviar" type="submit">Enviar</button>
+        </form>
+    </body>
+</html>

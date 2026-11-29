@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Pagina En construccion</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Pagina En construccion</h1><p>Página con HTML y CSS. Sustituye textos, imágenes y datos. No incluye servicios conectados ni compras.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Pagina En construccion&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Página con HTML y CSS. Sustituye textos, imágenes y datos. No incluye servicios conectados ni compras. --&gt;
+        &lt;header&gt;
+            &lt;strong&gt;En construccion&lt;/strong&gt;
+        &lt;/header&gt;
+        &lt;nav&gt;
+            &lt;a href=&quot;#contenido&quot;&gt;Contenido&lt;/a&gt;
+            &lt;a href=&quot;#pie&quot;&gt;Contacto&lt;/a&gt;
+        &lt;/nav&gt;
+        &lt;main id=&quot;contenido&quot;&gt;
+            &lt;section class=&quot;portada&quot;&gt;
+                &lt;h1&gt;En construcción&lt;/h1&gt;
+                &lt;p&gt;Estamos preparando esta página.&lt;/p&gt;
+                &lt;a href=&quot;#&quot;&gt;Volver al inicio&lt;/a&gt;
+            &lt;/section&gt;
+        &lt;/main&gt;
+        &lt;footer id=&quot;pie&quot;&gt;Página de práctica · Datos de ejemplo&lt;/footer&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Página con HTML y CSS. Sustituye textos, imágenes y datos. No incluye servicios conectados ni compras. */
+header {
+    background: #17365d;
+    color: white;
+    padding: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    background: #dbeaf5;
+    padding: 15px;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 25px;
+}
+
+footer {
+    background: #17365d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.columnas,.tarjetas {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.columnas &gt; * {
+    width: 45%;
+}
+
+.tarjetas article {
+    width: 30%;
+    background: #eef3f7;
+    padding: 20px;
+}
+
+img {
+    max-width: 100%;
+}
+
+h2 {
+    color: #17365d;
+}
+
+.portada {
+    background: lightblue;
+    padding: 40px;
+    text-align: center;
+}
+
+nav a:hover {
+    color: red;
+}
+
+table {
+    border-collapse: collapse;
+    width: 80%;
+    margin: 20px auto;
+}
+
+th,td {
+    border: 1px solid #333;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: lightblue;
+}
+
+caption {
+    font-size: 24px;
+    padding: 15px;
+}
+
+.log {
+    height: 180px;
+    overflow: auto;
+    background: #222;
+    color: lime;
+    padding: 15px;
+}
+</code></pre></main></body></html>

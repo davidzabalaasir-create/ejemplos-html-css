@@ -1,0 +1,6 @@
+Flex avanzado · flex-grow 3 1 1
+Tema: Flexbox avanzado y CSS Grid
+
+flex-grow: 3, 1, 1. El primero recibe tres partes del espacio libre y los otros una cada uno.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

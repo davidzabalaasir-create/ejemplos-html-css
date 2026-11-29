@@ -1,0 +1,61 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.escena {
+    display: grid;
+    place-items: center;
+    min-height: 200px;
+    max-width: 420px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 14px;
+}
+
+.escena {
+    perspective: 600px;
+}
+
+.tarjeta {
+    width: 120px;
+    height: 150px;
+    display: grid;
+    place-items: center;
+    background: #7c3aed;
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+    border-radius: 12px;
+    animation: voltear 3s ease-in-out infinite;
+}
+
+@keyframes voltear {
+    to {
+        transform: rotateY(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}

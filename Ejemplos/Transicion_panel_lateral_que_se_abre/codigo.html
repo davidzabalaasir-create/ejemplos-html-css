@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Transición · panel lateral que se abre</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Transición · panel lateral que se abre</h1><p>El panel está fuera de la pantalla con translateX(-100%) y entra al marcar la casilla del botón.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Transición · panel lateral que se abre&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- El panel está fuera de la pantalla con translateX(-100%) y entra al marcar la casilla del botón. --&gt;
+        &lt;input type=&quot;checkbox&quot; id=&quot;abrir&quot; class=&quot;oculto&quot;&gt;
+        &lt;label for=&quot;abrir&quot; class=&quot;boton&quot;&gt;☰ Abrir panel&lt;/label&gt;
+        &lt;aside class=&quot;panel&quot;&gt;
+            &lt;label for=&quot;abrir&quot; class=&quot;cerrar&quot;&gt;✕ Cerrar&lt;/label&gt;
+            &lt;a href=&quot;#&quot;&gt;Perfil&lt;/a&gt;
+            &lt;a href=&quot;#&quot;&gt;Ajustes&lt;/a&gt;
+            &lt;a href=&quot;#&quot;&gt;Salir&lt;/a&gt;
+        &lt;/aside&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.boton {
+    display: inline-block;
+    padding: 14px 26px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    border: 0;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.oculto {
+    position: absolute;
+    opacity: 0;
+}
+
+.boton {
+    background: #0f172a;
+    color: white;
+}
+
+.panel {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 240px;
+    padding: 20px;
+    background: #1e293b;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    transform: translateX(-100%);
+    transition: transform .35s ease;
+    box-shadow: 4px 0 20px rgba(0,0,0,.3);
+}
+
+.panel a {
+    color: white;
+    text-decoration: none;
+}
+
+.cerrar {
+    color: #fca5a5;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#abrir:checked ~ .panel {
+    transform: translateX(0);
+}
+</code></pre></main></body></html>

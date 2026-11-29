@@ -1,0 +1,6 @@
+Responsive · galería que se adapta
+Tema: Responsive
+
+Las fotos se reparten con auto-fill y aspect-ratio 1, así siempre son cuadradas.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Animación · brillo que cruza un botón</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Animación · brillo que cruza un botón</h1><p>Un ::after inclinado y semitransparente cruza el botón de lado a lado cada pocos segundos.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Animación · brillo que cruza un botón&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Un ::after inclinado y semitransparente cruza el botón de lado a lado cada pocos segundos. --&gt;
+        &lt;a class=&quot;boton&quot; href=&quot;#&quot;&gt;Comprar entrada&lt;/a&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.boton {
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+    padding: 16px 30px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.boton::after {
+    content: &quot;&quot;;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: -60%;
+    width: 40%;
+    background: rgba(255,255,255,.35);
+    transform: skewX(-20deg);
+    animation: brillo 3s ease-in-out infinite;
+}
+
+@keyframes brillo {
+    0% {
+        left: -60%;
+    }
+
+    40%, 100% {
+        left: 130%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}
+</code></pre></main></body></html>

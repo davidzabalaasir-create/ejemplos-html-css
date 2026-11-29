@@ -1,0 +1,6 @@
+Flex avanzado · flex-basis 0
+Tema: Flexbox avanzado y CSS Grid
+
+flex-basis: 0. Con flex-basis: 0 y flex-grow: 1 todos miden lo mismo aunque su contenido sea distinto.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

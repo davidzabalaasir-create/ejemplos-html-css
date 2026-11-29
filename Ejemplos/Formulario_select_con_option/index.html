@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · select con option</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- <select> con <option> crea una lista desplegable. value es lo que se envía y el texto es lo que se ve. -->
+        <form class="formulario" action="#">
+            <div class="campo">
+                <label for="provincia">Provincia</label>
+                <select class="control" id="provincia" name="provincia">
+                    <option value="">Elige una opción</option>
+                    <option value="mad">Madrid</option>
+                    <option value="sev">Sevilla</option>
+                    <option value="val">Valencia</option>
+                </select>
+            </div>
+            <button class="enviar" type="submit">Enviar</button>
+        </form>
+    </body>
+</html>

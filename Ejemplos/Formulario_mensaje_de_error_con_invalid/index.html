@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · mensaje de error con :invalid</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Un párrafo de error justo después del campo se muestra con :user-invalid + .error. -->
+        <form class="formulario" action="#">
+            <div class="campo">
+                <label for="er">Correo</label>
+                <input class="control" id="er" type="email" required>
+                <p class="error">Escribe un correo válido, por ejemplo ana@ejemplo.com</p>
+            </div>
+        </form>
+    </body>
+</html>

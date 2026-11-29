@@ -1,0 +1,52 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.bloque {
+    padding: 40px;
+    max-width: 360px;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 14px;
+    animation: colores 6s linear infinite;
+}
+
+@keyframes colores {
+    0%, 100% {
+        background-color: #2563eb;
+    }
+
+    33% {
+        background-color: #db2777;
+    }
+
+    66% {
+        background-color: #16a34a;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · filtros de búsqueda</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Panel lateral de filtros con casillas, rango de precio y orden, agrupado con fieldset. -->
+        <form class="filtros" action="#">
+            <h2>Filtrar</h2>
+            <fieldset>
+                <legend>Categoría</legend>
+                <label><input type="checkbox" name="cat" value="libros"> Libros</label>
+                <label><input type="checkbox" name="cat" value="cursos"> Cursos</label>
+                <label><input type="checkbox" name="cat" value="talleres"> Talleres</label>
+            </fieldset>
+            <fieldset>
+                <legend>Precio máximo</legend>
+                <input type="range" name="precio" min="0" max="200" value="80" aria-label="Precio máximo">
+            </fieldset>
+            <label for="orden">Ordenar por</label>
+            <select id="orden" name="orden"><option>Más recientes</option><option>Precio</option></select>
+            <button class="enviar" type="submit">Aplicar</button>
+        </form>
+    </body>
+</html>

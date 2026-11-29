@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Menu Fuente mayusculas</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Menu Fuente mayusculas</h1><p>Los enlaces apuntan a secciones de esta página. Sustituye href por otra página cuando lo necesites.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Menu Fuente mayusculas&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Los enlaces apuntan a secciones de esta página. Sustituye href por otra página cuando lo necesites. --&gt;
+        &lt;nav&gt;
+            &lt;a class=&quot;activo&quot; href=&quot;#inicio&quot;&gt;Inicio&lt;/a&gt;
+            &lt;a href=&quot;#productos&quot;&gt;Productos&lt;/a&gt;
+            &lt;a class=&quot;contacto&quot; href=&quot;#contacto&quot;&gt;Contacto&lt;/a&gt;
+        &lt;/nav&gt;
+        &lt;h1 id=&quot;inicio&quot;&gt;Inicio&lt;/h1&gt;
+        &lt;section id=&quot;productos&quot;&gt;
+            &lt;h2&gt;Productos&lt;/h2&gt;
+            &lt;p&gt;Contenido de muestra.&lt;/p&gt;
+        &lt;/section&gt;
+        &lt;footer id=&quot;contacto&quot;&gt;Contacto&lt;/footer&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Los enlaces apuntan a secciones de esta página. Sustituye href por otra página cuando lo necesites. */
+nav {
+    padding: 15px;
+    background: #e6eef7;
+}
+
+nav a {
+    padding: 12px;
+    display: inline-block;
+    color: navy;
+}
+
+nav a {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+</code></pre></main></body></html>

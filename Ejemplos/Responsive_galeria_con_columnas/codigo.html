@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · galería con columnas</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · galería con columnas</h1><p>columns: 200px reparte las fotos en tantas columnas de unos 200px como quepan, como un mural.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · galería con columnas&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- columns: 200px reparte las fotos en tantas columnas de unos 200px como quepan, como un mural. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.&lt;/p&gt;
+        &lt;div class=&quot;mural&quot;&gt;
+            &lt;img class=&quot;baja&quot; src=&quot;imagen.svg&quot; alt=&quot;Foto 1&quot;&gt;
+            &lt;img class=&quot;alta&quot; src=&quot;imagen.svg&quot; alt=&quot;Foto 2&quot;&gt;
+            &lt;img class=&quot;baja&quot; src=&quot;imagen.svg&quot; alt=&quot;Foto 3&quot;&gt;
+            &lt;img class=&quot;alta&quot; src=&quot;imagen.svg&quot; alt=&quot;Foto 4&quot;&gt;
+            &lt;img class=&quot;baja&quot; src=&quot;imagen.svg&quot; alt=&quot;Foto 5&quot;&gt;
+            &lt;img class=&quot;alta&quot; src=&quot;imagen.svg&quot; alt=&quot;Foto 6&quot;&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.mural {
+    columns: 200px;
+    column-gap: 10px;
+}
+
+.mural img {
+    width: 100%;
+    margin-bottom: 10px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.alta {
+    aspect-ratio: 3 / 4;
+}
+
+.baja {
+    aspect-ratio: 4 / 3;
+}
+</code></pre></main></body></html>

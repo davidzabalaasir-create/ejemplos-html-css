@@ -1,0 +1,6 @@
+Desplegable · details flotante sobre el contenido
+Tema: Menús desplegables
+
+position: absolute en el contenido del details hace que el menú flote encima del texto en lugar de empujarlo.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

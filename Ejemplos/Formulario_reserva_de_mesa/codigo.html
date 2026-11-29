@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Formulario · reserva de mesa</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Formulario · reserva de mesa</h1><p>Reserva con fecha, hora, número de personas y peticiones especiales, organizada con grid.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Formulario · reserva de mesa&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Reserva con fecha, hora, número de personas y peticiones especiales, organizada con grid. --&gt;
+        &lt;form class=&quot;formulario reserva&quot; action=&quot;#&quot;&gt;
+            &lt;h1&gt;Reservar mesa&lt;/h1&gt;
+            &lt;div class=&quot;campo&quot;&gt;
+                &lt;label for=&quot;rf&quot;&gt;Fecha&lt;/label&gt;
+                &lt;input class=&quot;control&quot; id=&quot;rf&quot; name=&quot;fecha&quot; type=&quot;date&quot; required&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;campo&quot;&gt;
+                &lt;label for=&quot;rh&quot;&gt;Hora&lt;/label&gt;
+                &lt;input class=&quot;control&quot; id=&quot;rh&quot; name=&quot;hora&quot; type=&quot;time&quot; min=&quot;13:00&quot; max=&quot;23:00&quot; required&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;campo&quot;&gt;
+                &lt;label for=&quot;rpz&quot;&gt;Personas&lt;/label&gt;
+                &lt;input class=&quot;control&quot; id=&quot;rpz&quot; name=&quot;personas&quot; type=&quot;number&quot; min=&quot;1&quot; max=&quot;12&quot; value=&quot;2&quot;&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;campo&quot;&gt;
+                &lt;label for=&quot;rz&quot;&gt;Zona&lt;/label&gt;
+                &lt;select class=&quot;control&quot; id=&quot;rz&quot; name=&quot;zona&quot;&gt;&lt;option&gt;Interior&lt;/option&gt;&lt;option&gt;Terraza&lt;/option&gt;&lt;/select&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;campo ancho&quot;&gt;
+                &lt;label for=&quot;rpe&quot;&gt;Peticiones especiales&lt;/label&gt;
+                &lt;textarea class=&quot;control&quot; id=&quot;rpe&quot; name=&quot;peticiones&quot; rows=&quot;2&quot;&gt;&lt;/textarea&gt;
+            &lt;/div&gt;
+            &lt;button class=&quot;enviar ancho&quot; type=&quot;submit&quot;&gt;Reservar&lt;/button&gt;
+        &lt;/form&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.formulario {
+    max-width: 440px;
+    padding: 24px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.12);
+}
+
+.campo {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, textarea, button {
+    font: inherit;
+}
+
+.control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    background: white;
+    color: #1e293b;
+}
+
+.ayuda {
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+    font-weight: normal;
+}
+
+.enviar {
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+}
+
+input[type=file] {
+    max-width: 100%;
+}
+
+.reserva {
+    max-width: 520px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 14px;
+}
+
+.reserva h1, .ancho {
+    grid-column: 1 / -1;
+}
+
+.reserva h1 {
+    margin: 0 0 12px;
+}
+</code></pre></main></body></html>

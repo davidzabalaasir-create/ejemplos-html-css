@@ -1,0 +1,64 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.boton {
+    padding: 16px 32px;
+    font-size: 18px;
+    font-weight: bold;
+    border: 0;
+    border-radius: 12px;
+    background: #db2777;
+    color: white;
+}
+
+.boton:hover {
+    animation: gelatina .8s ease;
+}
+
+@keyframes gelatina {
+    0%, 100% {
+        transform: scale(1,1);
+    }
+
+    30% {
+        transform: scale(1.25,.75);
+    }
+
+    40% {
+        transform: scale(.75,1.25);
+    }
+
+    60% {
+        transform: scale(1.15,.85);
+    }
+
+    75% {
+        transform: scale(.95,1.05);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}

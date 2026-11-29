@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · opción peligrosa en rojo</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- La acción de borrar va al final, separada por una línea y en rojo para evitar pulsarla por error. -->
+        <p class="nota">Pasa el ratón por «Cursos» o llega con la tecla Tab.</p>
+        <nav class="barra">
+            <ul class="menu">
+                <li><a href="#">Inicio</a></li>
+                <li class="desplegable">
+                    <a href="#">Archivo ▾</a>
+                    <ul class="submenu">
+                        <li><a href="#">Renombrar</a></li>
+                        <li><a href="#">Mover</a></li>
+                        <li class="peligro"><a href="#">Borrar</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </body>
+</html>

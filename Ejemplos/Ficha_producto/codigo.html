@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Ficha producto</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Ficha producto</h1><p>Imagen a la izquierda y descripción a la derecha.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Ficha producto&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Imagen a la izquierda y descripción a la derecha. --&gt;
+        &lt;!-- Imagen a la izquierda y descripción a la derecha. --&gt;
+        &lt;header id=&quot;inicio&quot;&gt;
+            &lt;h1&gt;Ficha producto&lt;/h1&gt;
+        &lt;/header&gt;
+        &lt;nav&gt;
+            &lt;a href=&quot;#inicio&quot;&gt;Inicio&lt;/a&gt;
+            &lt;a href=&quot;#contenido&quot;&gt;Contenido&lt;/a&gt;
+            &lt;a href=&quot;#pie&quot;&gt;Contacto&lt;/a&gt;
+        &lt;/nav&gt;
+        &lt;main id=&quot;contenido&quot;&gt;
+            &lt;section class=&quot;ficha&quot;&gt;
+                &lt;img src=&quot;imagen.svg&quot; alt=&quot;Producto&quot;&gt;
+                &lt;div&gt;
+                    &lt;h2&gt;Producto de ejemplo&lt;/h2&gt;
+                    &lt;p&gt;Descripción del producto y sus características.&lt;/p&gt;
+                    &lt;p&gt;
+                        &lt;strong&gt;29 €&lt;/strong&gt;
+                    &lt;/p&gt;
+                    &lt;a href=&quot;#pie&quot;&gt;Pedir información&lt;/a&gt;
+                &lt;/div&gt;
+            &lt;/section&gt;
+        &lt;/main&gt;
+        &lt;footer id=&quot;pie&quot;&gt;Página de práctica · Contacto&lt;/footer&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+header,footer {
+    background: #17365d;
+    color: white;
+    padding: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    padding: 15px;
+    background: #dbeaf5;
+}
+
+nav a {
+    color: #17365d;
+}
+
+main {
+    padding: 25px;
+}
+
+article {
+    padding: 20px;
+    background: #f1f5f8;
+    margin-bottom: 20px;
+}
+
+img {
+    max-width: 100%;
+}
+
+.ficha {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.ficha img {
+    width: 45%;
+}
+
+.ficha div {
+    width: 50%;
+}
+</code></pre></main></body></html>

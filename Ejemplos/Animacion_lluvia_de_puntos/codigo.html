@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Animación · lluvia de puntos</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Animación · lluvia de puntos</h1><p>Varios puntos caen con la misma animación; animation-duration y animation-delay distintos evitan que caigan a la vez.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Animación · lluvia de puntos&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Varios puntos caen con la misma animación; animation-duration y animation-delay distintos evitan que caigan a la vez. --&gt;
+        &lt;div class=&quot;ventana&quot;&gt;
+            &lt;span&gt;&lt;/span&gt;
+            &lt;span&gt;&lt;/span&gt;
+            &lt;span&gt;&lt;/span&gt;
+            &lt;span&gt;&lt;/span&gt;
+            &lt;span&gt;&lt;/span&gt;
+            &lt;span&gt;&lt;/span&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.ventana {
+    position: relative;
+    width: 100%;
+    max-width: 360px;
+    height: 200px;
+    overflow: hidden;
+    background: #1e293b;
+    border-radius: 14px;
+}
+
+.ventana span {
+    position: absolute;
+    top: -20px;
+    width: 3px;
+    height: 16px;
+    background: #7dd3fc;
+    border-radius: 2px;
+    animation: caer 1.2s linear infinite;
+}
+
+.ventana span:nth-child(1) {
+    left: 10%;
+}
+
+.ventana span:nth-child(2) {
+    left: 28%;
+    animation-delay: -.4s;
+    animation-duration: 1s;
+}
+
+.ventana span:nth-child(3) {
+    left: 45%;
+    animation-delay: -.8s;
+}
+
+.ventana span:nth-child(4) {
+    left: 62%;
+    animation-delay: -.2s;
+    animation-duration: 1.4s;
+}
+
+.ventana span:nth-child(5) {
+    left: 78%;
+    animation-delay: -.6s;
+}
+
+.ventana span:nth-child(6) {
+    left: 92%;
+    animation-delay: -1s;
+    animation-duration: .9s;
+}
+
+@keyframes caer {
+    to {
+        transform: translateY(240px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}
+</code></pre></main></body></html>

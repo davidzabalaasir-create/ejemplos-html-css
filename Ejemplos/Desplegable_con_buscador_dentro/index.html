@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · con buscador dentro</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- El menú tiene un campo de búsqueda; :focus-within lo mantiene abierto mientras se escribe. -->
+        <p class="nota">Pasa el ratón por «Filtrar» y escribe en el campo.</p>
+        <div class="desplegable filtro">
+            <button type="button">Filtrar ▾</button>
+            <div class="submenu">
+                <input type="search" placeholder="Buscar etiqueta" aria-label="Buscar etiqueta">
+                <ul>
+                    <li><a href="#">diseño</a></li>
+                    <li><a href="#">html</a></li>
+                    <li><a href="#">css</a></li>
+                    <li><a href="#">tipografía</a></li>
+                </ul>
+            </div>
+        </div>
+    </body>
+</html>

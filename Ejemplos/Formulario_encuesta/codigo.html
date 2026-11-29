@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Formulario · encuesta</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Formulario · encuesta</h1><p>Encuesta con valoración del 1 al 5 en radios en fila, una pregunta de sí o no y un comentario.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Formulario · encuesta&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Encuesta con valoración del 1 al 5 en radios en fila, una pregunta de sí o no y un comentario. --&gt;
+        &lt;form class=&quot;formulario&quot; action=&quot;#&quot;&gt;
+            &lt;fieldset&gt;
+                &lt;legend&gt;¿Qué te ha parecido el curso?&lt;/legend&gt;
+                &lt;div class=&quot;escala&quot;&gt;
+                    &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;nota&quot; value=&quot;1&quot;&gt; 1&lt;/label&gt;
+                    &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;nota&quot; value=&quot;2&quot;&gt; 2&lt;/label&gt;
+                    &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;nota&quot; value=&quot;3&quot;&gt; 3&lt;/label&gt;
+                    &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;nota&quot; value=&quot;4&quot;&gt; 4&lt;/label&gt;
+                    &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;nota&quot; value=&quot;5&quot;&gt; 5&lt;/label&gt;
+                &lt;/div&gt;
+            &lt;/fieldset&gt;
+            &lt;fieldset&gt;
+                &lt;legend&gt;¿Lo recomendarías?&lt;/legend&gt;
+                &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;recomienda&quot; value=&quot;si&quot;&gt; Sí&lt;/label&gt;
+                &lt;label&gt;&lt;input type=&quot;radio&quot; name=&quot;recomienda&quot; value=&quot;no&quot;&gt; No&lt;/label&gt;
+            &lt;/fieldset&gt;
+            &lt;div class=&quot;campo&quot;&gt;
+                &lt;label for=&quot;ec&quot;&gt;Comentario&lt;/label&gt;
+                &lt;textarea class=&quot;control&quot; id=&quot;ec&quot; name=&quot;comentario&quot; rows=&quot;3&quot;&gt;&lt;/textarea&gt;
+            &lt;/div&gt;
+            &lt;button class=&quot;enviar&quot; type=&quot;submit&quot;&gt;Enviar&lt;/button&gt;
+        &lt;/form&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.formulario {
+    max-width: 440px;
+    padding: 24px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.12);
+}
+
+.campo {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, textarea, button {
+    font: inherit;
+}
+
+.control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    background: white;
+    color: #1e293b;
+}
+
+.ayuda {
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+    font-weight: normal;
+}
+
+.enviar {
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+}
+
+input[type=file] {
+    max-width: 100%;
+}
+
+fieldset {
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 12px 16px;
+    margin: 0 0 14px;
+}
+
+fieldset label {
+    font-weight: normal;
+    margin-right: 14px;
+}
+
+legend {
+    font-weight: bold;
+}
+
+.escala {
+    display: flex;
+    justify-content: space-between;
+}
+</code></pre></main></body></html>

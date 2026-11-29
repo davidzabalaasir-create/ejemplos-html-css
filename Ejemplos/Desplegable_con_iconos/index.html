@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · con iconos</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Cada opción lleva un símbolo en un span; display: flex y gap los separan del texto. -->
+        <p class="nota">Pasa el ratón por «Cursos» o llega con la tecla Tab.</p>
+        <nav class="barra">
+            <ul class="menu">
+                <li><a href="#">Inicio</a></li>
+                <li class="desplegable">
+                    <a href="#">Acciones ▾</a>
+                    <ul class="submenu">
+                        <li><a href="#"><span class="icono" aria-hidden="true">✎</span> Editar</a></li>
+                        <li><a href="#"><span class="icono" aria-hidden="true">⧉</span> Duplicar</a></li>
+                        <li><a href="#"><span class="icono" aria-hidden="true">⇩</span> Descargar</a></li>
+                        <li><a href="#"><span class="icono" aria-hidden="true">⌫</span> Borrar</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </body>
+</html>

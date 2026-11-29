@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Desplegable · details con marcador por defecto</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Desplegable · details con marcador por defecto</h1><p>Sin CSS extra, &lt;summary&gt; muestra un triángulo que gira al abrir. Es el desplegable más sencillo.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Desplegable · details con marcador por defecto&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Sin CSS extra, &lt;summary&gt; muestra un triángulo que gira al abrir. Es el desplegable más sencillo. --&gt;
+        &lt;div class=&quot;caja&quot;&gt;
+            &lt;details&gt;
+                &lt;summary&gt;¿Necesito instalar algo?&lt;/summary&gt;
+                &lt;p&gt;No, basta con un navegador y un editor de texto.&lt;/p&gt;
+            &lt;/details&gt;
+            &lt;details&gt;
+                &lt;summary&gt;¿Cuánto dura el curso?&lt;/summary&gt;
+                &lt;p&gt;Diez semanas, con dos clases por semana.&lt;/p&gt;
+            &lt;/details&gt;
+            &lt;details&gt;
+                &lt;summary&gt;¿Hay certificado?&lt;/summary&gt;
+                &lt;p&gt;Sí, al entregar el proyecto final.&lt;/p&gt;
+            &lt;/details&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 340px;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.caja {
+    max-width: 440px;
+    background: white;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    overflow: hidden;
+}
+
+details {
+    border-bottom: 1px solid #e2e8f0;
+}
+
+details:last-child {
+    border-bottom: 0;
+}
+
+summary {
+    padding: 14px 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+details p {
+    margin: 0;
+    padding: 0 16px 14px;
+    color: #475569;
+}
+</code></pre></main></body></html>

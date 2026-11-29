@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Formulario · campo con prefijo y sufijo</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Formulario · campo con prefijo y sufijo</h1><p>Prefijo y sufijo son span dentro de un flex con borde; el input no lleva borde y crece con flex: 1.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Formulario · campo con prefijo y sufijo&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Prefijo y sufijo son span dentro de un flex con borde; el input no lleva borde y crece con flex: 1. --&gt;
+        &lt;form class=&quot;formulario&quot; action=&quot;#&quot;&gt;
+            &lt;label for=&quot;pf&quot;&gt;Precio&lt;/label&gt;
+            &lt;div class=&quot;grupo&quot;&gt;
+                &lt;span&gt;€&lt;/span&gt;
+                &lt;input id=&quot;pf&quot; type=&quot;number&quot; min=&quot;0&quot; value=&quot;25&quot;&gt;
+                &lt;span&gt;,00&lt;/span&gt;
+            &lt;/div&gt;
+            &lt;label for=&quot;pf2&quot;&gt;Tu web&lt;/label&gt;
+            &lt;div class=&quot;grupo&quot;&gt;
+                &lt;span&gt;https://&lt;/span&gt;
+                &lt;input id=&quot;pf2&quot; placeholder=&quot;miweb.es&quot;&gt;
+            &lt;/div&gt;
+        &lt;/form&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.formulario {
+    max-width: 440px;
+    padding: 24px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.12);
+}
+
+.campo {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, textarea, button {
+    font: inherit;
+}
+
+.control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    background: white;
+    color: #1e293b;
+}
+
+.ayuda {
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+    font-weight: normal;
+}
+
+.enviar {
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+}
+
+input[type=file] {
+    max-width: 100%;
+}
+
+.grupo {
+    display: flex;
+    margin: 6px 0 14px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.grupo span {
+    padding: 10px 12px;
+    background: #f1f5f9;
+    color: #475569;
+}
+
+.grupo input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: 0;
+}
+
+.grupo:focus-within {
+    outline: 3px solid rgba(37,99,235,.3);
+    border-color: #2563eb;
+}
+
+.grupo input:focus {
+    outline: none;
+}
+</code></pre></main></body></html>

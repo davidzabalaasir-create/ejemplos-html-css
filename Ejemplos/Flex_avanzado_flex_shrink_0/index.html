@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Flex avanzado · flex-shrink 0</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- flex-shrink: 0 impide que el primer elemento se encoja aunque no haya sitio; los demás sí se encogen. -->
+        <p class="nota">Estrecha la ventana: la caja azul mantiene sus 220px.</p>
+        <div class="contenedor">
+            <div class="item">220px fijo</div>
+            <div class="item">Se encoge</div>
+            <div class="item">Se encoge</div>
+        </div>
+    </body>
+</html>

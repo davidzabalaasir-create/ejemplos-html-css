@@ -1,0 +1,65 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 340px;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.flotante {
+    position: relative;
+    display: inline-block;
+}
+
+.flotante summary {
+    list-style: none;
+    padding: 10px 16px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.flotante summary::-webkit-details-marker {
+    display: none;
+}
+
+.flotante ul {
+    position: absolute;
+    z-index: 5;
+    list-style: none;
+    margin: 4px 0 0;
+    padding: 6px 0;
+    min-width: 100%;
+    width: max-content;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 10px 24px rgba(15,23,42,.18);
+}
+
+.flotante a {
+    display: block;
+    padding: 8px 14px;
+    color: #1e293b;
+    text-decoration: none;
+}
+
+.flotante a:hover {
+    background: #eff6ff;
+}

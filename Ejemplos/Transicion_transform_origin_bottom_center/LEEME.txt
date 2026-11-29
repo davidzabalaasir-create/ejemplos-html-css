@@ -1,0 +1,6 @@
+Transición · transform-origin bottom center
+Tema: Transiciones
+
+transform-origin: bottom center. Gira sobre el centro del lado inferior, como un péndulo al revés. El punto rojo marca el origen.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

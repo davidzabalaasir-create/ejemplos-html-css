@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Responsive · ocultar columnas en el móvil</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Las columnas menos importantes se ocultan con :nth-child en pantallas pequeñas. -->
+        <p class="nota">Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.</p>
+        <table>
+            <thead>
+                <tr><th>Curso</th><th>Horas</th><th>Nivel</th><th>Precio</th></tr>
+            </thead>
+            <tbody>
+                <tr><td data-titulo="Curso">HTML</td><td data-titulo="Horas">20</td><td data-titulo="Nivel">Inicial</td><td data-titulo="Precio">60 €</td></tr>
+                <tr><td data-titulo="Curso">CSS</td><td data-titulo="Horas">30</td><td data-titulo="Nivel">Medio</td><td data-titulo="Precio">90 €</td></tr>
+                <tr><td data-titulo="Curso">Grid</td><td data-titulo="Horas">10</td><td data-titulo="Nivel">Avanzado</td><td data-titulo="Precio">40 €</td></tr>
+            </tbody>
+        </table>
+    </body>
+</html>

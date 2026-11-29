@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Desplegable · con una casilla oculta</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Desplegable · con una casilla oculta</h1><p>Un checkbox oculto y su label hacen de botón: #abrir:checked ~ .submenu muestra el menú con cada clic.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Desplegable · con una casilla oculta&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Un checkbox oculto y su label hacen de botón: #abrir:checked ~ .submenu muestra el menú con cada clic. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Haz clic en «Menú» para abrir y cerrar.&lt;/p&gt;
+        &lt;div class=&quot;contenedor&quot;&gt;
+            &lt;input type=&quot;checkbox&quot; id=&quot;abrir&quot; class=&quot;oculto&quot;&gt;
+            &lt;label for=&quot;abrir&quot; class=&quot;boton&quot;&gt;Menú ▾&lt;/label&gt;
+            &lt;ul class=&quot;submenu&quot;&gt;
+                &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Perfil&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Ajustes&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Salir&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 340px;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.submenu {
+    list-style: none;
+    margin: 0;
+    padding: 6px 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 190px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 10px 24px rgba(15,23,42,.18);
+    z-index: 10;
+}
+
+.submenu a {
+    color: #1e293b;
+    padding: 10px 16px;
+}
+
+.submenu a:hover, .submenu a:focus {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.contenedor {
+    position: relative;
+    display: inline-block;
+}
+
+.oculto {
+    position: absolute;
+    opacity: 0;
+}
+
+.boton {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #1e293b;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.oculto:focus-visible + .boton {
+    outline: 3px solid #f59e0b;
+}
+
+.submenu {
+    display: none;
+    margin-top: 6px;
+}
+
+.submenu a {
+    display: block;
+    text-decoration: none;
+}
+
+#abrir:checked ~ .submenu {
+    display: block;
+}
+</code></pre></main></body></html>

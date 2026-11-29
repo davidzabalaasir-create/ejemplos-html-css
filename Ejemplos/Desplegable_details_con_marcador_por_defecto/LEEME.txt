@@ -1,0 +1,6 @@
+Desplegable · details con marcador por defecto
+Tema: Menús desplegables
+
+Sin CSS extra, <summary> muestra un triángulo que gira al abrir. Es el desplegable más sencillo.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

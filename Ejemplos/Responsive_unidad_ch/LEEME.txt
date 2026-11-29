@@ -1,0 +1,6 @@
+Responsive · unidad ch
+Tema: Responsive
+
+max-width: 60ch limita la línea a unos 60 caracteres, una longitud cómoda para leer.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

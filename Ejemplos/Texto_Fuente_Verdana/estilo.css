@@ -1,0 +1,16 @@
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Se aplica solo a la clase texto. Modifica el valor y comprueba el resultado. */
+.texto {
+    max-width: 500px;
+    font-family: Verdana,sans-serif;
+}

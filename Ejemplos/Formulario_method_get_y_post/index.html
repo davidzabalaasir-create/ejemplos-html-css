@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · method get y post</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- method="get" añade los datos a la dirección (útil en buscadores); method="post" los envía aparte (útil en registros). -->
+        <form class="formulario" action="#" method="get">
+            <p><strong>method="get"</strong>: al enviar verás ?q=… en la barra de direcciones.</p>
+            <input class="control" name="q" placeholder="Buscar" aria-label="Buscar">
+            <p><button class="enviar" type="submit">Buscar</button></p>
+        </form>
+        <form class="formulario" action="#" method="post">
+            <p><strong>method="post"</strong>: los datos no aparecen en la dirección.</p>
+            <input class="control" name="usuario" placeholder="Usuario" aria-label="Usuario">
+            <p><button class="enviar" type="submit">Entrar</button></p>
+        </form>
+    </body>
+</html>

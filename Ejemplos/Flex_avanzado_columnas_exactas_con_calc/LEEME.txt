@@ -1,0 +1,6 @@
+Flex avanzado · columnas exactas con calc
+Tema: Flexbox avanzado y CSS Grid
+
+flex: 0 0 calc((100% - 2 * 10px) / 3) da tres columnas exactas teniendo en cuenta los dos huecos de gap.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

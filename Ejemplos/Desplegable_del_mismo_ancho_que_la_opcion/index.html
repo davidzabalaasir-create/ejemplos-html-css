@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · del mismo ancho que la opción</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- left: 0 y right: 0 con min-width: 0 hacen que el submenú mida justo lo que su opción. -->
+        <p class="nota">Pasa el ratón por «Cursos» o llega con la tecla Tab.</p>
+        <nav class="barra">
+            <ul class="menu">
+                <li><a href="#">Inicio</a></li>
+                <li class="desplegable">
+                    <a href="#">Cursos disponibles ▾</a>
+                    <ul class="submenu">
+                        <li><a href="#">Uno</a></li>
+                        <li><a href="#">Dos</a></li>
+                        <li><a href="#">Tres</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </body>
+</html>

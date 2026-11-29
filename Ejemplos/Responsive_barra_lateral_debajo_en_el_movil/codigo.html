@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · barra lateral debajo en el móvil</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · barra lateral debajo en el móvil</h1><p>Con flex-direction: column la barra lateral pasa debajo del contenido; desde 700px vuelve al lado.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · barra lateral debajo en el móvil&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Con flex-direction: column la barra lateral pasa debajo del contenido; desde 700px vuelve al lado. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.&lt;/p&gt;
+        &lt;div class=&quot;pagina&quot;&gt;
+            &lt;main&gt;Contenido principal&lt;/main&gt;
+            &lt;aside&gt;Barra lateral&lt;/aside&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.pagina {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+main, aside {
+    padding: 24px;
+    border-radius: 12px;
+}
+
+main {
+    background: #dbeafe;
+    flex: 1;
+}
+
+aside {
+    background: #fde68a;
+}
+
+@media (min-width:700px) {
+    .pagina {
+        flex-direction: row;
+    }
+
+    aside {
+        width: 240px;
+    }
+}
+</code></pre></main></body></html>

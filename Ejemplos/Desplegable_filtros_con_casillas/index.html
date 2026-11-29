@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · filtros con casillas</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- El desplegable contiene casillas; :focus-within lo deja abierto mientras se marcan. -->
+        <p class="nota">Pasa el ratón por «Nivel» y marca opciones.</p>
+        <div class="desplegable filtro">
+            <button type="button">Nivel ▾</button>
+            <fieldset class="submenu">
+                <legend class="oculto">Nivel</legend>
+                <label><input type="checkbox" checked> Inicial</label>
+                <label><input type="checkbox"> Intermedio</label>
+                <label><input type="checkbox"> Avanzado</label>
+            </fieldset>
+        </div>
+    </body>
+</html>

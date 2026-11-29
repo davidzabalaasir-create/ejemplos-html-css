@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · árbol de carpetas</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- details dentro de details crean un árbol que se despliega por niveles, como un explorador de archivos. -->
+        <div class="arbol">
+            <details open>
+                <summary>📁 proyecto</summary>
+                <details>
+                    <summary>📁 css</summary>
+                    <p>📄 estilo.css</p>
+                </details>
+                <details>
+                    <summary>📁 imagenes</summary>
+                    <p>🖼 logo.svg</p>
+                    <p>🖼 portada.svg</p>
+                </details>
+                <p>📄 index.html</p>
+            </details>
+        </div>
+    </body>
+</html>

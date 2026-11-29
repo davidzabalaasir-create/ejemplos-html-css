@@ -1,0 +1,49 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.degradado {
+    position: relative;
+    isolation: isolate;
+    width: 300px;
+    padding: 40px;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 14px;
+    background: linear-gradient(135deg,#2563eb,#06b6d4);
+}
+
+.degradado::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background: linear-gradient(135deg,#db2777,#f59e0b);
+    opacity: 0;
+    transition: opacity .5s ease;
+}
+
+.degradado:hover::before {
+    opacity: 1;
+}

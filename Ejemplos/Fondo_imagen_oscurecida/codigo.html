@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Fondo imagen oscurecida</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Fondo imagen oscurecida</h1><p>El degradado oscuro mejora la lectura del texto claro.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Fondo imagen oscurecida&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- El degradado oscuro mejora la lectura del texto claro. --&gt;
+        &lt;!-- El degradado oscuro mejora la lectura del texto claro. --&gt;
+        &lt;section&gt;
+            &lt;h1&gt;Texto sobre imagen&lt;/h1&gt;
+        &lt;/section&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+section {
+    padding: 80px;
+    color: white;
+    background-image: linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url(&quot;imagen.svg&quot;);
+    background-size: cover;
+    background-position: center;
+}
+</code></pre></main></body></html>

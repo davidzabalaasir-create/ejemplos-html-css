@@ -1,0 +1,25 @@
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* El efecto se activa con :hover. Algunos cambios de tamaño o espacio desplazan los elementos vecinos. */
+.objetivo {
+    display: block;
+    width: 300px;
+    padding: 20px;
+    margin: 30px;
+    border: 3px solid navy;
+    background: white;
+    color: navy;
+}
+
+.objetivo:hover {
+    letter-spacing: 4px;
+}

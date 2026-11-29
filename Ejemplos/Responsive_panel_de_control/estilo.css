@@ -1,0 +1,72 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.panel {
+    display: grid;
+    gap: 12px;
+}
+
+.panel > div {
+    padding: 16px;
+    background: white;
+    border-radius: 12px;
+}
+
+.dato {
+    display: grid;
+}
+
+.dato small {
+    color: #64748b;
+}
+
+.dato strong {
+    font-size: 28px;
+}
+
+.panel .grafico {
+    min-height: 140px;
+    display: grid;
+    place-items: center;
+    background: repeating-linear-gradient(90deg,#dbeafe 0 30px,white 30px 40px);
+}
+
+@media (min-width:600px) {
+    .panel {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .grafico {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (min-width:900px) {
+    .panel {
+        grid-template-columns: repeat(4,1fr);
+    }
+
+    .grafico {
+        grid-column: span 2;
+    }
+}

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · diseño de tres columnas</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · diseño de tres columnas</h1><p>Cabecera, menú, contenido, lateral y pie con grid-template-areas: una columna en el móvil y tres en escritorio.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · diseño de tres columnas&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Cabecera, menú, contenido, lateral y pie con grid-template-areas: una columna en el móvil y tres en escritorio. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.&lt;/p&gt;
+        &lt;div class=&quot;layout&quot;&gt;
+            &lt;header&gt;Cabecera&lt;/header&gt;
+            &lt;nav&gt;Menú&lt;/nav&gt;
+            &lt;main&gt;Contenido&lt;/main&gt;
+            &lt;aside&gt;Lateral&lt;/aside&gt;
+            &lt;footer&gt;Pie&lt;/footer&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.layout {
+    display: grid;
+    gap: 10px;
+    grid-template-areas: &quot;h&quot; &quot;n&quot; &quot;m&quot; &quot;a&quot; &quot;f&quot;;
+}
+
+.layout &gt; * {
+    padding: 18px;
+    border-radius: 10px;
+    background: white;
+    border: 1px solid #cbd5e1;
+}
+
+header {
+    grid-area: h;
+}
+
+nav {
+    grid-area: n;
+}
+
+main {
+    grid-area: m;
+    min-height: 140px;
+}
+
+aside {
+    grid-area: a;
+}
+
+footer {
+    grid-area: f;
+}
+
+@media (min-width:900px) {
+    .layout {
+        grid-template-columns: 180px 1fr 200px;
+        grid-template-areas: &quot;h h h&quot; &quot;n m a&quot; &quot;f f f&quot;;
+    }
+}
+</code></pre></main></body></html>

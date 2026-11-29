@@ -1,0 +1,87 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.noche {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    height: 180px;
+    background: #0f172a;
+    border-radius: 14px;
+}
+
+.noche span {
+    position: absolute;
+    color: #fde68a;
+    animation: titilar 2s ease-in-out infinite;
+}
+
+.noche span:nth-child(1) {
+    left: 40px;
+    top: 30px;
+}
+
+.noche span:nth-child(2) {
+    left: 140px;
+    top: 90px;
+    font-size: 24px;
+    animation-delay: .5s;
+}
+
+.noche span:nth-child(3) {
+    left: 230px;
+    top: 40px;
+    animation-duration: 3s;
+}
+
+.noche span:nth-child(4) {
+    left: 320px;
+    top: 110px;
+    font-size: 20px;
+    animation-delay: 1.2s;
+}
+
+.noche span:nth-child(5) {
+    left: 90px;
+    top: 130px;
+    animation-duration: 2.6s;
+    animation-delay: .8s;
+}
+
+@keyframes titilar {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: .2;
+        transform: scale(.6);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}

@@ -1,0 +1,6 @@
+Responsive · menos movimiento
+Tema: Responsive
+
+@media (prefers-reduced-motion: reduce) detecta si la persona ha pedido menos animaciones en su sistema.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

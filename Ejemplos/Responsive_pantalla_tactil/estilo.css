@@ -1,0 +1,43 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.botones {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 6px 12px;
+    font: inherit;
+    border: 0;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+}
+
+@media (pointer: coarse) {
+    button {
+        padding: 14px 24px;
+        font-size: 18px;
+    }
+}

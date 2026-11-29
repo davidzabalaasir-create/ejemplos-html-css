@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Animación · olas del mar</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Animación · olas del mar</h1><p>Dos cuadrados enormes con border-radius giran despacio y su borde superior dibuja olas.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Animación · olas del mar&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Dos cuadrados enormes con border-radius giran despacio y su borde superior dibuja olas. --&gt;
+        &lt;div class=&quot;mar&quot;&gt;
+            &lt;div class=&quot;ola uno&quot;&gt;&lt;/div&gt;
+            &lt;div class=&quot;ola dos&quot;&gt;&lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.mar {
+    position: relative;
+    width: 100%;
+    max-width: 360px;
+    height: 200px;
+    overflow: hidden;
+    background: #e0f2fe;
+    border-radius: 14px;
+}
+
+.ola {
+    position: absolute;
+    left: -50%;
+    top: 110px;
+    width: 200%;
+    height: 400px;
+    border-radius: 43%;
+    animation: olas 8s linear infinite;
+}
+
+.uno {
+    background: rgba(37,99,235,.5);
+}
+
+.dos {
+    top: 120px;
+    background: rgba(14,116,144,.6);
+    animation-duration: 12s;
+}
+
+@keyframes olas {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}
+</code></pre></main></body></html>

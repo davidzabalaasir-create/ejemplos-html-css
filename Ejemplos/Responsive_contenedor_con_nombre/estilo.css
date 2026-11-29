@@ -1,0 +1,61 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.redimensionable {
+    resize: horizontal;
+    overflow: auto;
+    width: 520px;
+    min-width: 200px;
+    max-width: 100%;
+    padding: 10px;
+    border: 2px dashed #94a3b8;
+    border-radius: 12px;
+}
+
+.lateral {
+    container: lateral / inline-size;
+}
+
+.estado {
+    padding: 18px;
+    border-radius: 12px;
+    background: #fee2e2;
+    color: #991b1b;
+    font-weight: bold;
+    text-align: center;
+}
+
+.estado::after {
+    content: "lateral: estrecho";
+}
+
+@container lateral (min-width: 350px) {
+    .estado {
+        background: #dbeafe;
+        color: #1e40af;
+    }
+
+    .estado::after {
+        content: "lateral: 350px o más";
+    }
+}

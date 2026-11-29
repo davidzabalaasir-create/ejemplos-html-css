@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Position relative</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Position relative</h1><p>Se desplaza conservando su hueco original.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Position relative&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Se desplaza conservando su hueco original. --&gt;
+        &lt;!-- Se desplaza conservando su hueco original. --&gt;
+        &lt;h1&gt;Prueba de posición&lt;/h1&gt;
+        &lt;div class=&quot;padre&quot;&gt;
+            &lt;p&gt;Antes de la caja&lt;/p&gt;
+            &lt;div class=&quot;caja&quot;&gt;Caja posicionada&lt;/div&gt;
+            &lt;p&gt;Después de la caja&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+.padre {
+    background: #eee;
+    padding: 20px;
+}
+
+.caja {
+    background: gold;
+    padding: 20px;
+    width: 220px;
+}
+
+.caja {
+    position: relative;
+    left: 40px;
+    top: 20px;
+}
+</code></pre></main></body></html>

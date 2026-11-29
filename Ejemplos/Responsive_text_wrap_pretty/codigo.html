@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · text-wrap pretty</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · text-wrap pretty</h1><p>text-wrap: pretty evita que la última línea de un párrafo quede con una sola palabra.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · text-wrap pretty&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- text-wrap: pretty evita que la última línea de un párrafo quede con una sola palabra. --&gt;
+        &lt;p class=&quot;normal&quot;&gt;Este párrafo de ejemplo tiene una longitud pensada para que la última línea pueda quedar con una palabra.&lt;/p&gt;
+        &lt;p class=&quot;bonito&quot;&gt;Este párrafo de ejemplo tiene una longitud pensada para que la última línea pueda quedar con una palabra.&lt;/p&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+p {
+    max-width: 330px;
+    padding: 10px;
+    background: white;
+    border-radius: 8px;
+}
+
+.normal {
+    border-left: 4px solid #94a3b8;
+}
+
+.bonito {
+    text-wrap: pretty;
+    border-left: 4px solid #16a34a;
+}
+</code></pre></main></body></html>

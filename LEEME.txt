@@ -1,0 +1,48 @@
+1000 EJEMPLOS HTML Y CSS
+
+EMPIEZA AQUÍ
+1. Extrae TODO el ZIP (o clona el repositorio) en una carpeta. No abras solo un archivo dentro de WinRAR.
+2. Abre ABRIR_BUSCADOR.html con Chrome, Edge o Firefox. No necesitas Internet.
+3. Los ejemplos siguen una ruta de aprendizaje, de lo básico a lo avanzado. Busca por palabra o elige un tema. Puedes filtrar solo los nuevos o solo los que usan :hover.
+4. Elige un ejemplo, mira el resultado y pulsa HTML o CSS.
+5. Copia el documento completo, solo el body o el CSS. Si el navegador impide copiar, selecciona el texto y usa Ctrl+C.
+
+1000 carpetas: los 400 ejemplos anteriores y 600 nuevos sobre formularios, menús desplegables, transiciones, animaciones, responsive, Flexbox avanzado y CSS Grid.
+Todos tienen index.html, estilo.css, codigo.html y LEEME.txt. Las imágenes son archivos locales (imagen.svg), sin cadenas base64 ni recursos de Internet.
+El buscador utiliza JavaScript únicamente para buscar y copiar. Los 1000 ejemplos son solo HTML y CSS: ninguno lleva <script>.
+272 ejemplos usan :hover.
+
+PARA ADAPTAR
+Cambia textos, colores, tamaños y rutas. Si copias a una página que ya existe, revisa los estilos de body y *: afectan a toda la página. Copia también imagen.svg cuando aparezca en el ejemplo. Los formularios son demostraciones sin envío ni guardado.
+Las animaciones incluyen @media (prefers-reduced-motion: reduce) para quien prefiere menos movimiento.
+Los menús desplegables funcionan sin JavaScript: con :hover, :focus-within, <details> o una casilla oculta.
+
+TEMAS (en el orden de la ruta de aprendizaje)
+1. HTML básico: 10
+2. Selectores: 10
+3. Texto y tipografía: 28
+4. Cajas y medidas: 40
+5. Display: 5
+6. Desbordamiento: 3
+7. Imágenes y fondos: 28
+8. Posición y capas: 36
+9. Menús y enlaces: 25
+10. Tablas y horarios: 62
+11. Formularios: 110
+12. Formularios extra: 6
+13. Flexbox: 57
+14. Flexbox avanzado y CSS Grid: 120
+15. Responsive: 100
+16. Hover · efectos: 25
+17. Hover · casos prácticos: 25
+18. Menús desplegables: 70
+19. Transiciones: 110
+20. Animaciones: 90
+21. Páginas completas: 40
+
+Enlace directo a un ejemplo: ABRIR_BUSCADOR.html#NombreDeLaCarpeta (por ejemplo #Grid_calendario_mensual).
+Teclado en el buscador: flechas arriba y abajo para recorrer la lista, / para buscar, Esc para borrar la búsqueda.
+
+PARA MANTENER LA COLECCIÓN
+node scripts/generar-ejemplos.mjs   regenera los 600 ejemplos nuevos, catalogo.js, INDICE.txt y este archivo.
+node scripts/validar-ejemplos.mjs   comprueba carpetas, archivos, enlaces, imágenes y catálogo.

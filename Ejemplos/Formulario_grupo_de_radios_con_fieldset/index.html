@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · grupo de radios con fieldset</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Un fieldset con legend es la forma correcta de dar un título a un grupo de botones de radio. -->
+        <form class="formulario" action="#">
+            <fieldset>
+                <legend>¿Cómo nos conociste?</legend>
+                <label><input type="radio" name="origen" value="amigos"> Por amigos</label>
+                <label><input type="radio" name="origen" value="redes"> Redes sociales</label>
+                <label><input type="radio" name="origen" value="otro"> Otro</label>
+            </fieldset>
+            <button class="enviar" type="submit">Enviar</button>
+        </form>
+    </body>
+</html>

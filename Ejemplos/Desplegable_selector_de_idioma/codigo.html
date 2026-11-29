@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Desplegable · selector de idioma</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Desplegable · selector de idioma</h1><p>Un details compacto con el idioma actual; lang y hreflang indican el idioma de cada enlace.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Desplegable · selector de idioma&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Un details compacto con el idioma actual; lang y hreflang indican el idioma de cada enlace. --&gt;
+        &lt;details class=&quot;flotante&quot;&gt;
+            &lt;summary class=&quot;idioma&quot;&gt;🌐 ES ▾&lt;/summary&gt;
+            &lt;ul class=&quot;lista&quot;&gt;
+                &lt;li&gt;&lt;a href=&quot;#&quot; lang=&quot;es&quot; hreflang=&quot;es&quot;&gt;Español&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href=&quot;#&quot; lang=&quot;ca&quot; hreflang=&quot;ca&quot;&gt;Català&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href=&quot;#&quot; lang=&quot;eu&quot; hreflang=&quot;eu&quot;&gt;Euskara&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href=&quot;#&quot; lang=&quot;gl&quot; hreflang=&quot;gl&quot;&gt;Galego&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/details&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 340px;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.flotante {
+    position: relative;
+    display: inline-block;
+}
+
+.flotante &gt; summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.flotante &gt; summary::-webkit-details-marker {
+    display: none;
+}
+
+.lista {
+    position: absolute;
+    z-index: 5;
+    list-style: none;
+    margin: 6px 0 0;
+    padding: 6px 0;
+    min-width: 200px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 12px 30px rgba(15,23,42,.18);
+}
+
+.lista a {
+    display: block;
+    padding: 10px 16px;
+    color: #1e293b;
+    text-decoration: none;
+}
+
+.lista a:hover {
+    background: #f1f5f9;
+}
+
+.idioma {
+    padding: 8px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 20px;
+    background: white;
+    font-weight: bold;
+}
+
+.lista {
+    min-width: 160px;
+}
+</code></pre></main></body></html>

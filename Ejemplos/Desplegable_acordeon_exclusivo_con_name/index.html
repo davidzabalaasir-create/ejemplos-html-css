@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · acordeón exclusivo con name</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Varios details con el mismo atributo name funcionan como un acordeón: al abrir uno se cierran los demás. -->
+        <div class="caja">
+            <details name="preguntas">
+                <summary>¿Necesito instalar algo?</summary>
+                <p>No, basta con un navegador y un editor de texto.</p>
+            </details>
+            <details name="preguntas">
+                <summary>¿Cuánto dura el curso?</summary>
+                <p>Diez semanas, con dos clases por semana.</p>
+            </details>
+            <details name="preguntas">
+                <summary>¿Hay certificado?</summary>
+                <p>Sí, al entregar el proyecto final.</p>
+            </details>
+        </div>
+    </body>
+</html>

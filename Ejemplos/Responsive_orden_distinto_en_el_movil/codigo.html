@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · orden distinto en el móvil</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · orden distinto en el móvil</h1><p>order cambia la posición visual: en el móvil el bloque de compra sube arriba del todo.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · orden distinto en el móvil&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- order cambia la posición visual: en el móvil el bloque de compra sube arriba del todo. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.&lt;/p&gt;
+        &lt;div class=&quot;ficha&quot;&gt;
+            &lt;section class=&quot;fotos&quot;&gt;Fotos del producto&lt;/section&gt;
+            &lt;section class=&quot;texto&quot;&gt;Descripción&lt;/section&gt;
+            &lt;section class=&quot;compra&quot;&gt;Precio y botón de compra&lt;/section&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.ficha {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ficha section {
+    padding: 20px;
+    border-radius: 10px;
+    background: white;
+    border: 1px solid #cbd5e1;
+}
+
+.ficha .compra {
+    background: #dcfce7;
+    order: -1;
+}
+
+@media (min-width:700px) {
+    .ficha {
+        flex-direction: row;
+    }
+
+    .ficha section {
+        flex: 1;
+    }
+
+    .ficha .compra {
+        order: 0;
+    }
+}
+</code></pre></main></body></html>

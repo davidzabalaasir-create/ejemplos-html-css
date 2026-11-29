@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Transición · foco del teclado con transición</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Transición · foco del teclado con transición</h1><p>:focus-visible muestra un contorno grueso solo al navegar con el teclado. Pulsa Tab para verlo.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Transición · foco del teclado con transición&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- :focus-visible muestra un contorno grueso solo al navegar con el teclado. Pulsa Tab para verlo. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Pulsa la tecla Tab para ir de un enlace a otro.&lt;/p&gt;
+        &lt;nav class=&quot;menu&quot;&gt;
+            &lt;a href=&quot;#&quot;&gt;Inicio&lt;/a&gt;
+            &lt;a href=&quot;#&quot;&gt;Cursos&lt;/a&gt;
+            &lt;a href=&quot;#&quot;&gt;Contacto&lt;/a&gt;
+        &lt;/nav&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.menu {
+    display: flex;
+    gap: 16px;
+}
+
+.menu a {
+    padding: 10px 16px;
+    border-radius: 8px;
+    color: #1e293b;
+    background: white;
+    text-decoration: none;
+    font-weight: bold;
+    outline: 3px solid transparent;
+    outline-offset: 6px;
+    transition: outline-color .2s,outline-offset .2s;
+}
+
+.menu a:focus-visible {
+    outline-color: #2563eb;
+    outline-offset: 2px;
+}
+</code></pre></main></body></html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Flex centrado total</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Flex centrado total</h1><p>Centra en los dos ejes.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Flex centrado total&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Centra en los dos ejes. --&gt;
+        &lt;!-- Centra en los dos ejes. --&gt;
+        &lt;div class=&quot;fila&quot;&gt;
+            &lt;div&gt;Uno&lt;/div&gt;
+            &lt;div class=&quot;especial&quot;&gt;Dos&lt;/div&gt;
+            &lt;div&gt;Tres&lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+.fila {
+    display: flex;
+    background: #ddd;
+    padding: 15px;
+    gap: 15px;
+}
+
+.fila &gt; div {
+    background: lightblue;
+    padding: 20px;
+}
+
+.fila {
+    height: 300px;
+    justify-content: center;
+    align-items: center;
+}
+</code></pre></main></body></html>

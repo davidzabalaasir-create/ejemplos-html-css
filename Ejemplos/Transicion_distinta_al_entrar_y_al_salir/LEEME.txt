@@ -1,0 +1,6 @@
+Transición · distinta al entrar y al salir
+Tema: Transiciones
+
+La transición escrita en :hover se usa al entrar; la del estado normal, al salir. Aquí entra rápido y sale despacio.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

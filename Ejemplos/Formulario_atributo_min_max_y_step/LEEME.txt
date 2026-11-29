@@ -1,0 +1,6 @@
+Formulario · atributo min max y step
+Tema: Formularios
+
+min, max y step limitan un número: aquí de 0 a 50, de 5 en 5.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

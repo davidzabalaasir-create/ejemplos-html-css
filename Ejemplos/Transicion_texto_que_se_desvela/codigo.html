@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Transición · texto que se desvela</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Transición · texto que se desvela</h1><p>clip-path: inset() recorta el texto de color y lo descubre de izquierda a derecha.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Transición · texto que se desvela&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- clip-path: inset() recorta el texto de color y lo descubre de izquierda a derecha. --&gt;
+        &lt;h1 class=&quot;titulo&quot;&gt;
+            &lt;span class=&quot;base&quot;&gt;Aprende CSS&lt;/span&gt;
+            &lt;span class=&quot;color&quot; aria-hidden=&quot;true&quot;&gt;Aprende CSS&lt;/span&gt;
+        &lt;/h1&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.titulo {
+    position: relative;
+    display: inline-block;
+    font-size: 48px;
+    margin: 0;
+}
+
+.base {
+    color: #cbd5e1;
+}
+
+.color {
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #2563eb;
+    clip-path: inset(0 100% 0 0);
+    transition: clip-path .6s ease;
+}
+
+.titulo:hover .color {
+    clip-path: inset(0 0 0 0);
+}
+</code></pre></main></body></html>

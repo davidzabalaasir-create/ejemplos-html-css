@@ -1,0 +1,98 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.rejilla {
+    display: grid;
+    gap: 10px;
+    padding: 10px;
+    background: #e2e8f0;
+    border-radius: 12px;
+}
+
+.item {
+    overflow-wrap: anywhere;
+    padding: 16px;
+    background: #2563eb;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.item:nth-child(2) {
+    background: #7c3aed;
+}
+
+.item:nth-child(3) {
+    background: #db2777;
+}
+
+.item:nth-child(4) {
+    background: #ea580c;
+}
+
+.item:nth-child(5) {
+    background: #16a34a;
+}
+
+.item:nth-child(6) {
+    background: #0891b2;
+}
+
+.formulario {
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: "nombre apellidos" "mensaje mensaje" ". enviar";
+    background: white;
+}
+
+.formulario input, .formulario textarea {
+    min-width: 0;
+    padding: 10px;
+    font: inherit;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+}
+
+.nombre {
+    grid-area: nombre;
+}
+
+.apellidos {
+    grid-area: apellidos;
+}
+
+.mensaje {
+    grid-area: mensaje;
+    min-height: 90px;
+}
+
+.enviar {
+    grid-area: enviar;
+    justify-self: end;
+    padding: 10px 24px;
+    font: inherit;
+    border: 0;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+}

@@ -1,0 +1,79 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.redimensionable {
+    resize: horizontal;
+    overflow: auto;
+    width: 520px;
+    min-width: 200px;
+    max-width: 100%;
+    padding: 10px;
+    border: 2px dashed #94a3b8;
+    border-radius: 12px;
+}
+
+.envoltorio {
+    container-type: inline-size;
+}
+
+.producto {
+    display: grid;
+    gap: 8px;
+    padding: 14px;
+    background: white;
+    border-radius: 12px;
+}
+
+.producto h3, .precio {
+    margin: 0;
+}
+
+.precio {
+    font-weight: bold;
+    color: #16a34a;
+}
+
+.boton {
+    padding: 8px;
+    text-align: center;
+    background: #2563eb;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+@container (min-width: 380px) {
+    .producto {
+        grid-template-columns: 1fr auto auto;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .precio {
+        font-size: 22px;
+    }
+
+    .boton {
+        padding: 10px 18px;
+    }
+}

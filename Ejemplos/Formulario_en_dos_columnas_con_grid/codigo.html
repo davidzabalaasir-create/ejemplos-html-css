@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Formulario · en dos columnas con grid</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Formulario · en dos columnas con grid</h1><p>grid-template-columns: 1fr 1fr coloca los campos en dos columnas; .ancho ocupa las dos con grid-column: 1 / -1.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Formulario · en dos columnas con grid&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- grid-template-columns: 1fr 1fr coloca los campos en dos columnas; .ancho ocupa las dos con grid-column: 1 / -1. --&gt;
+        &lt;form class=&quot;formulario rejilla&quot; action=&quot;#&quot;&gt;
+            &lt;div class=&quot;campo&quot;&gt;
+                &lt;label for=&quot;g1&quot;&gt;Nombre&lt;/label&gt;
+                &lt;input class=&quot;control&quot; id=&quot;g1&quot; name=&quot;nombre&quot;&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;campo&quot;&gt;
+                &lt;label for=&quot;g2&quot;&gt;Apellidos&lt;/label&gt;
+                &lt;input class=&quot;control&quot; id=&quot;g2&quot; name=&quot;apellidos&quot;&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;campo&quot;&gt;
+                &lt;label for=&quot;g3&quot;&gt;Correo&lt;/label&gt;
+                &lt;input class=&quot;control&quot; id=&quot;g3&quot; name=&quot;correo&quot; type=&quot;email&quot;&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;campo&quot;&gt;
+                &lt;label for=&quot;g4&quot;&gt;Teléfono&lt;/label&gt;
+                &lt;input class=&quot;control&quot; id=&quot;g4&quot; name=&quot;telefono&quot; type=&quot;tel&quot;&gt;
+            &lt;/div&gt;
+            &lt;div class=&quot;campo ancho&quot;&gt;
+                &lt;label for=&quot;g5&quot;&gt;Mensaje&lt;/label&gt;
+                &lt;textarea class=&quot;control&quot; id=&quot;g5&quot; name=&quot;mensaje&quot; rows=&quot;3&quot;&gt;&lt;/textarea&gt;
+            &lt;/div&gt;
+            &lt;button class=&quot;enviar ancho&quot; type=&quot;submit&quot;&gt;Enviar&lt;/button&gt;
+        &lt;/form&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.formulario {
+    max-width: 440px;
+    padding: 24px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.12);
+}
+
+.campo {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, textarea, button {
+    font: inherit;
+}
+
+.control {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #94a3b8;
+    border-radius: 8px;
+    background: white;
+    color: #1e293b;
+}
+
+.ayuda {
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+    font-weight: normal;
+}
+
+.enviar {
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+}
+
+input[type=file] {
+    max-width: 100%;
+}
+
+.rejilla {
+    max-width: 600px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 16px;
+}
+
+.ancho {
+    grid-column: 1 / -1;
+}
+</code></pre></main></body></html>

@@ -1,0 +1,6 @@
+Transición de height
+Tema: Transiciones
+
+transition: height .5s ease. La altura crece de 80px a 160px.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

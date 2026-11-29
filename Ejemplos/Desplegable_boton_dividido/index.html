@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · botón dividido</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Un botón principal y, pegado a él, un details con la flecha que muestra acciones secundarias. -->
+        <div class="dividido">
+            <a class="principal" href="#">Guardar</a>
+            <details class="flotante">
+                <summary aria-label="Más opciones de guardado">▾</summary>
+                <ul class="lista derecha">
+                    <li><a href="#">Guardar como…</a></li>
+                    <li><a href="#">Guardar copia</a></li>
+                    <li><a href="#">Exportar</a></li>
+                </ul>
+            </details>
+        </div>
+    </body>
+</html>

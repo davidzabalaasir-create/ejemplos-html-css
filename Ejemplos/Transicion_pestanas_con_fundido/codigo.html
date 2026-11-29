@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Transición · pestañas con fundido</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Transición · pestañas con fundido</h1><p>Botones de radio ocultos eligen la pestaña; el panel elegido pasa de opacity 0 a 1.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Transición · pestañas con fundido&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Botones de radio ocultos eligen la pestaña; el panel elegido pasa de opacity 0 a 1. --&gt;
+        &lt;div class=&quot;pestanas&quot;&gt;
+            &lt;input type=&quot;radio&quot; name=&quot;tab&quot; id=&quot;t1&quot; checked&gt;
+            &lt;label for=&quot;t1&quot;&gt;HTML&lt;/label&gt;
+            &lt;input type=&quot;radio&quot; name=&quot;tab&quot; id=&quot;t2&quot;&gt;
+            &lt;label for=&quot;t2&quot;&gt;CSS&lt;/label&gt;
+            &lt;div class=&quot;paneles&quot;&gt;
+                &lt;p class=&quot;p1&quot;&gt;HTML define la estructura de la página.&lt;/p&gt;
+                &lt;p class=&quot;p2&quot;&gt;CSS define su aspecto.&lt;/p&gt;
+            &lt;/div&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.pestanas {
+    max-width: 420px;
+}
+
+.pestanas input {
+    position: absolute;
+    opacity: 0;
+}
+
+.pestanas label {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #e2e8f0;
+    border-radius: 8px 8px 0 0;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.pestanas input:checked + label {
+    background: #2563eb;
+    color: white;
+}
+
+.pestanas input:focus-visible + label {
+    outline: 3px solid #f59e0b;
+}
+
+.paneles {
+    position: relative;
+    height: 90px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 0 8px 8px 8px;
+}
+
+.paneles p {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    padding: 20px;
+    opacity: 0;
+    transition: opacity .4s ease;
+}
+
+#t1:checked ~ .paneles .p1, #t2:checked ~ .paneles .p2 {
+    opacity: 1;
+}
+</code></pre></main></body></html>

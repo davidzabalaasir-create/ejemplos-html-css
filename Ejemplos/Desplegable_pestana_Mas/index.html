@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · pestaña Más</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Las pestañas que no caben se agrupan en «Más ▾», un desplegable al final de la fila. -->
+        <p class="nota">Pasa el ratón por «Más».</p>
+        <nav class="pestanas">
+            <ul class="menu">
+                <li><a href="#" aria-current="page">Resumen</a></li>
+                <li><a href="#">Tareas</a></li>
+                <li><a href="#">Notas</a></li>
+                <li class="desplegable">
+                    <a href="#">Más ▾</a>
+                    <ul class="submenu derecha">
+                        <li><a href="#">Archivos</a></li>
+                        <li><a href="#">Calendario</a></li>
+                        <li><a href="#">Ajustes</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </body>
+</html>

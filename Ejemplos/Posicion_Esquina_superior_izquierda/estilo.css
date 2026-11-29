@@ -1,0 +1,30 @@
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* absolute usa un ancestro posicionado; relative conserva su hueco. top y left no desplazan un elemento static. */
+.padre {
+    position: relative;
+    height: 300px;
+    background: lightblue;
+    margin: 30px;
+}
+
+.caja {
+    background: coral;
+    padding: 20px;
+    width: 140px;
+}
+
+.caja {
+    position: absolute;
+    top: 0;
+    left: 0;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Tabla Horario sesiones dobles</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Tabla Horario sesiones dobles</h1><p>Observa la estructura de filas y columnas. colspan une columnas y rowspan une filas: no dupliques las celdas ocupadas.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Tabla Horario sesiones dobles&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Observa la estructura de filas y columnas. colspan une columnas y rowspan une filas: no dupliques las celdas ocupadas. --&gt;
+        &lt;table&gt;
+            &lt;tr&gt;
+                &lt;th&gt;Hora&lt;/th&gt;
+                &lt;th&gt;Lunes&lt;/th&gt;
+                &lt;th&gt;Martes&lt;/th&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;th&gt;8:00&lt;/th&gt;
+                &lt;td rowspan=&quot;2&quot;&gt;Marcas&lt;/td&gt;
+                &lt;td&gt;Redes&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;th&gt;9:00&lt;/th&gt;
+                &lt;td&gt;Sistemas&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;th&gt;10:00&lt;/th&gt;
+                &lt;td colspan=&quot;2&quot;&gt;Recreo&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Observa la estructura de filas y columnas. colspan une columnas y rowspan une filas: no dupliques las celdas ocupadas. */
+table {
+    border-collapse: collapse;
+    width: 80%;
+    margin: 20px auto;
+}
+
+th,td {
+    border: 1px solid #333;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: lightblue;
+}
+
+caption {
+    font-size: 24px;
+    padding: 15px;
+}
+</code></pre></main></body></html>

@@ -1,0 +1,6 @@
+Desplegable · efecto giro 3D
+Tema: Menús desplegables
+
+rotateX(-90deg) con perspective hace que el menú caiga como una tapa que se abre.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

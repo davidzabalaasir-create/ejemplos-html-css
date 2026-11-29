@@ -1,0 +1,6 @@
+Grid · fr distintos
+Tema: Flexbox avanzado y CSS Grid
+
+grid-template-columns: 2fr 1fr 1fr. La primera columna mide el doble que cada una de las otras.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

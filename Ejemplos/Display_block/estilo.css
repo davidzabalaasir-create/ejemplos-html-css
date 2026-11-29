@@ -1,0 +1,18 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+.bloque {
+    display: block;
+    background: lightblue;
+    padding: 15px;
+    margin: 5px;
+}

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · atributo accept</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- accept limita los archivos que se ofrecen al elegir: aquí solo imágenes. -->
+        <form class="formulario" action="#">
+            <div class="campo">
+                <label for="acc">Foto de perfil</label>
+                <input id="acc" name="foto" type="file" accept="image/*">
+                <p class="ayuda">Solo imágenes (png, jpg, svg…).</p>
+            </div>
+            <button class="enviar" type="submit">Enviar</button>
+        </form>
+    </body>
+</html>

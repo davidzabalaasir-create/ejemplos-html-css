@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · selector de color con radios</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Cada radio es un círculo de color; el elegido muestra un anillo con box-shadow. -->
+        <form class="formulario" action="#">
+            <fieldset class="colores">
+                <legend>Color de la funda</legend>
+                <input type="radio" name="color" aria-label="Azul" checked>
+                <input type="radio" name="color" aria-label="Verde">
+                <input type="radio" name="color" aria-label="Rosa">
+                <input type="radio" name="color" aria-label="Negro">
+            </fieldset>
+        </form>
+    </body>
+</html>

@@ -1,0 +1,74 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.perfil {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+    padding: 20px;
+    background: white;
+    border-radius: 14px;
+}
+
+.perfil h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.perfil p {
+    margin: 0;
+    color: #64748b;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #c7d2fe;
+    color: #3730a3;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.seguir {
+    padding: 10px 20px;
+    background: #2563eb;
+    color: white;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+@media (min-width:640px) {
+    .perfil {
+        flex-direction: row;
+        text-align: left;
+    }
+
+    .seguir {
+        margin-left: auto;
+    }
+}

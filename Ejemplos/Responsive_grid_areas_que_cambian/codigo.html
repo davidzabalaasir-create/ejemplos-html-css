@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · grid areas que cambian</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · grid areas que cambian</h1><p>grid-template-areas redistribuye cabecera, menú, contenido y pie según el ancho de pantalla.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · grid areas que cambian&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- grid-template-areas redistribuye cabecera, menú, contenido y pie según el ancho de pantalla. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.&lt;/p&gt;
+        &lt;div class=&quot;pagina&quot;&gt;
+            &lt;header&gt;Cabecera&lt;/header&gt;
+            &lt;nav&gt;Menú&lt;/nav&gt;
+            &lt;main&gt;Contenido&lt;/main&gt;
+            &lt;footer&gt;Pie&lt;/footer&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.pagina {
+    display: grid;
+    gap: 10px;
+    grid-template-areas: &quot;cabecera&quot; &quot;menu&quot; &quot;contenido&quot; &quot;pie&quot;;
+}
+
+.pagina &gt; * {
+    padding: 20px;
+    border-radius: 10px;
+    background: white;
+    border: 1px solid #cbd5e1;
+}
+
+.pagina header {
+    grid-area: cabecera;
+    background: #dbeafe;
+}
+
+.pagina nav {
+    grid-area: menu;
+    background: #fde68a;
+}
+
+.pagina main {
+    grid-area: contenido;
+    min-height: 120px;
+}
+
+.pagina footer {
+    grid-area: pie;
+    background: #e2e8f0;
+}
+
+@media (min-width:700px) {
+    .pagina {
+        grid-template-columns: 200px 1fr;
+        grid-template-areas: &quot;cabecera cabecera&quot; &quot;menu contenido&quot; &quot;pie pie&quot;;
+    }
+}
+</code></pre></main></body></html>

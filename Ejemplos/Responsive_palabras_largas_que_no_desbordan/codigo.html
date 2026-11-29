@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · palabras largas que no desbordan</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · palabras largas que no desbordan</h1><p>overflow-wrap: anywhere parte direcciones o palabras muy largas para que no se salgan en el móvil.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · palabras largas que no desbordan&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- overflow-wrap: anywhere parte direcciones o palabras muy largas para que no se salgan en el móvil. --&gt;
+        &lt;div class=&quot;caja mal&quot;&gt;https://www.ejemplo.com/una-direccion-muy-larga-sin-espacios-que-no-cabe&lt;/div&gt;
+        &lt;div class=&quot;caja bien&quot;&gt;https://www.ejemplo.com/una-direccion-muy-larga-sin-espacios-que-no-cabe&lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.caja {
+    width: 220px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background: white;
+    border: 2px solid #94a3b8;
+    border-radius: 8px;
+}
+
+.mal {
+    border-color: #dc2626;
+}
+
+.bien {
+    overflow-wrap: anywhere;
+    border-color: #16a34a;
+}
+</code></pre></main></body></html>

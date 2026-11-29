@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Desplegable · menú del pie hacia arriba</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Desplegable · menú del pie hacia arriba</h1><p>En un pie de página, el desplegable se abre hacia arriba con bottom: 100% para no salirse de la ventana.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Desplegable · menú del pie hacia arriba&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- En un pie de página, el desplegable se abre hacia arriba con bottom: 100% para no salirse de la ventana. --&gt;
+        &lt;div class=&quot;hueco&quot;&gt;&lt;/div&gt;
+        &lt;footer class=&quot;pie&quot;&gt;
+            &lt;span&gt;© Escuela de práctica&lt;/span&gt;
+            &lt;div class=&quot;desplegable&quot;&gt;
+                &lt;a href=&quot;#&quot;&gt;Legal ▴&lt;/a&gt;
+                &lt;ul class=&quot;submenu&quot;&gt;
+                    &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Aviso legal&lt;/a&gt;&lt;/li&gt;
+                    &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Privacidad&lt;/a&gt;&lt;/li&gt;
+                    &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Accesibilidad&lt;/a&gt;&lt;/li&gt;
+                &lt;/ul&gt;
+            &lt;/div&gt;
+        &lt;/footer&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 340px;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.submenu {
+    list-style: none;
+    margin: 0;
+    padding: 6px 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 190px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 10px 24px rgba(15,23,42,.18);
+    z-index: 10;
+}
+
+.submenu a {
+    color: #1e293b;
+    padding: 10px 16px;
+}
+
+.submenu a:hover, .submenu a:focus {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.submenu {
+    display: none;
+}
+
+.desplegable:hover &gt; .submenu, .desplegable:focus-within &gt; .submenu {
+    display: block;
+}
+
+.hueco {
+    height: 160px;
+}
+
+.pie {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 18px;
+    background: #0f172a;
+    color: #cbd5e1;
+    border-radius: 10px;
+}
+
+.pie .desplegable {
+    position: relative;
+}
+
+.pie .desplegable &gt; a {
+    color: white;
+    text-decoration: none;
+}
+
+.pie .submenu {
+    top: auto;
+    bottom: calc(100% + 8px);
+    left: auto;
+    right: 0;
+}
+
+.pie .submenu a {
+    display: block;
+    text-decoration: none;
+}
+</code></pre></main></body></html>

@@ -1,0 +1,64 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.menu {
+    position: relative;
+    display: flex;
+    width: 100%;
+    max-width: 480px;
+    background: white;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+}
+
+.menu a {
+    flex: 1;
+    padding: 14px 0;
+    text-align: center;
+    color: #1e293b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.indicador {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 25%;
+    height: 4px;
+    background: #2563eb;
+    border-radius: 2px;
+    transition: transform .3s ease;
+}
+
+.menu:has(a:nth-child(2):hover) .indicador {
+    transform: translateX(100%);
+}
+
+.menu:has(a:nth-child(3):hover) .indicador {
+    transform: translateX(200%);
+}
+
+.menu:has(a:nth-child(4):hover) .indicador {
+    transform: translateX(300%);
+}

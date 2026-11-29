@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Desplegable · árbol de carpetas</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Desplegable · árbol de carpetas</h1><p>details dentro de details crean un árbol que se despliega por niveles, como un explorador de archivos.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Desplegable · árbol de carpetas&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- details dentro de details crean un árbol que se despliega por niveles, como un explorador de archivos. --&gt;
+        &lt;div class=&quot;arbol&quot;&gt;
+            &lt;details open&gt;
+                &lt;summary&gt;📁 proyecto&lt;/summary&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;📁 css&lt;/summary&gt;
+                    &lt;p&gt;📄 estilo.css&lt;/p&gt;
+                &lt;/details&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;📁 imagenes&lt;/summary&gt;
+                    &lt;p&gt;🖼 logo.svg&lt;/p&gt;
+                    &lt;p&gt;🖼 portada.svg&lt;/p&gt;
+                &lt;/details&gt;
+                &lt;p&gt;📄 index.html&lt;/p&gt;
+            &lt;/details&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 340px;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.arbol {
+    max-width: 320px;
+    padding: 14px;
+    background: white;
+    border-radius: 10px;
+    font-family: monospace;
+    font-size: 15px;
+}
+
+.arbol details details, .arbol details p {
+    margin-left: 20px;
+}
+
+.arbol summary {
+    cursor: pointer;
+    padding: 3px 0;
+}
+
+.arbol p {
+    margin: 3px 0 3px 20px;
+}
+</code></pre></main></body></html>

@@ -1,0 +1,76 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.rejilla {
+    display: grid;
+    gap: 10px;
+    padding: 10px;
+    background: #e2e8f0;
+    border-radius: 12px;
+}
+
+.item {
+    overflow-wrap: anywhere;
+    padding: 16px;
+    background: #2563eb;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.item:nth-child(2) {
+    background: #7c3aed;
+}
+
+.item:nth-child(3) {
+    background: #db2777;
+}
+
+.item:nth-child(4) {
+    background: #ea580c;
+}
+
+.item:nth-child(5) {
+    background: #16a34a;
+}
+
+.item:nth-child(6) {
+    background: #0891b2;
+}
+
+.tablero {
+    display: grid;
+    grid-template-columns: repeat(8,1fr);
+    width: min(100%,320px);
+    aspect-ratio: 1;
+    border: 6px solid #78350f;
+}
+
+.tablero span {
+    background: #fde68a;
+}
+
+.tablero span:nth-child(16n+2), .tablero span:nth-child(16n+4), .tablero span:nth-child(16n+6), .tablero span:nth-child(16n+8), .tablero span:nth-child(16n+9), .tablero span:nth-child(16n+11), .tablero span:nth-child(16n+13), .tablero span:nth-child(16n+15) {
+    background: #92400e;
+}

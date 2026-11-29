@@ -1,0 +1,6 @@
+Flex Cabecera logo menu
+Tema: Flexbox
+
+Composición de página con Flexbox. Modifica anchos, separación y alineación de los elementos hijos.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

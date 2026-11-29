@@ -1,0 +1,6 @@
+Responsive · marco de vídeo 16:9
+Tema: Responsive
+
+Un contenedor con aspect-ratio: 16 / 9 reserva el hueco del vídeo y se adapta a cualquier ancho.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

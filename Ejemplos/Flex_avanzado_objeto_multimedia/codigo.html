@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Flex avanzado · objeto multimedia</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Flex avanzado · objeto multimedia</h1><p>Imagen a la izquierda que no se encoge y texto a la derecha que ocupa el resto: el patrón «media object».</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Flex avanzado · objeto multimedia&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Imagen a la izquierda que no se encoge y texto a la derecha que ocupa el resto: el patrón «media object». --&gt;
+        &lt;article class=&quot;media&quot;&gt;
+            &lt;img src=&quot;imagen.svg&quot; alt=&quot;Paisaje&quot;&gt;
+            &lt;div&gt;
+                &lt;h3&gt;Ruta por la costa&lt;/h3&gt;
+                &lt;p&gt;Una caminata de dos horas con vistas al mar y varias calas.&lt;/p&gt;
+            &lt;/div&gt;
+        &lt;/article&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.contenedor {
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+    background: #e2e8f0;
+    border-radius: 12px;
+}
+
+.item {
+    overflow-wrap: anywhere;
+    padding: 16px;
+    background: #2563eb;
+    color: white;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.item:nth-child(2) {
+    background: #7c3aed;
+}
+
+.item:nth-child(3) {
+    background: #db2777;
+}
+
+.item:nth-child(4) {
+    background: #ea580c;
+}
+
+.item:nth-child(5) {
+    background: #16a34a;
+}
+
+.item:nth-child(6) {
+    background: #0891b2;
+}
+
+.media {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    max-width: 480px;
+    padding: 12px;
+    background: white;
+    border-radius: 12px;
+}
+
+.media img {
+    flex: 0 0 120px;
+    width: 120px;
+    border-radius: 8px;
+}
+
+.media h3 {
+    margin: 0 0 4px;
+}
+
+.media p {
+    margin: 0;
+    color: #64748b;
+}
+</code></pre></main></body></html>

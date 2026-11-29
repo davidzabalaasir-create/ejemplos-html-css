@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Transición · capa de texto sobre la imagen</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Transición · capa de texto sobre la imagen</h1><p>Una capa absoluta con opacity: 0 aparece encima de la imagen al pasar el ratón.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Transición · capa de texto sobre la imagen&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Una capa absoluta con opacity: 0 aparece encima de la imagen al pasar el ratón. --&gt;
+        &lt;figure class=&quot;foto&quot;&gt;
+            &lt;img src=&quot;imagen.svg&quot; alt=&quot;Paisaje de montañas&quot;&gt;
+            &lt;figcaption&gt;Montañas al amanecer&lt;/figcaption&gt;
+        &lt;/figure&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.foto {
+    position: relative;
+    width: 320px;
+    margin: 0;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.foto img {
+    display: block;
+    width: 100%;
+}
+
+.foto figcaption {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: rgba(15,23,42,.6);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    opacity: 0;
+    transition: opacity .4s ease;
+}
+
+.foto:hover figcaption {
+    opacity: 1;
+}
+</code></pre></main></body></html>

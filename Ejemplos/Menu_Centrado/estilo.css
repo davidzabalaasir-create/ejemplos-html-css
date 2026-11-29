@@ -1,0 +1,26 @@
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Los enlaces apuntan a secciones de esta página. Sustituye href por otra página cuando lo necesites. */
+nav {
+    padding: 15px;
+    background: #e6eef7;
+}
+
+nav a {
+    padding: 12px;
+    display: inline-block;
+    color: navy;
+}
+
+nav {
+    text-align: center;
+}

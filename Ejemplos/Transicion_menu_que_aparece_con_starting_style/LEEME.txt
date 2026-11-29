@@ -1,0 +1,6 @@
+Transición · menú que aparece con @starting-style
+Tema: Transiciones
+
+@starting-style define desde dónde empieza la transición cuando un elemento pasa de display: none a visible. Junto con transition-behavior: allow-discrete se puede animar display.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

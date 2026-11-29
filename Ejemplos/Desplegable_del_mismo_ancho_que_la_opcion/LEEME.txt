@@ -1,0 +1,6 @@
+Desplegable · del mismo ancho que la opción
+Tema: Menús desplegables
+
+left: 0 y right: 0 con min-width: 0 hacen que el submenú mida justo lo que su opción.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Desplegable · compartir</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Desplegable · compartir</h1><p>Un botón «Compartir» con un pequeño menú de opciones en fila, que flota encima del contenido.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Desplegable · compartir&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Un botón «Compartir» con un pequeño menú de opciones en fila, que flota encima del contenido. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Pasa el ratón por «Compartir».&lt;/p&gt;
+        &lt;div class=&quot;desplegable compartir&quot;&gt;
+            &lt;button type=&quot;button&quot;&gt;↗ Compartir&lt;/button&gt;
+            &lt;ul class=&quot;submenu fila&quot;&gt;
+                &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Correo&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Enlace&lt;/a&gt;&lt;/li&gt;
+                &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Imprimir&lt;/a&gt;&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 340px;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.submenu {
+    list-style: none;
+    margin: 0;
+    padding: 6px 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 190px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 10px 24px rgba(15,23,42,.18);
+    z-index: 10;
+}
+
+.submenu a {
+    color: #1e293b;
+    padding: 10px 16px;
+}
+
+.submenu a:hover, .submenu a:focus {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.submenu {
+    display: none;
+}
+
+.desplegable:hover &gt; .submenu, .desplegable:focus-within &gt; .submenu {
+    display: block;
+}
+
+.compartir {
+    position: relative;
+    display: inline-block;
+    margin-top: 70px;
+}
+
+.compartir button {
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 8px;
+    background: #0f172a;
+    color: white;
+    font: inherit;
+}
+
+.fila {
+    top: auto;
+    bottom: calc(100% + 6px);
+    min-width: 0;
+    padding: 6px;
+}
+
+.desplegable:hover &gt; .fila, .desplegable:focus-within &gt; .fila {
+    display: flex;
+}
+
+.fila a {
+    display: block;
+    padding: 8px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+</code></pre></main></body></html>

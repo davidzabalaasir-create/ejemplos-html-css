@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · selector de ordenación con radios</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Un details con radios: la opción marcada se resalta con :has(:checked). -->
+        <details class="flotante">
+            <summary class="boton">Ordenar ▾</summary>
+            <fieldset class="lista">
+                <legend>Ordenar por</legend>
+                <label><input type="radio" name="orden" checked> Relevancia</label>
+                <label><input type="radio" name="orden"> Precio</label>
+                <label><input type="radio" name="orden"> Novedad</label>
+            </fieldset>
+        </details>
+    </body>
+</html>

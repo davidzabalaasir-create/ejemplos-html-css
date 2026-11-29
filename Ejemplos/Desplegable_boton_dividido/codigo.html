@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Desplegable · botón dividido</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Desplegable · botón dividido</h1><p>Un botón principal y, pegado a él, un details con la flecha que muestra acciones secundarias.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Desplegable · botón dividido&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Un botón principal y, pegado a él, un details con la flecha que muestra acciones secundarias. --&gt;
+        &lt;div class=&quot;dividido&quot;&gt;
+            &lt;a class=&quot;principal&quot; href=&quot;#&quot;&gt;Guardar&lt;/a&gt;
+            &lt;details class=&quot;flotante&quot;&gt;
+                &lt;summary aria-label=&quot;Más opciones de guardado&quot;&gt;▾&lt;/summary&gt;
+                &lt;ul class=&quot;lista derecha&quot;&gt;
+                    &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Guardar como…&lt;/a&gt;&lt;/li&gt;
+                    &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Guardar copia&lt;/a&gt;&lt;/li&gt;
+                    &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Exportar&lt;/a&gt;&lt;/li&gt;
+                &lt;/ul&gt;
+            &lt;/details&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 340px;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.flotante {
+    position: relative;
+    display: inline-block;
+}
+
+.flotante &gt; summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.flotante &gt; summary::-webkit-details-marker {
+    display: none;
+}
+
+.lista {
+    position: absolute;
+    z-index: 5;
+    list-style: none;
+    margin: 6px 0 0;
+    padding: 6px 0;
+    min-width: 200px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 12px 30px rgba(15,23,42,.18);
+}
+
+.lista a {
+    display: block;
+    padding: 10px 16px;
+    color: #1e293b;
+    text-decoration: none;
+}
+
+.lista a:hover {
+    background: #f1f5f9;
+}
+
+.dividido {
+    display: inline-flex;
+}
+
+.principal, .dividido summary {
+    padding: 10px 16px;
+    background: #16a34a;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.principal {
+    border-radius: 8px 0 0 8px;
+}
+
+.dividido summary {
+    border-radius: 0 8px 8px 0;
+    border-left: 1px solid #15803d;
+}
+
+.derecha {
+    right: 0;
+}
+</code></pre></main></body></html>

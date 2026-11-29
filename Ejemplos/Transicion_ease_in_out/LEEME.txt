@@ -1,0 +1,6 @@
+Transición · ease-in-out
+Tema: Transiciones
+
+transition-timing-function: ease-in-out. Arranca y frena con suavidad; muy natural para movimientos de ida y vuelta.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

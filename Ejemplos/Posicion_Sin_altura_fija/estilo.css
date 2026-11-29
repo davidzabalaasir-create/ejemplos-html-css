@@ -1,0 +1,16 @@
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Comprueba el desplazamiento y los límites del contenedor. Ajusta top, left, right, bottom y z-index según el ejercicio. */
+.panel {
+    background: lightblue;
+    padding: 20px;
+}

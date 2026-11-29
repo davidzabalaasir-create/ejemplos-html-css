@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · en dos columnas con grid</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- grid-template-columns: 1fr 1fr coloca los campos en dos columnas; .ancho ocupa las dos con grid-column: 1 / -1. -->
+        <form class="formulario rejilla" action="#">
+            <div class="campo">
+                <label for="g1">Nombre</label>
+                <input class="control" id="g1" name="nombre">
+            </div>
+            <div class="campo">
+                <label for="g2">Apellidos</label>
+                <input class="control" id="g2" name="apellidos">
+            </div>
+            <div class="campo">
+                <label for="g3">Correo</label>
+                <input class="control" id="g3" name="correo" type="email">
+            </div>
+            <div class="campo">
+                <label for="g4">Teléfono</label>
+                <input class="control" id="g4" name="telefono" type="tel">
+            </div>
+            <div class="campo ancho">
+                <label for="g5">Mensaje</label>
+                <textarea class="control" id="g5" name="mensaje" rows="3"></textarea>
+            </div>
+            <button class="enviar ancho" type="submit">Enviar</button>
+        </form>
+    </body>
+</html>

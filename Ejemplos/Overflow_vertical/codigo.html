@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Overflow vertical</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Overflow vertical</h1><p>La altura fija hace necesario el scroll.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Overflow vertical&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- La altura fija hace necesario el scroll. --&gt;
+        &lt;!-- La altura fija hace necesario el scroll. --&gt;
+        &lt;div class=&quot;ventana&quot;&gt;
+            &lt;p&gt;Registro del servidor 0&lt;/p&gt;
+            &lt;p&gt;Registro del servidor 1&lt;/p&gt;
+            &lt;p&gt;Registro del servidor 2&lt;/p&gt;
+            &lt;p&gt;Registro del servidor 3&lt;/p&gt;
+            &lt;p&gt;Registro del servidor 4&lt;/p&gt;
+            &lt;p&gt;Registro del servidor 5&lt;/p&gt;
+            &lt;p&gt;Registro del servidor 6&lt;/p&gt;
+            &lt;p&gt;Registro del servidor 7&lt;/p&gt;
+            &lt;p&gt;Registro del servidor 8&lt;/p&gt;
+            &lt;p&gt;Registro del servidor 9&lt;/p&gt;
+            &lt;p&gt;Registro del servidor 10&lt;/p&gt;
+            &lt;p&gt;Registro del servidor 11&lt;/p&gt;
+            &lt;p&gt;Registro del servidor 12&lt;/p&gt;
+            &lt;p&gt;Registro del servidor 13&lt;/p&gt;
+            &lt;p&gt;Registro del servidor 14&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+.ventana {
+    height: 180px;
+    overflow-y: auto;
+    background: #222;
+    color: lime;
+    padding: 15px;
+}
+</code></pre></main></body></html>

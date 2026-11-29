@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Posicion Sticky dentro seccion</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Posicion Sticky dentro seccion</h1><p>Comprueba el desplazamiento y los límites del contenedor. Ajusta top, left, right, bottom y z-index según el ejercicio.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Posicion Sticky dentro seccion&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Comprueba el desplazamiento y los límites del contenedor. Ajusta top, left, right, bottom y z-index según el ejercicio. --&gt;
+        &lt;section&gt;
+            &lt;h2&gt;Título pegajoso&lt;/h2&gt;
+            &lt;p&gt;Contenido.&lt;/p&gt;
+        &lt;/section&gt;
+        &lt;footer&gt;Final&lt;/footer&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Comprueba el desplazamiento y los límites del contenedor. Ajusta top, left, right, bottom y z-index según el ejercicio. */
+section {
+    height: 900px;
+    background: #eee;
+}
+
+h2 {
+    position: sticky;
+    top: 0;
+    background: gold;
+}
+
+footer {
+    height: 400px;
+}
+</code></pre></main></body></html>

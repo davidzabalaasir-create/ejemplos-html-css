@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Galeria superpuesta</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Galeria superpuesta</h1><p>Pasa el ratón para traer una foto delante.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Galeria superpuesta&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Pasa el ratón para traer una foto delante. --&gt;
+        &lt;!-- Pasa el ratón para traer una foto delante. --&gt;
+        &lt;div class=&quot;galeria&quot;&gt;
+            &lt;img class=&quot;uno&quot; src=&quot;imagen.svg&quot; alt=&quot;Foto uno&quot;&gt;
+            &lt;img class=&quot;dos&quot; src=&quot;imagen.svg&quot; alt=&quot;Foto dos&quot;&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+.galeria {
+    position: relative;
+    height: 350px;
+}
+
+img {
+    position: absolute;
+    width: 220px;
+    border: 8px solid white;
+    top: 60px;
+}
+
+.uno {
+    left: 40px;
+    transform: rotate(-15deg);
+}
+
+.dos {
+    left: 160px;
+    transform: rotate(15deg);
+}
+
+img:hover {
+    z-index: 5;
+}
+</code></pre></main></body></html>

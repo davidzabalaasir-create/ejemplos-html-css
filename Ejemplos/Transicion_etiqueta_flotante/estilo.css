@@ -1,0 +1,58 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.campo {
+    position: relative;
+    width: 300px;
+    margin-top: 10px;
+}
+
+.campo input {
+    width: 100%;
+    padding: 20px 12px 8px;
+    font-size: 16px;
+    border: 2px solid #cbd5e1;
+    border-radius: 8px;
+    background: white;
+}
+
+.campo label {
+    position: absolute;
+    left: 12px;
+    top: 14px;
+    color: #64748b;
+    pointer-events: none;
+    transition: transform .2s ease,font-size .2s ease,color .2s ease;
+    transform-origin: left;
+}
+
+.campo input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.campo input:focus + label, .campo input:not(:placeholder-shown) + label {
+    transform: translateY(-10px);
+    font-size: 12px;
+    color: #2563eb;
+}

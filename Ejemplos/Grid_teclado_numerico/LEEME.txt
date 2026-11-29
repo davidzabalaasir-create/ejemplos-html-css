@@ -1,0 +1,6 @@
+Grid · teclado numérico
+Tema: Flexbox avanzado y CSS Grid
+
+Una rejilla de tres columnas; el 0 ocupa dos columnas con grid-column: span 2.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

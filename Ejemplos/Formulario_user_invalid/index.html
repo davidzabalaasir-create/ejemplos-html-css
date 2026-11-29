@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · :user-invalid</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- :user-invalid solo marca el error después de que la persona haya tocado el campo, no nada más cargar. -->
+        <form class="formulario" action="#">
+            <div class="campo">
+                <label for="ui">Teléfono</label>
+                <input class="control" id="ui" name="telefono" type="tel" pattern="[0-9]{9}" required>
+                <p class="ayuda">Escribe algo y sal del campo: si no son 9 cifras, se marca.</p>
+            </div>
+            <button class="enviar" type="submit">Enviar</button>
+        </form>
+    </body>
+</html>

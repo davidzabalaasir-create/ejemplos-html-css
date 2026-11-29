@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · reserva de mesa</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Reserva con fecha, hora, número de personas y peticiones especiales, organizada con grid. -->
+        <form class="formulario reserva" action="#">
+            <h1>Reservar mesa</h1>
+            <div class="campo">
+                <label for="rf">Fecha</label>
+                <input class="control" id="rf" name="fecha" type="date" required>
+            </div>
+            <div class="campo">
+                <label for="rh">Hora</label>
+                <input class="control" id="rh" name="hora" type="time" min="13:00" max="23:00" required>
+            </div>
+            <div class="campo">
+                <label for="rpz">Personas</label>
+                <input class="control" id="rpz" name="personas" type="number" min="1" max="12" value="2">
+            </div>
+            <div class="campo">
+                <label for="rz">Zona</label>
+                <select class="control" id="rz" name="zona"><option>Interior</option><option>Terraza</option></select>
+            </div>
+            <div class="campo ancho">
+                <label for="rpe">Peticiones especiales</label>
+                <textarea class="control" id="rpe" name="peticiones" rows="2"></textarea>
+            </div>
+            <button class="enviar ancho" type="submit">Reservar</button>
+        </form>
+    </body>
+</html>

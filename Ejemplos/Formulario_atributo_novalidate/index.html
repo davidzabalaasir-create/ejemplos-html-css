@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · atributo novalidate</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- novalidate en el form desactiva la validación del navegador; los campos required no bloquean el envío. -->
+        <form class="formulario" action="#" novalidate>
+            <div class="campo">
+                <label for="nv">Correo (obligatorio)</label>
+                <input class="control" id="nv" name="correo" type="email" required>
+                <p class="ayuda">Con novalidate se envía aunque esté vacío.</p>
+            </div>
+            <button class="enviar" type="submit">Enviar</button>
+        </form>
+    </body>
+</html>

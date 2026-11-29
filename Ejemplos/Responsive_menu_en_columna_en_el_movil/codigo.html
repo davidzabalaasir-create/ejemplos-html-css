@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · menú en columna en el móvil</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · menú en columna en el móvil</h1><p>Los enlaces se apilan en pantallas pequeñas y se ponen en fila desde 600px.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · menú en columna en el móvil&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Los enlaces se apilan en pantallas pequeñas y se ponen en fila desde 600px. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Abre el ejemplo y cambia el ancho de la ventana para ver el cambio.&lt;/p&gt;
+        &lt;nav class=&quot;menu&quot;&gt;
+            &lt;a href=&quot;#&quot;&gt;Inicio&lt;/a&gt;
+            &lt;a href=&quot;#&quot;&gt;Cursos&lt;/a&gt;
+            &lt;a href=&quot;#&quot;&gt;Blog&lt;/a&gt;
+            &lt;a href=&quot;#&quot;&gt;Contacto&lt;/a&gt;
+        &lt;/nav&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    background: #1e293b;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.menu a {
+    padding: 12px 16px;
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid #334155;
+}
+
+@media (min-width:600px) {
+    .menu {
+        flex-direction: row;
+    }
+
+    .menu a {
+        border-bottom: 0;
+    }
+}
+</code></pre></main></body></html>

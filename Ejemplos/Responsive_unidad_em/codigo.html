@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Responsive · unidad em</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Responsive · unidad em</h1><p>em depende del tamaño de letra del propio elemento: el padding en em crece junto con el texto del botón.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Responsive · unidad em&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- em depende del tamaño de letra del propio elemento: el padding en em crece junto con el texto del botón. --&gt;
+        &lt;button class=&quot;boton pequeno&quot; type=&quot;button&quot;&gt;Pequeño&lt;/button&gt;
+        &lt;button class=&quot;boton&quot; type=&quot;button&quot;&gt;Normal&lt;/button&gt;
+        &lt;button class=&quot;boton grande&quot; type=&quot;button&quot;&gt;Grande&lt;/button&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.boton {
+    font-size: 16px;
+    padding: .6em 1.2em;
+    border: 0;
+    border-radius: .4em;
+    background: #2563eb;
+    color: white;
+}
+
+.pequeno {
+    font-size: 12px;
+}
+
+.grande {
+    font-size: 24px;
+}
+</code></pre></main></body></html>

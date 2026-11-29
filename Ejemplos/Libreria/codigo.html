@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Libreria</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Libreria</h1><p>Librería con categorías y tabla de precios.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Libreria&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Librería con categorías y tabla de precios. --&gt;
+        &lt;!-- Librería con categorías y tabla de precios. --&gt;
+        &lt;header id=&quot;inicio&quot;&gt;
+            &lt;h1&gt;Libreria&lt;/h1&gt;
+        &lt;/header&gt;
+        &lt;nav&gt;
+            &lt;a href=&quot;#inicio&quot;&gt;Inicio&lt;/a&gt;
+            &lt;a href=&quot;#contenido&quot;&gt;Contenido&lt;/a&gt;
+            &lt;a href=&quot;#pie&quot;&gt;Contacto&lt;/a&gt;
+        &lt;/nav&gt;
+        &lt;main id=&quot;contenido&quot;&gt;
+            &lt;h2&gt;Novedades&lt;/h2&gt;
+            &lt;ul&gt;
+                &lt;li&gt;Aventuras&lt;/li&gt;
+                &lt;li&gt;Historia&lt;/li&gt;
+                &lt;li&gt;Ciencia&lt;/li&gt;
+            &lt;/ul&gt;
+            &lt;table&gt;
+                &lt;thead&gt;
+                    &lt;tr&gt;
+                        &lt;th&gt;Libro&lt;/th&gt;
+                        &lt;th&gt;Precio&lt;/th&gt;
+                    &lt;/tr&gt;
+                &lt;/thead&gt;
+                &lt;tbody&gt;
+                    &lt;tr&gt;
+                        &lt;td&gt;Libro de aventuras&lt;/td&gt;
+                        &lt;td&gt;15 €&lt;/td&gt;
+                    &lt;/tr&gt;
+                    &lt;tr&gt;
+                        &lt;td&gt;Libro de ciencia&lt;/td&gt;
+                        &lt;td&gt;22 €&lt;/td&gt;
+                    &lt;/tr&gt;
+                &lt;/tbody&gt;
+            &lt;/table&gt;
+        &lt;/main&gt;
+        &lt;footer id=&quot;pie&quot;&gt;Página de práctica · Contacto&lt;/footer&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+header,footer {
+    background: #17365d;
+    color: white;
+    padding: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    padding: 15px;
+    background: #dbeaf5;
+}
+
+nav a {
+    color: #17365d;
+}
+
+main {
+    padding: 25px;
+}
+
+article {
+    padding: 20px;
+    background: #f1f5f8;
+    margin-bottom: 20px;
+}
+
+img {
+    max-width: 100%;
+}
+
+table {
+    border-collapse: collapse;
+    margin: 20px auto;
+}
+
+th,td {
+    border: 1px solid #333;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #dbeaf5;
+}
+</code></pre></main></body></html>

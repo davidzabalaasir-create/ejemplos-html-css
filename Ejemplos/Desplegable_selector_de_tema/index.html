@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Desplegable · selector de tema</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Un details con tres opciones de tema; cada radio muestra un círculo con los colores del tema. -->
+        <details class="flotante">
+            <summary class="boton">🎨 Tema ▾</summary>
+            <fieldset class="lista temas">
+                <legend>Tema</legend>
+                <label><input type="radio" name="tema" checked><span class="claro"></span> Claro</label>
+                <label><input type="radio" name="tema"><span class="oscuro"></span> Oscuro</label>
+                <label><input type="radio" name="tema"><span class="sepia"></span> Sepia</label>
+            </fieldset>
+        </details>
+    </body>
+</html>

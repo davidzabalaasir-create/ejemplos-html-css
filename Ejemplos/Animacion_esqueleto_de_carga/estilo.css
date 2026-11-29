@@ -1,0 +1,74 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.ficha {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    max-width: 400px;
+    padding: 16px;
+    background: white;
+    border-radius: 12px;
+}
+
+.avatar {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.lineas {
+    flex: 1;
+}
+
+.linea {
+    height: 14px;
+    border-radius: 7px;
+    margin: 8px 0;
+}
+
+.corta {
+    width: 60%;
+}
+
+.brillo {
+    background: linear-gradient(90deg,#e2e8f0 25%,#f8fafc 50%,#e2e8f0 75%);
+    background-size: 200% 100%;
+    animation: brillo 1.4s linear infinite;
+}
+
+@keyframes brillo {
+    from {
+        background-position: 150% 0;
+    }
+
+    to {
+        background-position: -50% 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}

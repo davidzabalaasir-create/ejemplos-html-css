@@ -1,0 +1,87 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 340px;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.submenu {
+    list-style: none;
+    margin: 0;
+    padding: 6px 0;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 190px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 10px 24px rgba(15,23,42,.18);
+    z-index: 10;
+}
+
+.submenu a {
+    color: #1e293b;
+    padding: 10px 16px;
+}
+
+.submenu a:hover, .submenu a:focus {
+    background: #eff6ff;
+    color: #1d4ed8;
+}
+
+.submenu {
+    display: none;
+}
+
+.desplegable:hover > .submenu, .desplegable:focus-within > .submenu {
+    display: block;
+}
+
+.migas .menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.migas .menu > li {
+    position: relative;
+}
+
+.migas .menu > li + li::before {
+    content: "/";
+    margin: 0 10px;
+    color: #94a3b8;
+}
+
+.migas .menu > li > a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.migas .submenu {
+    top: calc(100% + 4px);
+}
+
+.submenu a {
+    display: block;
+    text-decoration: none;
+}

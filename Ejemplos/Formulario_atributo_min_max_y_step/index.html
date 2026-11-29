@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · atributo min max y step</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- min, max y step limitan un número: aquí de 0 a 50, de 5 en 5. -->
+        <form class="formulario" action="#">
+            <div class="campo">
+                <label for="mm">Personas</label>
+                <input class="control" id="mm" name="personas" type="number" min="0" max="50" step="5" value="10">
+                <p class="ayuda">Usa las flechas: sube de 5 en 5.</p>
+            </div>
+            <button class="enviar" type="submit">Enviar</button>
+        </form>
+    </body>
+</html>

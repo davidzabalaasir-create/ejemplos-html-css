@@ -1,0 +1,22 @@
+/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Composición de página con Flexbox. Modifica anchos, separación y alineación de los elementos hijos. */
+section {
+    display: flex;
+    justify-content: space-between;
+}
+
+article {
+    width: 23%;
+    background: lightblue;
+    padding: 20px;
+}

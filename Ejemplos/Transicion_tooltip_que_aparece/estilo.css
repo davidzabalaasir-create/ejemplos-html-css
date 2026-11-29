@@ -1,0 +1,63 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.ayuda {
+    position: relative;
+    display: inline-block;
+    margin-top: 50px;
+}
+
+.ayuda button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 0;
+    background: #2563eb;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.globo {
+    position: absolute;
+    bottom: calc(100% + 10px);
+    left: 50%;
+    width: 180px;
+    margin-left: -90px;
+    padding: 8px 10px;
+    background: #0f172a;
+    color: white;
+    font-size: 13px;
+    text-align: center;
+    border-radius: 6px;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(6px);
+    transition: opacity .25s,transform .25s,visibility .25s;
+}
+
+.ayuda:hover .globo, .ayuda:focus-within .globo {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}

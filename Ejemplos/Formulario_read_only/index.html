@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · :read-only</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- :read-only selecciona campos con readonly; :read-write los que sí se pueden editar. -->
+        <form class="formulario" action="#">
+            <div class="campo">
+                <label for="rw1">Editable</label>
+                <input class="control" id="rw1" value="Puedes cambiarme">
+            </div>
+            <div class="campo">
+                <label for="rw2">Solo lectura</label>
+                <input class="control" id="rw2" value="REF-2048" readonly>
+            </div>
+        </form>
+    </body>
+</html>

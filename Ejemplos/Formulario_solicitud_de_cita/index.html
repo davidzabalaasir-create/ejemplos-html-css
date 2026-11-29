@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · solicitud de cita</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- Formulario de cita con motivo, fecha, franja horaria en radios con aspecto de botones y observaciones. -->
+        <form class="formulario" action="#">
+            <div class="campo">
+                <label for="sm">Motivo</label>
+                <select class="control" id="sm" name="motivo"><option>Revisión</option><option>Consulta</option><option>Otro</option></select>
+            </div>
+            <div class="campo">
+                <label for="sf">Fecha</label>
+                <input class="control" id="sf" name="fecha" type="date">
+            </div>
+            <fieldset class="franjas">
+                <legend>Franja</legend>
+                <label><input type="radio" name="franja" value="9" checked><span>9:00</span></label>
+                <label><input type="radio" name="franja" value="11"><span>11:00</span></label>
+                <label><input type="radio" name="franja" value="16"><span>16:00</span></label>
+            </fieldset>
+            <button class="enviar" type="submit">Pedir cita</button>
+        </form>
+    </body>
+</html>

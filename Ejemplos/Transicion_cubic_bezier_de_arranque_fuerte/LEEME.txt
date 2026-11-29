@@ -1,0 +1,6 @@
+Transición · cubic-bezier de arranque fuerte
+Tema: Transiciones
+
+transition-timing-function: cubic-bezier(.7,0,.84,0). Curva a medida: tarda en arrancar y termina de golpe.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

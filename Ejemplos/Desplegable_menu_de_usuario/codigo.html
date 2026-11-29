@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Desplegable · menú de usuario</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Desplegable · menú de usuario</h1><p>Un avatar redondo abre las opciones de la cuenta con details; la lista se alinea a la derecha.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Desplegable · menú de usuario&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Un avatar redondo abre las opciones de la cuenta con details; la lista se alinea a la derecha. --&gt;
+        &lt;header class=&quot;cabecera&quot;&gt;
+            &lt;strong&gt;Mi aula&lt;/strong&gt;
+            &lt;details class=&quot;flotante&quot;&gt;
+                &lt;summary class=&quot;avatar&quot; aria-label=&quot;Menú de usuario&quot;&gt;LM&lt;/summary&gt;
+                &lt;ul class=&quot;lista derecha&quot;&gt;
+                    &lt;li class=&quot;quien&quot;&gt;Lucía Martín&lt;br&gt;&lt;small&gt;lucia@ejemplo.com&lt;/small&gt;&lt;/li&gt;
+                    &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Mi perfil&lt;/a&gt;&lt;/li&gt;
+                    &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Ajustes&lt;/a&gt;&lt;/li&gt;
+                    &lt;li&gt;&lt;a href=&quot;#&quot;&gt;Cerrar sesión&lt;/a&gt;&lt;/li&gt;
+                &lt;/ul&gt;
+            &lt;/details&gt;
+        &lt;/header&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 340px;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 14px;
+}
+
+.flotante {
+    position: relative;
+    display: inline-block;
+}
+
+.flotante &gt; summary {
+    list-style: none;
+    cursor: pointer;
+}
+
+.flotante &gt; summary::-webkit-details-marker {
+    display: none;
+}
+
+.lista {
+    position: absolute;
+    z-index: 5;
+    list-style: none;
+    margin: 6px 0 0;
+    padding: 6px 0;
+    min-width: 200px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 12px 30px rgba(15,23,42,.18);
+}
+
+.lista a {
+    display: block;
+    padding: 10px 16px;
+    color: #1e293b;
+    text-decoration: none;
+}
+
+.lista a:hover {
+    background: #f1f5f9;
+}
+
+.cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 16px;
+    background: white;
+    border-radius: 12px;
+}
+
+.avatar {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #7c3aed;
+    color: white;
+    font-weight: bold;
+}
+
+.derecha {
+    right: 0;
+}
+
+.quien {
+    padding: 10px 16px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.quien small {
+    color: #64748b;
+}
+</code></pre></main></body></html>

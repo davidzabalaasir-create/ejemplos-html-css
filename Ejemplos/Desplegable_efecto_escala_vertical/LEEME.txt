@@ -1,0 +1,6 @@
+Desplegable · efecto escala vertical
+Tema: Menús desplegables
+
+transform: scaleY(0) con transform-origin: top hace que el menú se despliegue desde arriba como una persiana.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.

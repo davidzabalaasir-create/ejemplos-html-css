@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Formulario · label explícito</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- El label va separado y se une al campo con for="id". Así se puede colocar donde se quiera. -->
+        <form class="formulario" action="#">
+            <label for="ex">Apellidos</label>
+            <p class="ayuda">El for del label coincide con el id del input.</p>
+            <input class="control" id="ex" name="apellidos">
+            <p><button class="enviar" type="submit">Enviar</button></p>
+        </form>
+    </body>
+</html>

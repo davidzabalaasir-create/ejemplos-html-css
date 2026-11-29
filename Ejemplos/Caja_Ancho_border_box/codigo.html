@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Caja Ancho border box</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Caja Ancho border box</h1><p>Margin es espacio exterior y padding es interior. Para cuatro valores: arriba, derecha, abajo, izquierda.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Caja Ancho border box&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- Margin es espacio exterior y padding es interior. Para cuatro valores: arriba, derecha, abajo, izquierda. --&gt;
+        &lt;p&gt;Antes de la caja&lt;/p&gt;
+        &lt;div class=&quot;caja&quot;&gt;Contenido de la caja. &lt;/div&gt;
+        &lt;p&gt;Después de la caja&lt;/p&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos generales. Adapta body y * si ya tienes una página. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 24px;
+    font-family: Arial,sans-serif;
+    line-height: 1.5;
+}
+
+/* Margin es espacio exterior y padding es interior. Para cuatro valores: arriba, derecha, abajo, izquierda. */
+.caja {
+    background: lightblue;
+    padding: 15px;
+    border: 1px solid #333;
+    width: 300px;
+    padding: 30px;
+    border: 10px solid;
+    box-sizing: border-box;
+}
+</code></pre></main></body></html>

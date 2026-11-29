@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>1000 ejemplos · HTML y CSS</title>
+    <link rel="stylesheet" href="buscador.css">
+</head>
+<body>
+<header class="cabecera">
+    <div>
+        <p class="eyebrow">APUNTES A MANO · SIN INTERNET</p>
+        <h1>Encuentra. Copia. Adapta.</h1>
+        <p class="lema">1000 ejemplos de HTML y CSS ordenados como una ruta de aprendizaje, de lo básico a lo avanzado.</p>
+    </div>
+    <span class="badge">400 anteriores + <strong>600 nuevos</strong></span>
+</header>
+
+<section class="filters" aria-label="Buscar ejemplos">
+    <label class="campo-busqueda">¿Qué necesitas?
+        <input id="search" type="search" placeholder="hover, grid, desplegable, animación, formulario…" autocomplete="off" aria-keyshortcuts="/">
+    </label>
+    <label class="campo-tema">Tema
+        <select id="category"><option value="">Todos los temas</option></select>
+    </label>
+    <div class="checks">
+        <label class="check"><input type="checkbox" id="onlynew"> Solo los nuevos</label>
+        <label class="check"><input type="checkbox" id="onlyhover"> Solo con :hover</label>
+    </div>
+    <button id="reset" type="button">Limpiar filtros</button>
+</section>
+<p class="help">Busca una palabra o elige un tema, elige un ejemplo y copia su HTML y su CSS. Atajos: <kbd>/</kbd> buscar · <kbd>↑</kbd> <kbd>↓</kbd> recorrer la lista · <kbd>Esc</kbd> borrar la búsqueda.</p>
+
+<div class="layout">
+    <aside class="lista">
+        <div class="resultbar"><strong id="count">1000 ejemplos</strong></div>
+        <div id="results" aria-label="Resultados"></div>
+    </aside>
+    <main id="detail">
+        <div class="detailhead">
+            <div class="titulo">
+                <p class="miga" id="topic"></p>
+                <h2 id="name"></h2>
+            </div>
+            <div class="navegar">
+                <button id="prev" type="button">‹ Anterior</button>
+                <button id="next" type="button">Siguiente ›</button>
+                <a id="open" class="abrir" target="_blank" rel="noopener">Abrir ejemplo ↗</a>
+            </div>
+        </div>
+        <p id="tip"></p>
+        <p id="files"></p>
+        <div class="tabs">
+            <button data-tab="preview" class="active" type="button">Ver resultado</button>
+            <button data-tab="html" type="button">HTML</button>
+            <button data-tab="css" type="button">CSS</button>
+        </div>
+        <section id="previewpanel">
+            <iframe id="preview" title="Resultado del ejemplo" sandbox="allow-same-origin"></iframe>
+            <p class="help">En los ejemplos de hover, pasa el ratón por encima. Para probar formularios o responsive, usa «Abrir ejemplo» y cambia el ancho de la ventana.</p>
+        </section>
+        <section id="htmlpanel" hidden>
+            <div class="codebar"><strong>index.html</strong><div><button id="copyhtml" type="button">Copiar HTML completo</button> <button id="copybody" type="button">Copiar solo el body</button></div></div>
+            <pre><code id="htmlcode"></code></pre>
+        </section>
+        <section id="csspanel" hidden>
+            <div class="codebar"><strong>estilo.css</strong><button id="copycss" type="button">Copiar CSS</button></div>
+            <pre><code id="csscode"></code></pre>
+        </section>
+        <p id="status" role="status" aria-live="polite"></p>
+    </main>
+    <div id="empty" class="vacio" hidden>
+        <p>No hay resultados. Prueba una palabra más corta o cambia el tema.</p>
+        <button id="reset2" type="button">Limpiar filtros</button>
+    </div>
+</div>
+
+<footer>Las plantillas son ejemplos para adaptar: HTML y CSS no envían formularios ni guardan datos. <a href="INDICE.txt">Ver el listado completo</a> · <a href="LEEME.txt">Cómo usar el paquete</a></footer>
+<script src="catalogo.js"></script>
+<script src="buscador.js"></script>
+</body>
+</html>

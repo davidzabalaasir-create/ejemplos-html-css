@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Código · Transición de gap</title><link rel="stylesheet" href="../../buscador.css"></head><body><main style="max-width:1100px;margin:30px auto"><p><a href="../../ABRIR_BUSCADOR.html">Volver al buscador</a> · <a href="index.html">Ver resultado</a></p><h1>Transición de gap</h1><p>transition: gap .4s ease. El hueco entre los elementos flexibles crece al pasar el ratón.</p><h2>HTML</h2><pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+    &lt;head&gt;
+        &lt;meta charset=&quot;UTF-8&quot;&gt;
+        &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+        &lt;title&gt;Transición de gap&lt;/title&gt;
+        &lt;link rel=&quot;stylesheet&quot; href=&quot;estilo.css&quot;&gt;
+    &lt;/head&gt;
+    &lt;body&gt;
+        &lt;!-- transition: gap .4s ease. El hueco entre los elementos flexibles crece al pasar el ratón. --&gt;
+        &lt;p class=&quot;nota&quot;&gt;Pasa el ratón por la fila.&lt;/p&gt;
+        &lt;div class=&quot;fila&quot;&gt;
+            &lt;span&gt;A&lt;/span&gt;
+            &lt;span&gt;B&lt;/span&gt;
+            &lt;span&gt;C&lt;/span&gt;
+            &lt;span&gt;D&lt;/span&gt;
+        &lt;/div&gt;
+    &lt;/body&gt;
+&lt;/html&gt;
+</code></pre><h2>CSS</h2><pre><code>/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.fila {
+    display: flex;
+    gap: 4px;
+    padding: 12px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    width: max-content;
+    transition: gap .4s ease;
+}
+
+.fila span {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    background: #2563eb;
+    color: white;
+    border-radius: 8px;
+}
+
+.fila:hover {
+    gap: 24px;
+}
+</code></pre></main></body></html>

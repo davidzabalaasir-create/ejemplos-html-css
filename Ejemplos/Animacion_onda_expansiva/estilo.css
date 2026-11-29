@@ -1,0 +1,59 @@
+/* Estilos comunes: puedes cambiarlos según el ejercicio. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+    line-height: 1.5;
+}
+
+/* Estilos específicos del ejemplo. */
+body {
+    background: #f8fafc;
+    color: #1e293b;
+}
+
+.nota {
+    color: #64748b;
+    font-size: 14px;
+    margin: 0 0 16px;
+}
+
+.escena {
+    display: grid;
+    place-items: center;
+    min-height: 200px;
+    max-width: 420px;
+    background: white;
+    border: 1px solid #cbd5e1;
+    border-radius: 14px;
+}
+
+.llamar {
+    padding: 16px 28px;
+    font-size: 16px;
+    font-weight: bold;
+    border: 0;
+    border-radius: 40px;
+    background: #16a34a;
+    color: white;
+    animation: onda 1.8s ease-out infinite;
+}
+
+@keyframes onda {
+    from {
+        box-shadow: 0 0 0 0 rgba(22,163,74,.6);
+    }
+
+    to {
+        box-shadow: 0 0 0 24px rgba(22,163,74,0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+    }
+}

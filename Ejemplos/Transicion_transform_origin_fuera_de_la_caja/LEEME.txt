@@ -1,0 +1,6 @@
+Transición · transform-origin fuera de la caja
+Tema: Transiciones
+
+transform-origin: -40px -40px. El punto de giro puede estar fuera del elemento. El punto rojo marca el origen.
+
+Abre index.html para ver el resultado. Copia HTML y CSS desde el buscador. Para copiar solo una parte, usa el contenido del body y las reglas correspondientes. Mantén imagen.svg junto al HTML cuando se utilice. body y * afectan a toda la página: adáptalos si ya tienes otros estilos.
