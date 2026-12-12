@@ -1,4 +1,4 @@
-# 1000 ejemplos de HTML y CSS
+# Chuletas Lenguaje de marcas
 
 Colección de 1000 ejemplos pequeños de HTML y CSS, en español, para buscar, copiar y adaptar. Funciona sin Internet: abre `ABRIR_BUSCADOR.html` en el navegador.
 
