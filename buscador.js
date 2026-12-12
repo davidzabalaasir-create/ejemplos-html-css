@@ -28,7 +28,10 @@ let rows = [];
 
 function queryWords(text) {
     const q = normalize(text).trim().replace(/\bheaver\b|\bhoover\b|\braton\b/g, 'hover');
-    return q.split(/\s+/).filter(Boolean);
+    const intent = q.replace(/(?:al )?(?:pasar|poner) (?:el )?(?:hover|cursor)(?: (?:por )?encima)?/g,'hover').replace(/\bcentrar (?:una? )?(?:caja|elemento)\b/g,'centrar');
+    const words = intent.split(/\s+/).filter(Boolean);
+    const useful = words.filter(w => !['de','el','la','al','en','un','una','con','para','que','como','por','se','los','las'].includes(w));
+    return useful.length ? useful : words;
 }
 
 function matches(item, words, category, soloHover, soloNuevos) {
@@ -122,7 +125,7 @@ function pintarLista() {
         if (item.hover) etiquetas.append(etiqueta(':hover', 'hover'));
         if (item.image) etiquetas.append(etiqueta('imagen', 'img'));
         b.append(n, t, etiquetas);
-        b.onclick = () => chooseExample(item);
+        b.onclick = () => { chooseExample(item); if (matchMedia('(max-width:720px)').matches) $('detail').scrollIntoView(); };
         grupo.append(b);
     }
     lista.replaceChildren(frag);
@@ -138,7 +141,7 @@ function etiqueta(texto, clase) {
 // ------------------------------------------------------------ detalle
 
 function setTab(name) {
-    for (const n of ['preview', 'html', 'css']) $(n + 'panel').hidden = n !== name;
+    for (const n of ['preview', 'html', 'css','study']) $(n + 'panel').hidden = n !== name;
     document.querySelectorAll('[data-tab]').forEach((b) => b.classList.toggle('active', b.dataset.tab === name));
 }
 document.querySelectorAll('[data-tab]').forEach((b) => (b.onclick = () => setTab(b.dataset.tab)));
@@ -151,6 +154,26 @@ function chooseExample(item, { desplazar = false } = {}) {
     $('tip').textContent = item.tip;
     $('htmlcode').textContent = item.html;
     $('csscode').textContent = item.css;
+    $('lesson').textContent = item.tip;
+    $('challenge').textContent = item.task || 'Localiza la línea que produce el efecto descrito. Cambia uno de sus valores en tu copia y compara el resultado con la vista previa.';
+    $('xmlinput').hidden = !item.xml;
+    $('dataset').textContent = item.xml || '';
+    $('xpathlab').hidden = item.language !== 'XPath';
+    $('expression').value = item.language === 'XPath' ? item.html : '';
+    $('evaluated').textContent = '';
+    $('source-name').textContent = item.inline ? item.language : 'index.html';
+    $('copyhtml').textContent = item.inline ? 'Copiar ' + item.language : 'Copiar HTML completo';
+    $('copybody').hidden = !!item.inline;
+    document.querySelector('[data-tab=html]').textContent = item.inline ? 'Código ' + item.language : 'HTML';
+    document.querySelector('[data-tab=css]').hidden = !!item.inline;
+    if (item.inline && !$('csspanel').hidden) setTab('html');
+    if (item.inline) {
+        $('preview').srcdoc = item.preview;
+        $('open').hidden = true;
+        $('files').textContent = 'Práctica incluida · ' + item.language;
+    } else {
+    $('open').hidden = false;
+    $('preview').removeAttribute('srcdoc');
     const ruta = 'Ejemplos/' + encodeURIComponent(item.folder) + '/';
     $('open').href = ruta + 'index.html';
     $('preview').src = ruta + 'index.html';
@@ -167,6 +190,7 @@ function chooseExample(item, { desplazar = false } = {}) {
         img.download = 'imagen.svg';
         img.textContent = 'Descargar imagen.svg';
         $('files').append(img);
+    }
     }
     $('status').textContent = '';
 
@@ -301,3 +325,18 @@ window.addEventListener('load', () => {
     recolocar();
     setTimeout(recolocar, 150);
 });
+
+$('back-results').onclick = () => {const button = document.querySelector('.result.selected');button?.focus();button?.scrollIntoView({block:'center'});};
+$('evaluate').onclick = () => {
+    if (!selected?.xml) return;
+    try {
+        const doc = new DOMParser().parseFromString(selected.xml,'application/xml');
+        const result = doc.evaluate($('expression').value,doc,null,XPathResult.ANY_TYPE,null);
+        let value;
+        if (result.resultType === XPathResult.STRING_TYPE) value = result.stringValue;
+        else if (result.resultType === XPathResult.NUMBER_TYPE) value = result.numberValue;
+        else if (result.resultType === XPathResult.BOOLEAN_TYPE) value = result.booleanValue;
+        else {const nodes=[]; for (let node=result.iterateNext(); node; node=result.iterateNext()) nodes.push(node.textContent); value=nodes.join('\n') || 'Sin coincidencias';}
+        $('evaluated').textContent = String(value);
+    } catch { $('evaluated').textContent = 'Consulta XPath no válida. Revisa la expresión.'; }
+};
