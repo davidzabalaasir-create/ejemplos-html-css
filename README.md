@@ -2,6 +2,10 @@
 
 Colección de 1000 ejemplos pequeños de HTML y CSS, en español, para buscar, copiar y adaptar. Funciona sin Internet: abre `ABRIR_BUSCADOR.html` en el navegador.
 
+**🌐 Web:** https://davidzabalaasir-create.github.io/ejemplos-html-css/
+
+![Buscador con la lista de ejemplos y el resultado de uno de ellos](.github/captura.webp)
+
 - 400 ejemplos anteriores: páginas completas, cajas, posición, Flexbox, tablas, texto, imágenes y hover.
 - 600 ejemplos nuevos sobre los temas de clase:
 
@@ -70,3 +74,7 @@ node scripts/validar-ejemplos.mjs
 El generador solo borra y reescribe las carpetas que aparecen en `scripts/generados.json`; los 400 ejemplos originales no se tocan. Para cambiar o añadir un ejemplo nuevo, edita el archivo de su tema en `scripts/temas/`, ejecuta el generador y después el validador. El generador se detiene sin escribir nada si los recuentos por tema no cuadran.
 
 El validador comprueba que hay 1000 carpetas únicas con sus cuatro archivos, que `index.html` enlaza `estilo.css`, que no hay `<script>`, que cada imagen referenciada existe, que no hay recursos externos, que `catalogo.js` coincide con las carpetas y que sigue el orden de la ruta (con `orden` de 1 a 1000 y 600 entradas marcadas como `nuevo`).
+
+## Licencia
+
+© 2026 David Zabala. Publicado bajo licencia [MIT](LICENSE).
